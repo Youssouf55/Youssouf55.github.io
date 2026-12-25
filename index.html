@@ -4,7 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Youssouf Bechir, prix et achats de transport</title>
-<meta name="description" content="Trois décisions de transport chiffrées. Vous choisissez d'abord, puis vous voyez ma décision et le chiffre qui la renverse.">
+<meta name="description" content="Quatre décisions de transport chiffrées. Vous choisissez d&#8217;abord, puis vous voyez ma décision et le chiffre qui la renverse.">
+<link rel="canonical" href="https://youssouf55.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://youssouf55.github.io/">
+<meta property="og:title" content="Youssouf Bechir, prix et achats de transport">
+<meta property="og:description" content="Quatre décisions de transport chiffrées. Vous choisissez d&#8217;abord, puis vous voyez ma décision et le chiffre qui la renverse.">
+<meta property="og:image" content="https://youssouf55.github.io/apercu.png">
+<meta property="og:image:width" content="2400"><meta property="og:image:height" content="1260">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffb9c5">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20fill%3D%27%23fd8c32%27/%3E%3Cpath%20d%3D%27M0%200h4.1L4.9%2032H0z%27%20fill%3D%27%23ffb9c5%27/%3E%3Cpath%20d%3D%27M7.7%2032L10.7%2012%2032%2022.4V32z%27%20fill%3D%27%23004b32%27/%3E%3C/svg%3E">
 <script>document.documentElement.className = 'js';</script>
@@ -42,7 +50,7 @@ p { text-wrap: pretty; }
 h1, h2 { font-weight: 800; letter-spacing: -.02em; line-height: 1; text-wrap: balance; overflow-wrap: break-word; }
 a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: .22em; }
 a:hover { text-decoration-thickness: 4px; }
-button, input, output { font: inherit; color: inherit; }
+button, input, output, select { font: inherit; color: inherit; }
 b { font-weight: 800; }
 ::selection { background: var(--encre); color: var(--pale); }
 :focus-visible { outline: 3px solid var(--encre); outline-offset: 3px; box-shadow: 0 0 0 3px var(--pale); }
@@ -136,7 +144,74 @@ input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 44p
 input[type="range"]::-moz-range-thumb { width: 38px; height: 38px; border-radius: 50%; background: var(--pale); border: 3px solid var(--encre); }
 
 
-/* --- Scène 2 : la carte --- */
+/* --- Scène 2 : le mur des ports --- */
+.chine { background: var(--encre); color: var(--pale); min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(26rem, 1fr) auto; }
+.annonce { padding: clamp(28px, 7svh, 84px) var(--marge) clamp(20px, 4svh, 44px); display: grid; gap: clamp(12px, 2.4svh, 24px); }
+.annonce h2 { font-size: clamp(2.2rem, min(5.2vw, 9.4svh), 6rem); max-width: 19.5em; }
+.annonce .texte { max-width: 66ch; text-wrap: balance; }
+.mur { position: relative; margin: 0; padding: 0; list-style: none; }
+.mur li { position: absolute; left: var(--x); top: var(--y); width: var(--l); height: var(--h); container-type: size; overflow: hidden; border: 1.5px solid var(--encre); background: var(--vert); color: var(--pale); line-height: 1; }
+.mur b, .mur span { position: relative; display: block; font-size: 1rem; }
+.mur b { padding: 7cqmin 0 0 7cqmin; font-size: min(calc(128cqw / var(--n)), 25cqh); letter-spacing: -.02em; overflow-wrap: normal; }
+.mur span { padding: 3cqmin 0 0 7cqmin; font-size: min(26cqw, 24cqh); font-weight: 500; letter-spacing: -.02em; }
+.mur .p-chine { color: var(--encre); background: var(--rose); }
+.mur .p-ici { color: var(--encre); background: var(--orange); }
+.js .mur .p-chine { color: var(--pale); background: var(--vert); transition: color .3s, background-color .3s; transition-delay: calc(var(--i) * 70ms + 200ms); }
+.js .mur.vues .p-chine { color: var(--encre); background: var(--rose); }
+@container (max-width: 34px) { .mur b, .mur span { visibility: hidden; } }
+@container (max-height: 34px) { .mur b { padding: 0 0 0 5px; font-size: min(16.5cqw, 66cqh); line-height: 100cqh; white-space: nowrap; } .mur span { display: none; } }
+.echelle { padding: 14px var(--marge) clamp(16px, 3svh, 28px); font-size: var(--petit); }
+
+/* --- Scène 3 : le conteneur, du port à l'entrepôt --- */
+.conteneur { --carte: min(95svh, 59vw); --colonne: min(calc(100vw - var(--carte) * 1.02 - 2 * var(--marge)), 44rem); position: relative; background: var(--encre); color: var(--pale); }
+.plan { position: relative; height: var(--scene); overflow: hidden; overflow: clip; }
+.js .plan { position: sticky; top: 0; }
+.france { position: absolute; right: 0; top: 50%; width: calc(var(--carte) * 1.035); height: var(--carte); transform: translateY(-50%); overflow: visible; }
+.z-camion { fill: var(--orange); } .z-train { fill: var(--rose); } .z-peniche { fill: var(--vert-2); } .z-train, .z-peniche { fill-rule: evenodd; }
+.corse { fill: color-mix(in oklab, var(--pale) 16%, var(--encre)); }
+.terminaux circle { fill: var(--encre); }
+.quais circle { fill: var(--pale); stroke: var(--encre); stroke-width: 5; }
+.quais text { font: 700 30px var(--police); fill: var(--pale); }
+.ligne { fill: none; stroke: var(--encre); stroke-width: 6; stroke-linejoin: round; stroke-linecap: round; }
+.ligne-fond { stroke: var(--pale); stroke-width: 14; }
+.ligne-camion { stroke-dasharray: .1 14; stroke-width: 8; }
+.etiquette { position: absolute; left: 0; top: 0; padding: 4px 10px 6px; background: var(--pale); color: var(--encre); font-weight: 700; font-size: var(--courant); line-height: 1.15; white-space: nowrap; pointer-events: none; }
+html:not(.js) .etiquette, html:not(.js) .depot, html:not(.js) .etape-2 { display: none; }
+.depot { opacity: 1; cursor: grab; touch-action: none; }
+.plan.prise, .plan.prise .depot { cursor: grabbing; }
+.etape { position: relative; min-height: var(--scene); pointer-events: none; }
+.js .etape-1 { margin-top: calc(-1 * var(--scene)); }
+.etape button, .etape input, .etape select, .etape label { pointer-events: auto; }
+.etape .bloc { width: calc(100vw - var(--carte) * 1.02); padding-right: 0; align-content: start; }
+.etape h2 { font-size: clamp(2.2rem, min(4.8vw, 10.4svh), 6.4rem); }
+.etape .texte { max-width: min(var(--colonne), 40ch); }
+.modes, .etape .reglage { width: var(--colonne); max-width: none; }
+.modes { display: grid; gap: 4px; }
+.mode { display: grid; grid-template-columns: 1fr auto; align-items: baseline; align-content: center; gap: 0 12px; min-height: clamp(52px, 8.6svh, 84px); padding: 10px 16px; border: 0; border-radius: 0; text-align: left; line-height: 1.15; cursor: pointer; }
+.mode b { grid-row: 1 / 3; align-self: center; font-size: clamp(1.4rem, 2.3vw, 2.2rem); letter-spacing: -.02em; }
+.cout, .kg { grid-column: 2; text-align: right; white-space: nowrap; } .cout { font-weight: 700; } .kg { font-size: clamp(1rem, 1.2vw, 1.25rem); }
+.mode.gagne { min-height: clamp(68px, 12.2svh, 118px); } .dit .mode:not(.gagne) { min-height: clamp(44px, 6.8svh, 67px); padding-block: 4px; }
+.mode.gagne b { font-size: clamp(2rem, 3.5vw, 3.4rem); } .gagne .cout, .gagne .kg { font-size: clamp(1.1rem, 1.75vw, 1.75rem); }
+.m-camion { background: var(--orange); color: var(--encre); } .m-train { background: var(--rose); color: var(--encre); } .m-peniche { background: var(--vert-2); color: var(--pale); }
+.js .modes:not(.dit) .cout, .js .modes:not(.dit) .kg { visibility: hidden; }
+.ou { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.ou select { min-height: 48px; padding: 0 40px 2px 12px; border: 2.5px solid currentColor; border-radius: 0; background: var(--encre) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3Cpath d='M1.5 1.5L8 8l6.5-6.5' fill='none' stroke='%23f5f1dc' stroke-width='2.5'/%3E%3C/svg%3E") right 14px center / 16px 10px no-repeat; -webkit-appearance: none; appearance: none; font-weight: 700; cursor: pointer; max-width: 100%; }
+.etape .reglage { gap: 0; } .reglage p { display: flex; justify-content: space-between; gap: 16px; }
+.surcout { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; width: var(--colonne); } .surcout .texte { flex: 1 1 16rem; }
+.bascule { min-height: 48px; padding: 8px 20px; border: 2.5px solid currentColor; border-radius: 0; background: transparent; font-weight: 700; text-align: left; line-height: 1.2; cursor: pointer; }
+.bascule[aria-pressed="true"] { background: var(--pale); color: var(--encre); border-color: var(--pale); }
+.legende { margin-bottom: 6px; font-size: var(--petit); line-height: 1.2; }
+.parts { display: flex; width: calc(var(--colonne) - 4rem); font-size: var(--petit); line-height: 1.1; }
+.parts span { flex: 0 0 calc(var(--w) * 1%); min-width: 0; padding: 8px 0 10px 10px; white-space: nowrap; }
+.parts .m-camion, .parts .m-train { overflow: hidden; }
+.parts b { display: block; font-size: clamp(1.3rem, 2.2vw, 2.1rem); letter-spacing: -.02em; }
+.seuils { display: grid; gap: 6px; }
+.seuil { display: grid; grid-template-columns: minmax(0, 1fr); } .seuil > * { grid-area: 1 / 1; }
+.seuil div { display: flex; height: clamp(40px, 6.4svh, 60px); } .seuil i { flex: 0 0 calc(var(--w) * 1%); }
+.seuil p { z-index: 1; align-self: center; line-height: 1.1; padding-left: calc(10% + 14px); color: var(--encre); } .s-port p { padding-left: calc(34% + 14px); color: var(--pale); }
+.conteneur .moi-titre .chiffre { color: var(--rose); font-size: min(21vw, 46svh); }
+
+/* --- Scène 4 : la route du pétrolier --- */
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .cap { position: relative; background: var(--rose); isolation: isolate; }
 .cap::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--orange); clip-path: circle(0 at 50% 94svh); transition: clip-path .9s cubic-bezier(.5, 0, .2, 1); }
@@ -164,9 +239,9 @@ input[type="range"]::-moz-range-thumb { width: 38px; height: 38px; border-radius
 .suite { padding: clamp(24px, 6svh, 72px) var(--marge) clamp(64px, 14svh, 152px); display: grid; gap: clamp(20px, 3.6svh, 40px); }
 .moi-titre .chiffre { display: block; font-size: min(27vw, 46svh); line-height: .92; letter-spacing: -.045em; margin-left: -.04em; padding-bottom: .13em; white-space: nowrap; }
 .deux { display: grid; grid-template-columns: repeat(2, minmax(0, 36ch)); gap: 24px clamp(28px, 5vw, 88px); }
-sup { font-size: .7em; line-height: 0; }
+sup, sub { font-size: .7em; line-height: 0; }
 
-/* --- Scène 3 : décembre --- */
+/* --- Scène 5 : décembre --- */
 .airbus { --t: 60px; position: relative; background: var(--orange); isolation: isolate; }
 .cible { position: absolute; z-index: -1; top: 0; bottom: 0; padding-bottom: 60px; right: 0; left: calc(var(--t) / 2 + 141 / 170 * (100% - var(--t))); background: var(--rose); }
 .cible span { position: sticky; display: block; top: 24px; margin: clamp(28px, 7.6svh, 84px) 12px 0 16px; font-weight: 700; font-size: var(--courant); line-height: 1.2; }
@@ -215,10 +290,11 @@ sup { font-size: .7em; line-height: 0; }
 /* --- Fin --- */
 .fin { position: relative; background: var(--rose); isolation: isolate; }
 .colonnes { display: none; }
-.js .colonnes { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.colonnes i:nth-child(1) { background: var(--rose); } .colonnes i:nth-child(2) { background: var(--vert); } .colonnes i:nth-child(3) { background: var(--orange); }
+.js .colonnes { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.colonnes i:nth-child(1) { background: var(--rose); } .colonnes i:nth-child(2) { background: var(--vert); } .colonnes i:nth-child(3) { background: var(--orange); } .colonnes i:nth-child(4) { background: var(--encre); }
 .fin .doublable { min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr auto; gap: clamp(20px, 4.4svh, 60px); }
-.fin .copie { clip-path: inset(0 33.333% 0 33.333%); }
+.fin .copie { clip-path: polygon(25% 0, 50% 0, 50% 100%, 25% 100%, 25% 0, 75% 0, 100% 0, 100% 100%, 75% 100%, 75% 0); }
+.fin .prix { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .fin h2 { font-size: min(13vw, 20.5svh); }
 .fin .ouverture { padding-top: clamp(20px, 5.6svh, 84px); }
 .fin .col { align-content: start; }
@@ -248,7 +324,7 @@ sup { font-size: .7em; line-height: 0; }
   .voie { position: static; padding: 0 var(--marge); }
   .voie b { font-size: min(17vw, 7rem); }
   .deux { grid-template-columns: minmax(0, 36ch); }
-  .moi-titre .chiffre { font-size: min(29vw, 46svh); }
+  .moi-titre .chiffre { font-size: min(29vw, 46svh); } .conteneur .moi-titre .chiffre { font-size: min(22vw, 46svh); }
   .agenda { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 8px; }
   .annee, .ce-jour, .voies { display: none; }
   .duree { grid-row: auto; grid-column: auto; margin: 0; min-height: calc((var(--f) - var(--d)) * 6px); }
@@ -256,21 +332,59 @@ sup { font-size: .7em; line-height: 0; }
   .mission { padding: 16px 20px; color: var(--encre); } .mission div { position: static; padding: 0; background: none; color: inherit; }
   .duree.mission .dates { margin-top: 8px; }
 }
+/* écran plus haut que large : la carte reste en haut, le texte défile dessous */
+@media (max-aspect-ratio: 11/10) {
+  .chine { grid-template-rows: auto minmax(124vw, 1fr) auto; }
+  .mur li { left: var(--x2); top: var(--y2); width: var(--l2); height: var(--h2); }
+  .conteneur { --carte: min(50svh, 94vw); --colonne: calc(100vw - 2 * var(--marge)); }
+  .plan { height: calc(var(--carte) + 16px); min-height: 300px; background: var(--encre); z-index: 2; }
+  .france { right: auto; left: 50%; transform: translate(-50%, -50%); }
+  .quais text { font-size: 48px; } .quais circle { r: 15px; stroke-width: 7; } .terminaux circle { r: 6px; }
+  .ligne { stroke-width: 9; } .ligne-fond { stroke-width: 22; } .ligne-camion { stroke-width: 13; stroke-dasharray: .1 23; }
+  .etiquette { font-size: 1rem; padding: 2px 8px 4px; }
+  .depot { width: 52px; height: 52px; margin: -26px 0 0 -26px; } .depot svg { width: 30px; }
+  .js .etape-1 { margin-top: 0; }
+  .etape { min-height: 0; }
+  .etape .bloc { width: auto; padding: 20px var(--marge) 28px; }
+  .etape-2 .bloc { padding-bottom: 72px; }
+  .conteneur .moi-titre .chiffre { font-size: min(22vw, 46svh); }
+}
+/* téléphone couché : la carte à droite, le texte défile à gauche */
+@media (max-height: 34rem) and (min-aspect-ratio: 11/10) {
+  .conteneur { --carte: min(95svh, 48vw); --scene: 100svh; }
+  .quais text { font-size: 42px; }
+  .depot { width: 48px; height: 48px; margin: -24px 0 0 -24px; } .depot svg { width: 28px; } .etiquette { font-size: 1rem; padding: 2px 8px 4px; }
+  .etape .bloc { padding-bottom: 40px; }
+}
+/* écran d'ordinateur peu haut */
+@media (max-height: 49rem) and (min-width: 60.01rem) and (min-aspect-ratio: 11/10) {
+  .chine { grid-template-rows: auto minmax(19rem, 1fr) auto; }
+  .annonce { padding-top: 28px; padding-bottom: 18px; } .annonce h2 { font-size: clamp(2rem, min(5.2vw, 8.2svh), 4rem); } .annonce .texte { max-width: 92ch; }
+  .echelle { padding-block: 8px 12px; }
+  .etape .bloc { padding-top: 26px; gap: 11px; } .etape h2 { font-size: min(4.6vw, 8.6svh); } .etape .texte { max-width: min(var(--colonne), 46ch); }
+  .parts span { padding-block: 5px 7px; }
+}
 @media (max-width: 40rem) {
+  .seuil { display: block; } .seuil p, .s-port p { padding: 0 0 5px; color: var(--pale); } .seuil div { height: 34px; } .s-port { margin-top: 10px; }
+  .mode.gagne b { font-size: 1.75rem; } .gagne .cout, .gagne .kg { font-size: 1.0625rem; }
   .fin h2 { font-size: 12.3vw; }
   .pied p:first-child a { margin-left: 0; }
   .chapo { font-size: clamp(1.2rem, 5.4vw, 1.4rem); line-height: 1.28; }
   .tete { gap: 4px 8px; } .tete nav { gap: 0 clamp(10px, 3.6vw, 16px); font-size: .9375rem; } .nom { font-size: clamp(1.05rem, 4.9vw, 1.25rem); }
   .r-fin { display: none; }
   .etroit { display: inline; }
-  .fin .doublable { min-height: 0; gap: 44px; }
+  .fin .doublable { min-height: 0; gap: 36px; }
+  .js .colonnes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .colonnes i:nth-child(n+3) { display: none; }
+  .fin .copie { clip-path: inset(0 0 0 50%); }
+  .fin .prix { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-bottom: 0; }
+  .fin .col { padding: 0 8px 28px var(--marge); align-content: start; } .js .fin .col:nth-child(n+3) { padding-top: 24px; } .js .fin .col:nth-child(3) { background: var(--orange); } .js .fin .col:nth-child(4) { background: var(--encre); }
   .airbus { --t: 48px; }
   .col { padding: 0 4px 0 12px; }
   .col:first-child { padding-left: var(--marge); padding-right: 0; }
   .bouton { padding: 0 12px; }
   .pas-1 .bouton { padding: 0 8px; }
   .pas-1 .col b { font-size: min(1.45rem, 6vw); }
-  .fin .col b { white-space: normal; font-size: 1.35rem; }
+  .fin .col b { white-space: normal; font-size: 1.9rem; }
   .cible span { display: none; }
   .legende-tel { display: block; padding: 4px var(--marge) 8px; font-size: var(--petit); font-weight: 700; max-width: 26ch; }
   .vous label { padding-right: 0; }
@@ -292,6 +406,7 @@ sup { font-size: .7em; line-height: 0; }
   .prix { padding-bottom: 16px; }
   .pas-1 .col span, .fin .col span { margin-top: 4px; }
   .fin h2 { font-size: min(13vw, 19svh); }
+  .fin .doublable { gap: 14px; }
 }
 @media (max-width: 21.5rem) {
   .pas h2, .airbus h2, .parcours h2 { font-size: 2.2rem; }
@@ -405,7 +520,102 @@ sup { font-size: .7em; line-height: 0; }
   </div>
 </section>
 
-<!-- 2. La route du pétrolier -->
+<!-- 2. La Chine, puis le conteneur jusqu'à l'entrepôt -->
+<section class="chine" id="chine" aria-labelledby="t-chine">
+  <div class="annonce">
+    <h2 id="t-chine">Shanghai fait en trois semaines l’année du Havre.</h2>
+    <p class="texte">Les vingt premiers ports à conteneurs de 2025, à l’échelle. Le&nbsp;Havre est en orange, la Chine en rose&nbsp;: dix ports sur vingt avec Hong&nbsp;Kong, et près d’un tiers de la production manufacturière mondiale. C’est le sujet que je veux approfondir.</p>
+  </div>
+  <ol class="mur" id="mur">
+    <li class="p-chine" style="--x:0.00%;--y:0.00%;--l:22.49%;--h:55.22%;--x2:0.00%;--y2:0.00%;--l2:38.35%;--h2:32.38%;--n:8;--i:0"><b>Shanghai</b> <span>55</span></li>
+    <li class="p-ailleurs" style="--x:0.00%;--y:55.22%;--l:22.49%;--h:44.78%;--x2:38.35%;--y2:0.00%;--l2:31.10%;--h2:32.38%;--n:9;--i:1"><b>Singapour</b> <span>45</span></li>
+    <li class="p-chine" style="--x:22.49%;--y:0.00%;--l:17.88%;--h:55.34%;--x2:69.45%;--y2:0.00%;--l2:30.55%;--h2:32.38%;--n:6;--i:2"><b>Ningbo</b> <span>44</span></li>
+    <li class="p-chine" style="--x:22.49%;--y:55.34%;--l:17.88%;--h:44.66%;--x2:0.00%;--y2:32.38%;--l2:32.14%;--h2:24.85%;--n:8;--i:3"><b>Shenzhen</b> <span>35</span></li>
+    <li class="p-chine" style="--x:40.37%;--y:0.00%;--l:19.36%;--h:38.33%;--x2:0.00%;--y2:57.23%;--l2:32.14%;--h2:23.08%;--n:7;--i:4"><b>Qingdao</b> <span>33</span></li>
+    <li class="p-chine" style="--x:40.37%;--y:38.33%;--l:19.36%;--h:32.68%;--x2:0.00%;--y2:80.32%;--l2:32.14%;--h2:19.68%;--n:6;--i:5"><b>Canton</b> <span>28</span></li>
+    <li class="p-ailleurs" style="--x:40.37%;--y:71.01%;--l:19.36%;--h:28.99%;--x2:32.14%;--y2:32.38%;--l2:26.19%;--h2:21.42%;--n:5;--i:6"><b>Busan</b> <span>25</span></li>
+    <li class="p-chine" style="--x:59.73%;--y:0.00%;--l:17.69%;--h:30.64%;--x2:58.33%;--y2:32.38%;--l2:25.30%;--h2:21.42%;--n:7;--i:7"><b>Tianjin</b> <span>24</span></li>
+    <li class="p-ailleurs" style="--x:77.41%;--y:0.00%;--l:11.45%;--h:30.64%;--x2:83.63%;--y2:32.38%;--l2:16.37%;--h2:21.42%;--n:5;--i:8"><b>Dubaï</b> <span>16</span></li>
+    <li class="p-ailleurs" style="--x:88.86%;--y:0.00%;--l:11.14%;--h:30.64%;--x2:32.14%;--y2:53.81%;--l2:21.72%;--h2:15.72%;--n:5;--i:9"><b>Port Klang</b> <span>15</span></li>
+    <li class="p-ailleurs" style="--x:59.73%;--y:30.64%;--l:13.98%;--h:24.38%;--x2:32.14%;--y2:69.52%;--l2:21.72%;--h2:15.69%;--n:5;--i:10"><b>Johor</b> <span>15</span></li>
+    <li class="p-ailleurs" style="--x:59.73%;--y:55.02%;--l:13.98%;--h:22.98%;--x2:32.14%;--y2:85.21%;--l2:21.72%;--h2:14.79%;--n:9;--i:11"><b>Rotterdam</b> <span>14</span></li>
+    <li class="p-ailleurs" style="--x:59.73%;--y:78.01%;--l:13.98%;--h:21.99%;--x2:53.86%;--y2:53.81%;--l2:23.62%;--h2:13.01%;--n:6;--i:12"><b>Anvers</b> <span>14</span></li>
+    <li class="p-chine" style="--x:73.70%;--y:30.64%;--l:13.40%;--h:21.87%;--x2:77.48%;--y2:53.81%;--l2:22.52%;--h2:13.01%;--n:9;--i:13"><b>Hong Kong</b> <span>13</span></li>
+    <li class="p-chine" style="--x:87.10%;--y:30.64%;--l:12.90%;--h:21.87%;--x2:53.86%;--y2:66.82%;--l2:16.05%;--h2:17.57%;--n:6;--i:14"><b>Xiamen</b> <span>13</span></li>
+    <li class="p-ailleurs" style="--x:73.70%;--y:52.52%;--l:10.28%;--h:24.36%;--x2:53.86%;--y2:84.40%;--l2:16.05%;--h2:15.60%;--n:6;--i:15"><b>Tanger</b> <span>11</span></li>
+    <li class="p-ailleurs" style="--x:73.70%;--y:76.88%;--l:10.28%;--h:23.12%;--x2:69.91%;--y2:66.82%;--l2:15.26%;--h2:15.58%;--n:7;--i:16"><b>Laem Chabang</b> <span>11</span></li>
+    <li class="p-ailleurs" style="--x:83.99%;--y:52.52%;--l:8.02%;--h:28.81%;--x2:85.18%;--y2:66.82%;--l2:14.82%;--h2:15.58%;--n:7;--i:17"><b>Los Angeles</b> <span>10</span></li>
+    <li class="p-chine" style="--x:92.00%;--y:52.52%;--l:8.00%;--h:28.81%;--x2:69.91%;--y2:82.40%;--l2:13.09%;--h2:17.60%;--n:6;--i:18"><b>Suzhou</b> <span>10</span></li>
+    <li class="p-chine" style="--x:83.99%;--y:81.32%;--l:12.15%;--h:18.68%;--x2:83.00%;--y2:82.40%;--l2:17.00%;--h2:13.35%;--n:5;--i:19"><b>Beibu</b> <span>10</span></li>
+    <li class="p-ici" style="--x:96.14%;--y:81.32%;--l:3.86%;--h:18.68%;--x2:83.00%;--y2:95.75%;--l2:17.00%;--h2:4.25%;--n:5;--i:20"><b>Le Havre</b> <span>3,2</span></li>
+  </ol>
+  <p class="echelle">En millions de conteneurs de vingt pieds, vides compris. Sources&nbsp;: Lloyd’s List, HAROPA Port pour Le&nbsp;Havre, Rouen et Paris réunis, Haut-commissariat à la Stratégie et au Plan.</p>
+</section>
+
+<section class="conteneur" id="conteneur" aria-labelledby="t-conteneur">
+  <div class="trajet">
+  <div class="plan" id="plan">
+    <svg class="france" id="france" viewBox="0 0 1180 1140" role="img" aria-label="Carte de France coupée en trois territoires. Le camion est le moins cher près des ports et dans l'Ouest, le train loin des ports, la péniche le long des fleuves.">
+      <defs><clipPath id="coupe-f"><path d="M587 65L589 74L593 79L590 84L591 92L593 95L598 96L604 104L612 108L616 103L629 99L637 111L636 113L639 127L646 131L654 128L655 129L655 132L663 133L666 136L667 150L669 153L674 147L680 147L684 149L691 147L698 153L700 157L704 156L706 158L702 162L700 171L704 171L706 179L701 183L701 188L706 190L712 190L725 192L739 186L740 175L749 166L750 168L754 169L753 175L752 174L750 177L748 189L753 194L752 200L753 207L755 208L761 207L770 211L776 219L782 218L786 221L786 227L788 225L793 228L797 235L797 239L799 239L804 236L808 237L811 234L816 235L818 233L825 238L832 240L834 244L843 243L845 239L851 237L860 241L866 240L873 243L879 251L878 255L884 261L887 268L889 267L890 273L898 274L899 267L904 267L911 270L911 273L914 278L917 274L922 277L931 277L936 271L941 269L945 271L945 274L948 277L956 280L958 283L964 283L968 281L979 282L999 289L993 307L989 309L987 312L984 313L983 317L973 329L974 340L971 343L969 353L971 360L967 363L967 370L962 378L960 386L960 392L963 398L963 401L960 411L960 415L958 423L959 428L957 431L958 435L964 442L964 445L956 450L958 452L956 453L957 455L955 456L951 456L952 459L950 462L938 465L933 462L934 457L921 456L918 458L920 462L915 465L911 473L921 471L924 475L918 480L918 485L900 503L898 511L881 520L881 540L858 561L860 565L854 574L854 579L860 585L858 598L849 602L847 604L849 607L848 612L862 609L872 599L872 596L869 596L867 591L871 584L873 581L880 580L886 575L897 573L910 578L908 585L914 594L910 603L910 609L918 611L917 617L922 618L928 624L931 631L925 639L920 640L919 642L917 641L914 643L913 648L914 655L918 658L928 663L927 669L930 677L945 687L940 697L941 704L937 710L935 708L930 710L926 715L923 716L924 718L921 720L913 717L903 724L907 731L912 733L915 745L923 750L934 751L936 753L935 757L940 768L933 769L931 773L932 775L924 786L926 793L931 797L928 799L927 804L937 818L941 818L950 821L964 827L966 829L991 822L990 826L995 834L992 837L990 843L980 855L979 858L981 866L979 867L979 869L976 871L974 869L972 870L968 878L962 878L958 883L958 882L954 882L952 888L954 894L953 894L949 892L945 896L945 895L939 896L939 900L934 909L932 908L932 910L926 911L923 910L921 912L921 918L917 919L911 928L919 927L917 930L918 935L913 938L911 937L907 937L905 941L896 942L893 945L894 948L886 945L881 946L877 949L876 954L879 954L879 955L872 956L875 953L873 950L866 951L865 948L858 947L859 945L854 946L860 951L854 952L852 955L846 951L848 948L839 944L837 940L834 940L832 943L829 942L825 937L812 938L810 937L812 931L809 924L806 922L801 925L785 925L782 920L784 916L796 914L800 908L799 906L793 908L790 902L785 902L783 900L782 907L785 909L786 914L781 916L776 913L771 915L770 918L771 922L774 921L770 924L768 920L762 915L761 904L757 898L759 904L761 916L767 922L767 924L765 924L749 923L747 921L748 915L742 912L734 913L715 912L711 909L710 907L711 904L709 902L697 903L680 918L670 922L661 933L651 932L646 935L629 952L623 970L624 974L623 1005L624 1014L631 1017L635 1027L627 1028L622 1024L614 1023L603 1029L595 1030L590 1034L592 1038L584 1036L579 1039L574 1036L572 1032L561 1027L549 1029L543 1035L537 1036L535 1034L532 1026L514 1020L515 1013L519 1012L514 1009L515 1007L506 1006L499 1002L494 1003L493 1007L491 1008L484 995L469 995L464 988L452 985L450 986L441 980L434 979L431 979L428 981L428 987L426 990L429 993L427 996L406 996L404 992L397 997L394 992L388 990L371 994L365 991L362 982L356 982L349 976L340 981L331 979L331 982L328 983L322 974L315 970L314 963L299 962L292 957L282 955L270 947L272 942L267 944L265 950L259 950L255 945L262 935L263 927L261 924L258 925L253 922L250 922L249 925L246 926L244 923L244 920L242 919L236 920L235 917L232 914L233 909L234 910L243 908L249 904L259 889L280 810L283 788L283 782L289 770L296 772L300 770L299 765L291 758L286 765L283 774L298 679L301 672L304 670L305 676L315 684L326 698L328 719L334 730L340 737L341 746L342 747L342 738L338 732L345 736L344 732L337 729L333 724L330 695L325 682L303 660L295 654L291 654L293 645L298 644L311 654L301 644L299 637L306 632L304 628L306 626L303 620L306 622L308 618L305 616L305 611L302 609L303 608L301 605L297 604L296 602L299 597L304 594L305 589L303 586L300 586L297 587L297 591L295 590L292 586L286 582L279 583L277 576L266 572L266 570L256 565L254 560L254 565L252 553L246 542L243 540L236 530L231 527L231 519L243 504L240 497L224 491L230 488L231 477L234 475L242 474L250 477L249 478L258 484L264 485L259 484L251 475L243 472L233 472L222 479L216 474L209 476L203 472L208 473L211 471L208 466L206 469L205 464L202 462L209 459L211 460L211 461L215 458L211 457L212 456L208 454L208 450L218 449L206 446L198 447L198 447L202 443L198 444L199 446L195 445L194 448L183 447L180 443L177 441L181 440L182 443L184 443L185 440L190 443L194 437L193 433L193 437L188 434L191 435L190 433L187 432L177 437L177 435L175 436L176 432L173 429L175 440L171 436L170 438L170 435L170 438L165 438L162 435L161 444L164 449L160 448L160 435L156 430L158 426L163 423L163 420L162 421L162 418L158 418L160 422L156 424L157 425L155 428L152 425L145 423L151 424L145 421L152 413L144 418L145 421L138 422L133 413L127 412L119 408L115 410L109 408L107 402L102 397L100 396L101 398L98 402L97 401L99 400L96 401L91 398L90 393L89 396L91 399L87 400L85 398L85 402L87 403L85 405L71 404L73 398L68 385L61 379L58 381L56 378L47 376L49 372L75 370L80 371L81 368L80 362L74 357L67 355L63 361L61 362L62 352L57 351L57 349L61 349L62 344L64 344L63 348L65 349L72 349L75 351L84 350L82 351L83 352L89 350L79 348L84 343L70 345L75 340L83 336L60 343L53 340L52 343L47 342L47 332L50 328L48 326L49 322L55 317L59 316L63 319L62 314L67 315L65 312L77 311L75 310L82 308L85 310L84 312L89 311L93 312L91 311L94 308L101 308L102 309L103 306L109 304L110 313L115 311L113 312L117 317L117 310L119 312L121 305L137 312L138 307L142 306L139 300L144 295L152 300L162 296L165 293L166 295L165 302L171 295L175 294L176 299L171 306L176 300L181 300L178 304L186 307L184 310L192 320L193 326L200 331L198 334L202 337L203 333L207 333L211 328L219 324L217 322L225 323L230 318L233 321L229 325L230 326L235 323L237 331L239 327L240 331L241 328L244 328L242 325L249 324L253 331L253 340L257 338L255 336L254 331L256 333L251 325L254 320L257 319L265 318L263 326L268 329L279 329L284 327L300 328L297 325L294 325L286 316L286 307L283 304L288 295L287 292L289 284L292 284L289 283L286 286L285 284L285 276L288 272L286 272L285 263L290 263L285 261L284 263L281 256L282 255L279 250L280 251L280 247L278 249L274 246L275 244L271 244L272 237L268 227L270 224L272 218L269 213L264 211L265 206L272 207L274 210L288 214L288 215L291 214L295 214L298 211L303 209L313 212L315 220L313 223L310 224L309 227L318 243L317 250L319 249L321 251L323 251L323 247L325 245L335 247L343 250L360 253L363 251L373 254L387 261L404 256L415 247L433 244L439 240L434 243L428 243L414 240L409 236L418 215L448 199L453 197L459 198L493 187L510 171L515 161L525 164L523 162L525 161L522 160L516 154L517 146L519 143L521 144L517 140L519 126L522 124L520 121L519 110L522 97L520 88L525 86L531 80L544 74L559 72L572 68L577 68L587 65ZM294 628L297 633L294 643L291 635L283 626L283 623L280 615L283 616L290 622L292 621L294 628ZM291 604L279 598L274 598L270 592L275 592L277 594L275 593L275 596L281 595L280 596L281 597L291 600L293 604L291 604ZM226 508L230 511L230 517L225 509L222 510L219 502L226 504L226 508ZM160 465L164 466L163 468L161 469L152 466L150 460L149 458L151 457L160 465Z"/></clipPath></defs>
+      <path class="corse" d="M1079 1036L1077 1032L1088 1028L1083 1023L1081 1024L1084 1021L1082 1020L1077 1022L1076 1017L1085 1011L1085 1002L1089 999L1088 994L1094 995L1095 990L1112 984L1120 975L1129 975L1135 980L1138 971L1137 965L1134 961L1138 951L1136 943L1142 941L1146 944L1149 964L1147 983L1150 989L1154 990L1151 985L1155 991L1161 1037L1160 1041L1150 1059L1152 1087L1148 1097L1144 1096L1143 1098L1144 1100L1148 1098L1149 1101L1142 1107L1144 1114L1139 1116L1139 1121L1142 1118L1139 1126L1129 1122L1131 1119L1126 1116L1127 1114L1124 1116L1124 1115L1115 1114L1108 1110L1108 1108L1103 1107L1101 1103L1103 1098L1109 1096L1113 1091L1101 1090L1101 1087L1093 1089L1094 1087L1090 1086L1094 1085L1094 1080L1100 1077L1097 1075L1100 1074L1099 1072L1101 1068L1097 1065L1085 1070L1086 1066L1083 1063L1088 1061L1088 1057L1095 1052L1091 1046L1087 1047L1079 1042L1082 1040L1079 1040L1079 1036Z"/>
+      <g clip-path="url(#coupe-f)">
+        <path class="z-camion" d="M0 0H1180V1140H0z"/><path class="z-train" id="z-train" d="M1182 125.7L1182.2 126L1187 138L1189 150L1190.1 162L1190.8 174L1191.3 186L1191.7 198L1191.9 210L1192.1 222L1192.3 234L1192.4 246L1192.6 258L1192.6 270L1192.7 282L1192.8 294L1192.9 306L1192.9 318L1192.9 330L1193 342L1193 354L1193 366L1193.1 378L1193.1 390L1193.1 402L1193.1 414L1193.1 426L1193.1 438L1193.1 450L1193.1 462L1193 474L1192.9 486L1192.8 498L1192.6 510L1192.4 522L1192.2 534L1191.8 546L1191.3 558L1190.4 570L1188.7 582L1183.6 594L1182 595.7L1170 594.2L1168.6 594L1158 592.6L1146 591.1L1134 589.4L1122 587.7L1110 586L1098 585.3L1086 584.8L1074 584.2L1062 583.8L1050 583L1038 582.5L1026 590.5L1020.9 594L1014 598.5L1002.7 606L1002 606.5L990 614.2L984.4 618L978 622L966 629.8L965.6 630L954 637.2L946.6 642L942 644.7L930 652.1L927 654L918 659.2L906.6 666L906 666.3L894 673L885.1 678L882 679.7L870 685.7L861.6 690L858 693.7L848.9 702L846 705.2L838.9 714L834 719.3L828.5 726L822 732.6L817.4 738L810 744.7L804.9 750L798 755.1L788.7 762L786 763.4L774 768L762 769L750 765.7L741.8 762L738 759.4L726 750.8L724.8 750L714 740.2L711.3 738L702 728.5L699.2 726L690 717.6L686.3 714L678 708.9L666.5 702L666 701.7L654 696.5L642 700L636.3 702L630 704.2L618 707.3L606 709.5L594 711L582 711.9L570 712.2L558 712.2L546 711.9L534 711.2L522 710.3L510 709.3L501.7 714L506.2 726L510 734.2L511.6 738L516.8 750L521.9 762L522 762.2L526.6 774L531.1 786L534 793.8L535.4 798L539.2 810L542.6 822L545.5 834L546 836.4L547.8 846L549.4 858L550.3 870L550.3 882L549.4 894L547.5 906L546 912.8L544.8 918L541 930L536.5 942L534 947.9L531.1 954L525.1 966L522 971.9L518.4 978L511.3 990L510 992.1L503.5 1002L498 1010.5L495.5 1014L487.1 1026L486 1027.7L478.4 1038L474 1044.2L469.5 1050L462 1060L460.4 1062L451.1 1074L450 1075.5L441.6 1086L438 1090.7L432 1098L426 1105.6L422.3 1110L414 1120.2L412.5 1122L402.6 1134L402 1134.8L392.6 1146L390 1146.9L378 1149.8L366 1151.4L354 1152.4L342 1153.1L330 1153.6L318 1154L306 1154.3L294 1154.6L282 1154.8L270 1155L258 1155.1L246 1155.2L234 1155.3L222 1155.4L210 1155.5L198 1155.6L186 1155.6L174 1155.7L162 1155.8L150 1155.8L138 1155.8L126 1155.9L114 1156L102 1156.1L90 1156.2L78 1156.3L66 1156.3L54 1156.4L42 1156.4L30 1156.5L18 1156.5L6 1156.5L-4.5 1146L-4.6 1134L-4.6 1122L-4.7 1110L-4.7 1098L-4.8 1086L-4.8 1074L-4.8 1062L-4.9 1050L-4.9 1038L-4.9 1026L-4.9 1014L-5 1002L-5 990L-5 978L-5 966L-5 954L-5 942L-5 930L-5 918L-5.1 906L-5.1 894L-5.1 882L-5 870L-5 858L-5 846L-4.9 834L-4.9 822L-4.8 810L-4.8 798L-4.7 786L-4.6 774L-4.5 762L-4.4 750L-4.2 738L-4 726L-3.8 714L-3.4 702L-3 690L-2.2 678L-1.1 666L1.3 654L6 644.4L16.4 642L18 641.7L30 639L42 636.3L54 633.7L66 631.1L71.4 630L78 628.7L90 626.3L102 623.9L114 621.7L126 619.5L134.3 618L138 617.4L150 615.4L162 613.5L174 611.8L186 610.2L198 608.7L210 607.3L222 606.1L223.3 606L234 605.1L246 604.3L258 603.6L270 603.2L282 603L294 603L306 603.3L318 603.8L330 604.6L342 605.7L345.1 606L354 607L366 608.7L378 610.6L390 612.8L402 615.4L413.2 618L414 618.2L426 621.3L438 624.7L450 619L451.1 618L462 608L464.1 606L474 597.3L477.8 594L486 587.2L492.2 582L498 577.5L507.7 570L510 568.3L522 559.7L524.4 558L534 551.6L542.7 546L546 544L558 536.9L563.3 534L570 528.8L582 523.4L585.3 522L583 510L582 506.8L579.5 498L576.2 486L572.8 474L570 464.4L569.4 462L566.3 450L563.2 438L560.3 426L558 416.6L557.5 414L555 402L552.8 390L551 378L549.6 366L548.9 354L549.2 342L550.8 330L553.6 318L558 310.9L560.9 306L570 294.6L570.7 294L570 291.2L568.6 282L570 279.1L582 271.7L587.3 270L589.6 258L594 251.2L606 247.8L618 252.1L628.5 258L630 259.4L642 266.5L649.5 270L654 270.5L657.3 270L654 262.2L652.6 258L648.4 246L643.7 234L642 230.1L639.4 222L635.2 210L630.5 198L630 197L626.8 186L623.1 174L618.9 162L618 159.9L616.2 150L614.6 138L618 135.5L630 135.7L639.3 138L642 139.7L642.6 138L654 130.3L666 135.5L669 138L675.8 150L678 156.8L679.9 162L682.8 174L685.2 186L687.4 198L689.4 210L690 214.4L691.1 222L692.7 234L694.2 246L695.7 258L697.1 270L698.5 282L700.9 294L702 294.9L710.1 306L714 309.3L725.8 318L726 318.1L738 325.6L744.9 330L750 333.7L761.4 342L762 342.5L774 351.9L777.5 354L786 356.6L795.6 354L798 346.1L798.8 342L801.4 330L804.4 318L808 306L810 300.8L812.4 294L818.2 282L822 276.6L826.6 270L834 263L841.6 258L846 255.6L858 252.2L870 251.2L882 251.7L894 253.3L906 253.8L915.2 246L918 243.8L930 234.5L930.7 234L942 226L948.2 222L954 218.2L966 211.1L967.9 210L978 204.4L990 198.1L990.3 198L1002 192.2L1014 186.6L1015.5 186L1026 181.3L1038 176.2L1043.6 174L1050 171.4L1062 166.7L1074 162.1L1074.3 162L1086 157.7L1098 153.4L1107.8 150L1110 149.2L1122 145.1L1134 141.1L1143.5 138L1146 137.2L1158 133.3L1170 129.5L1181.2 126Z"/><path class="z-peniche" id="z-peniche" d="M618 135.5L630 135.7L639.3 138L642 139.7L642.6 138L654 130.3L666 135.5L669 138L675.8 150L678 156.8L679.9 162L682.8 174L685.2 186L687.4 198L689.4 210L690 214.4L691.1 222L692.7 234L694.2 246L695.7 258L697.1 270L698.5 282L690 287.8L678 284.7L672.7 282L666 272.7L657.3 270L654 262.2L652.6 258L648.4 246L643.7 234L642 230.1L639.4 222L635.2 210L630.5 198L630 197L626.8 186L623.1 174L618.9 162L618 159.9L616.2 150L614.6 138ZM594 251.2L606 247.8L618 252.1L628.5 258L630 259.7L642 266.5L649.5 270L642 271L630 275.1L618 276.4L606 276.8L594 274.3L587.3 270L589.6 258ZM846 255.6L858 252.2L870 251.2L882 251.7L894 253.3L901.9 258L901.1 270L897.3 282L894 290.7L892.7 294L887.1 306L882 315.5L880.4 318L872.8 330L870 334.4L864.2 342L858 350.8L855.2 354L846 365.9L845.8 366L834 370.5L822 366.2L821.5 366L810 360.9L798 354.9L796.2 354L798 346.1L798.8 342L801.4 330L804.4 318L808 306L810 300.8L812.4 294L818.2 282L822 276.6L826.6 270L834 263L841.6 258ZM570 279.1L582 271.7L590.7 282L582 286L570 286.9L568.6 282ZM714 316L723.7 318L726 318.3L738 325.6L744.9 330L750 333.7L761.4 342L762 342.5L774 351.9L776.7 354L774 358.5L770.6 366L762 373.6L757.4 378L750 384.4L744 390L738 395.2L730.5 402L726 405.8L716.7 414L714 416.4L702.8 426L702 426.7L690 433.8L682 426L678 420.2L674.7 414L667.4 402L666 400L661.1 390L654.7 378L654 376.8L650.5 366L648.8 354L654 344L656.7 342L666 335.1L677.1 330L678 329.5L690 324.8L702 320.6L709.8 318ZM942 411L954 409.2L966 411.7L971.1 414L978 419.2L986.7 426L990 430L998.1 438L1002 443.1L1008.3 450L1014 457.7L1017.8 462L1026 472.8L1027 474L1036.1 486L1038 488.8L1045 498L1050 505.1L1053.8 510L1062 521.3L1062.5 522L1071.2 534L1074 538.1L1079.9 546L1086 554.7L1088.5 558L1097 570L1098 571.4L1105.6 582L1098 583.4L1086 584.8L1074 584.2L1062 583.5L1050 582.5L1045 582L1038 581L1026 575.8L1014 570.5L1013 570L1002 565L990 559.3L987.5 558L978 553.4L966 547.4L963.9 546L954 540.7L942.4 534L942 533.6L930.2 522L930 521.7L920.4 510L918 501.5L916.1 498L910.5 486L906 476.1L904.4 474L899.9 462L895.7 450L894 443.8L892.7 438L894 434.9L906 427.6L908.4 426L918 421.2L930 415.2L932.4 414ZM654 490.2L666 491.6L678 494.4L690 497.2L692.9 498L702 500L714 502.7L726 505.3L738 508.1L745.8 510L750 510.8L762 513.3L774 511.6L776.1 510L786 504.8L798 505L810 506L822 507.4L834 508.9L842.5 510L846 510.6L858 512.5L870 514.3L882 516.1L894 517.9L906 519.6L918 521.4L922.1 522L929.1 534L918 537.7L906 540.1L894 545.7L893.6 546L882 553.1L874.6 558L870 560.6L858 568L855.2 570L846 575.3L835.4 582L834 582.7L822 589.6L815.3 594L810 596.6L798 603L793 606L786 610.8L776.4 618L774 620.2L767.4 630L762 634.3L750 639.3L738 639.4L726 638.2L714 636.6L702 634.9L690 633.1L678 631.3L677.7 630L674.9 618L671.4 606L666.1 594L666 593.9L662.2 582L658.3 570L654.1 558L654 557.7L647.8 546L642 536.4L640.5 534L630.5 522L631.5 510L642 499.6L645.3 498ZM678 660.9L690 663.8L698.2 666L702 666.8L714 669.6L726 672.3L738 673.7L749.2 678L750 678.1L762 680.5L774 682.5L786 684L798 685.3L810 686.6L822 687.8L834 689L844.3 690L846 690.7L848.9 702L846 705.2L838.9 714L834 719.3L828.5 726L822 732.6L817.4 738L810 744.7L804.9 750L798 755.1L788.7 762L786 763.4L774 768L762 769L750 765.7L741.8 762L738 759.4L726 750.8L724.8 750L714 740.2L711.3 738L702 728.5L699.2 726L690 717.6L686.3 714L678 708.9L666.5 702L666 701.7L658.1 690L664.4 678L666 674.9L675.3 666Z"/>
+      </g>
+      <g class="terminaux" id="terminaux"><circle cx="581" cy="325" r="4.5"/><circle cx="773" cy="487" r="4.5"/><circle cx="768" cy="662" r="4.5"/><circle cx="973" cy="331" r="4.5"/><circle cx="341" cy="757" r="4.5"/><circle cx="492" cy="887" r="4.5"/><circle cx="630" cy="647" r="4.5"/><circle cx="275" cy="388" r="4.5"/><circle cx="264" cy="901" r="4.5"/><circle cx="619" cy="137" r="4.5"/><circle cx="477" cy="249" r="4.5"/><circle cx="529" cy="300" r="4.5"/><circle cx="567" cy="304" r="4.5"/><circle cx="571" cy="280" r="4.5"/><circle cx="600" cy="258" r="4.5"/><circle cx="583" cy="322" r="4.5"/><circle cx="580" cy="338" r="4.5"/><circle cx="657" cy="353" r="4.5"/><circle cx="749" cy="887" r="4.5"/><circle cx="769" cy="854" r="4.5"/><circle cx="766" cy="753" r="4.5"/><circle cx="761" cy="703" r="4.5"/><circle cx="763" cy="662" r="4.5"/><circle cx="754" cy="631" r="4.5"/><circle cx="761" cy="598" r="4.5"/><circle cx="762" cy="544" r="4.5"/><circle cx="784" cy="512" r="4.5"/><circle cx="594" cy="126" r="4.5"/><circle cx="619" cy="137" r="4.5"/><circle cx="619" cy="119" r="4.5"/><circle cx="658" cy="141" r="4.5"/><circle cx="973" cy="334" r="4.5"/><circle cx="957" cy="423" r="4.5"/><circle cx="851" cy="278" r="4.5"/></g>
+      <path class="ligne ligne-fond" id="ligne-fond"/><path class="ligne" id="ligne"/><path class="ligne ligne-camion" id="ligne-camion"/>
+      <g class="quais"><circle cx="414" cy="241" r="10"/><text x="430" y="201" text-anchor="end">Le Havre</text><circle cx="563" cy="73" r="10"/><text x="543" y="71" text-anchor="end">Dunkerque</text><circle cx="711" cy="43" r="10"/><text x="731" y="53" text-anchor="start">Anvers</text><circle cx="770" cy="917" r="10"/><text x="770" y="969" text-anchor="middle">Fos</text></g>
+    </svg>
+    <p class="etiquette" id="etiquette" aria-hidden="true">Lyon</p>
+    <div class="point depot" id="depot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l3.2 3.6H8.8zM12 22l-3.2-3.6h6.4zM2 12l3.6-3.2v6.4zM22 12l-3.6 3.2V8.8z"/><circle cx="12" cy="12" r="2.4"/></svg></div>
+  </div>
+
+  <div class="etape etape-1" data-etape="0">
+    <div class="bloc">
+      <h2 id="t-conteneur">Camion, train <br>ou péniche&#8239;?</h2>
+      <p class="texte">De Shanghai au Havre, un conteneur fait 19&#8239;000&nbsp;km de mer et émet 1,4&nbsp;tonne de CO<sub>2</sub>. Du Havre à Lyon, un seul camion en émet presque autant, retour compris. Choisissez pour Lyon.</p>
+      <div class="modes" id="modes" role="group" aria-label="Choisir un mode de transport">
+        <button type="button" class="mode m-camion" data-mode="camion"><b>Camion</b> <span class="cout" data-m="camion-cout">le plus cher</span> <span class="kg" data-m="camion-kg">635&nbsp;kg de CO<sub>2</sub></span></button>
+        <button type="button" class="mode m-train" data-mode="train"><b>Train</b> <span class="cout" data-m="train-cout">37&nbsp;% moins cher</span> <span class="kg" data-m="train-kg">131&nbsp;kg de CO<sub>2</sub></span></button>
+        <button type="button" class="mode m-peniche" data-mode="peniche"><b>Péniche</b> <span class="cout" data-m="peniche-cout">34&nbsp;% moins cher</span> <span class="kg" data-m="peniche-kg">191&nbsp;kg de CO<sub>2</sub></span></button>
+      </div>
+      <p class="ou"><label for="ville">Votre entrepôt</label> <select id="ville"><option>Agen</option><option>Alençon</option><option>Amiens</option><option>Angers</option><option>Angoulême</option><option>Annecy</option><option>Arras</option><option>Aurillac</option><option>Auxerre</option><option>Avignon</option><option>Bar-le-Duc</option><option>Bayonne</option><option>Beauvais</option><option>Belfort</option><option>Besançon</option><option>Béziers</option><option>Blois</option><option>Bordeaux</option><option>Bourg-en-Bresse</option><option>Bourges</option><option>Brest</option><option>Brive</option><option>Caen</option><option>Calais</option><option>Carcassonne</option><option>Chalon-sur-Saône</option><option>Châlons-en-Champagne</option><option>Chambéry</option><option>Charleville-Mézières</option><option>Chartres</option><option>Châteauroux</option><option>Chaumont</option><option>Cherbourg</option><option>Cholet</option><option>Clermont-Ferrand</option><option>Colmar</option><option>Compiègne</option><option>Digne</option><option>Dijon</option><option>Dunkerque</option><option>Épinal</option><option>Évreux</option><option>Évry</option><option>Gap</option><option>Grenoble</option><option>La Roche-sur-Yon</option><option>La Rochelle</option><option>Laval</option><option>Le Havre</option><option>Le Mans</option><option>Le Puy-en-Velay</option><option>Lille</option><option>Limoges</option><option>Lorient</option><option selected>Lyon</option><option>Mâcon</option><option>Marseille</option><option>Mende</option><option>Metz</option><option>Mont-de-Marsan</option><option>Montargis</option><option>Montauban</option><option>Montluçon</option><option>Montpellier</option><option>Moulins</option><option>Mulhouse</option><option>Nancy</option><option>Nantes</option><option>Nevers</option><option>Nice</option><option>Nîmes</option><option>Niort</option><option>Orléans</option><option>Paris</option><option>Pau</option><option>Périgueux</option><option>Perpignan</option><option>Poitiers</option><option>Quimper</option><option>Reims</option><option>Rennes</option><option>Rodez</option><option>Roissy</option><option>Rouen</option><option>Saint-Brieuc</option><option>Saint-Étienne</option><option>Saint-Lô</option><option>Saint-Nazaire</option><option>Saint-Quentin</option><option>Sens</option><option>Strasbourg</option><option>Tarbes</option><option>Toulon</option><option>Toulouse</option><option>Tours</option><option>Troyes</option><option>Valence</option><option>Valenciennes</option><option>Vannes</option><option>Vesoul</option></select></p>
+      <p class="vh" id="dit-mode" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="etape etape-2" data-etape="1">
+    <div class="bloc">
+      <h2>Carbone ou&nbsp;délai&#8239;?</h2>
+      <p class="texte">Lequel change la carte&#8239;? Montez le prix du carbone, puis celui d’un jour. Le train arrive deux jours après le camion, la péniche trois.</p>
+      <div class="reglage"><p><label for="r-co2">Prix du carbone</label> <output for="r-co2" id="o-co2">0&nbsp;€ la tonne</output></p><input id="r-co2" type="range" min="0" max="300" step="10" value="0"></div>
+      <div class="reglage"><p><label for="r-jour">Prix d’un jour d’attente</label> <output for="r-jour" id="o-jour">0&nbsp;€</output></p><input id="r-jour" type="range" min="0" max="150" step="5" value="0"></div>
+      <div class="surcout"><p class="texte">Au Havre et à Fos, la péniche paie en plus 50 à 60&nbsp;€ par manutention.</p>
+      <button type="button" class="bascule" id="b-surcout" aria-pressed="false">Supprimer ce surcoût</button></div>
+      <div><p class="legende">Le moins cher, en part de la carte</p>
+      <p class="parts" id="parts"><span class="m-camion" style="--w:50"><b data-m="p-camion">50&nbsp;%</b> camion</span><span class="m-train" style="--w:38"><b data-m="p-train">38&nbsp;%</b> train</span><span class="m-peniche" style="--w:12"><b data-m="p-peniche">12&nbsp;%</b> péniche</span></p></div>
+    </div>
+  </div>
+
+  </div>
+  <div class="suite">
+    <h2 class="moi-titre">Moi, je passe au train à <span class="chiffre">170&nbsp;km.</span></h2>
+    <div class="seuils">
+      <div class="seuil s-usine"><p><b>500&nbsp;km</b> d’usine à usine, deux camions</p><div aria-hidden="true"><i class="m-camion" style="--w:10"></i><i class="m-train" style="--w:80"></i><i class="m-camion" style="--w:10"></i></div></div>
+      <div class="seuil s-port"><p><b>170&nbsp;km</b> du port à l’entrepôt, un seul camion</p><div aria-hidden="true"><i class="m-train" style="--w:29"></i><i class="m-camion" style="--w:5"></i></div></div>
+    </div>
+    <div class="deux">
+      <p class="texte">Le guide du transport combiné demande au moins 500&nbsp;km. C’est vrai pour une caisse qui part d’une usine, avec un camion à chaque bout. Un conteneur descend du bateau au terminal&nbsp;: il ne reste qu’un camion, et 170&nbsp;km suffisent si l’entrepôt est à 25&nbsp;km du train.</p>
+      <p class="texte">Le carbone à 100&nbsp;€ la tonne ne rapproche ce seuil que de 9&nbsp;km. Deux jours d’attente à 50&nbsp;€ l’éloignent de 44. Je négocie donc le délai avant de compter sur une taxe.</p>
+    </div>
+    <details><summary>Ce que le prix ne dit pas</summary>
+      <p>Dans les ports français, le train ne prend que 4 à 16&nbsp;% du trafic avec l’intérieur du pays. Mon calcul suppose un train déjà rempli. Or des lignes n’ont que trois à cinq départs par semaine, et les trains combinés arrivent plus souvent en retard que les autres trains de fret.</p>
+      <p>Au Havre et à Fos, la péniche paie 50 à 60&nbsp;€ de plus à chaque manutention. Sans ce surcoût, son territoire double. Un projet de loi veut le répartir autrement. Fin novembre 2026, l’Assemblée nationale ne l’avait pas encore voté.</p>
+      <p>Coûts publics de 2024, institut KiM du ministère néerlandais des transports. Pour un camion du Havre à Paris ou à Lyon, les coûts français du CNR repris par le site Cotafret donnent le même prix à 6&nbsp;% près. Émissions de l’ADEME pour 13&nbsp;tonnes par conteneur, route de mer par Suez, même prix de mer pour les quatre ports. Sur 20&#8239;000 tirages, le seuil reste entre 130 et 260&nbsp;km neuf fois sur dix. D’usine à usine, le même calcul donne 430&nbsp;km. Autres sources&nbsp;: ART, GNTC, Sénat, Assemblée nationale.</p>
+    </details>
+  </div>
+</section>
+
+<!-- 3. La route du pétrolier -->
 <section class="cap" id="suez" aria-labelledby="t-suez">
   <div class="mer">
     <svg class="monde" viewBox="750 40 900 1190" role="img" aria-label="Carte de l'Afrique et de l'Europe avec les deux routes de Fujairah à Rotterdam, par le canal de Suez et par le cap de Bonne-Espérance">
@@ -441,7 +651,7 @@ sup { font-size: .7em; line-height: 0; }
   </div>
 </section>
 
-<!-- 3. Les livraisons d'Airbus -->
+<!-- 4. Les livraisons d'Airbus -->
 <section class="airbus" id="airbus" aria-labelledby="t-airbus">
   <div class="cible" aria-hidden="true"><span>Ici, l’année finit à 850 avions ou plus.</span></div>
   <div class="entete">
@@ -477,7 +687,7 @@ sup { font-size: .7em; line-height: 0; }
   </div>
 </section>
 
-<!-- 4. Parcours -->
+<!-- 5. Parcours -->
 <section class="parcours" id="parcours" aria-labelledby="t-parcours">
   <h2 id="t-parcours">Depuis 2022, je travaille <br>et j’étudie en même temps.</h2>
   <div class="agenda">
@@ -501,20 +711,22 @@ sup { font-size: .7em; line-height: 0; }
     <p>SQL, Python, Power&nbsp;BI, Excel et VBA.</p>
     <p>Français, anglais, arabe et espagnol.</p>
     <p>ACP Transport fluvial international, VNF, 2026. Membre de l’ASCM.</p>
+    <p>J’approfondis la Chine industrielle et le transport multimodal bas carbone.</p>
   </div>
 </section>
 
-<!-- 5. Fin -->
+<!-- 6. Fin -->
 <section class="fin" id="contact" aria-labelledby="t-fin">
-  <div class="colonnes" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="colonnes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="doublable" data-double="fixe">
     <div class="ouverture">
       <h2 id="t-fin">Contredisez-<br>moi.</h2>
-      <p class="chapo">Prenez une des trois décisions et attaquez-la. <br class="large">Je réponds sur LinkedIn, fichier Excel à l’appui.</p>
+      <p class="chapo">Prenez une des quatre décisions et attaquez-la. <br class="large">Je réponds sur LinkedIn, fichier Excel à l’appui.</p>
       <p class="liens"><a href="https://www.linkedin.com/in/youssouf-bechir-youssouf">LinkedIn</a> <a href="https://github.com/Youssouf55">GitHub</a> <button type="button" class="lien" id="imprimer">Imprimer ma fiche</button></p>
     </div>
     <div class="prix">
       <div class="col"><p><b>Aucune</b><span>offre signée avant d’avoir négocié&nbsp;A.</span><span data-t="bilan-offre">Vous n’avez rien signé.</span></p></div>
+      <div class="col"><p><b>170&nbsp;km</b><span>du port, et je passe au train.</span><span data-t="bilan-mode"></span></p></div>
       <div class="col"><p><b>1,9&nbsp;%</b><span>de prime de guerre, et je quitte Suez.</span></p></div>
       <div class="col"><p><b>844</b><span>avions en 2026.</span><span data-t="bilan-pari">Votre pari&nbsp;: 819.</span></p></div>
     </div>
@@ -526,10 +738,11 @@ sup { font-size: .7em; line-height: 0; }
   <h2>Youssouf Bechir</h2>
   <p>Chargé de mission Pricing chez GEODIS, en master TLTE à Sorbonne Université</p>
   <p>linkedin.com/in/youssouf-bechir-youssouf<br>github.com/Youssouf55</p>
-  <h3>Trois décisions, trois seuils</h3>
+  <h3>Quatre décisions, quatre seuils</h3>
   <table>
     <tr><th>Question</th><th>Sa réponse</th><th>Ce qui la renverse</th><th>La vôtre</th></tr>
     <tr><td>Trois offres pour 78 convois lourds par an (cas d’exemple)</td><td>N’en signer aucune, négocier A d’abord</td><td>Une demi-journée d’attente par convoi fait passer A derrière C</td><td data-t="f-offre">&nbsp;</td></tr>
+    <tr><td>Un conteneur de Shanghai, livré en France en camion, en train ou en péniche</td><td>En train, quand un terminal est à 25&nbsp;km de l’entrepôt</td><td>Moins de 170&nbsp;km entre le port et l’entrepôt</td><td data-t="f-mode">&nbsp;</td></tr>
     <tr><td>Un pétrolier de Fujairah à Rotterdam, Suez ou le Cap</td><td>Suez, tant que la prime de guerre reste basse</td><td>1,9&nbsp;% de la valeur du navire</td><td>&nbsp;</td></tr>
     <tr><td>Les livraisons d’Airbus en 2026</td><td>844 avions, calculé le 4 octobre 2026</td><td>Plus de 135 livraisons en décembre</td><td data-t="f-pari">&nbsp;</td></tr>
   </table>
@@ -650,6 +863,137 @@ sup { font-size: .7em; line-height: 0; }
 
   racine.Modele = { cout: cout, affiche: affiche, gagnante: gagnante, territoire: territoire, voyage: voyage,
     seuilPrime: seuilPrime, NAVIRE: NAVIRE, AIRBUS: AIRBUS, CONVOIS: CONVOIS };
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>
+window.FRANCE = {"France":"M587 65L589 74L593 79L590 84L591 92L593 95L598 96L604 104L612 108L616 103L629 99L637 111L636 113L639 127L646 131L654 128L655 129L655 132L663 133L666 136L667 150L669 153L674 147L680 147L684 149L691 147L698 153L700 157L704 156L706 158L702 162L700 171L704 171L706 179L701 183L701 188L706 190L712 190L725 192L739 186L740 175L749 166L750 168L754 169L753 175L752 174L750 177L748 189L753 194L752 200L753 207L755 208L761 207L770 211L776 219L782 218L786 221L786 227L788 225L793 228L797 235L797 239L799 239L804 236L808 237L811 234L816 235L818 233L825 238L832 240L834 244L843 243L845 239L851 237L860 241L866 240L873 243L879 251L878 255L884 261L887 268L889 267L890 273L898 274L899 267L904 267L911 270L911 273L914 278L917 274L922 277L931 277L936 271L941 269L945 271L945 274L948 277L956 280L958 283L964 283L968 281L979 282L999 289L993 307L989 309L987 312L984 313L983 317L973 329L974 340L971 343L969 353L971 360L967 363L967 370L962 378L960 386L960 392L963 398L963 401L960 411L960 415L958 423L959 428L957 431L958 435L964 442L964 445L956 450L958 452L956 453L957 455L955 456L951 456L952 459L950 462L938 465L933 462L934 457L921 456L918 458L920 462L915 465L911 473L921 471L924 475L918 480L918 485L900 503L898 511L881 520L881 540L858 561L860 565L854 574L854 579L860 585L858 598L849 602L847 604L849 607L848 612L862 609L872 599L872 596L869 596L867 591L871 584L873 581L880 580L886 575L897 573L910 578L908 585L914 594L910 603L910 609L918 611L917 617L922 618L928 624L931 631L925 639L920 640L919 642L917 641L914 643L913 648L914 655L918 658L928 663L927 669L930 677L945 687L940 697L941 704L937 710L935 708L930 710L926 715L923 716L924 718L921 720L913 717L903 724L907 731L912 733L915 745L923 750L934 751L936 753L935 757L940 768L933 769L931 773L932 775L924 786L926 793L931 797L928 799L927 804L937 818L941 818L950 821L964 827L966 829L991 822L990 826L995 834L992 837L990 843L980 855L979 858L981 866L979 867L979 869L976 871L974 869L972 870L968 878L962 878L958 883L958 882L954 882L952 888L954 894L953 894L949 892L945 896L945 895L939 896L939 900L934 909L932 908L932 910L926 911L923 910L921 912L921 918L917 919L911 928L919 927L917 930L918 935L913 938L911 937L907 937L905 941L896 942L893 945L894 948L886 945L881 946L877 949L876 954L879 954L879 955L872 956L875 953L873 950L866 951L865 948L858 947L859 945L854 946L860 951L854 952L852 955L846 951L848 948L839 944L837 940L834 940L832 943L829 942L825 937L812 938L810 937L812 931L809 924L806 922L801 925L785 925L782 920L784 916L796 914L800 908L799 906L793 908L790 902L785 902L783 900L782 907L785 909L786 914L781 916L776 913L771 915L770 918L771 922L774 921L770 924L768 920L762 915L761 904L757 898L759 904L761 916L767 922L767 924L765 924L749 923L747 921L748 915L742 912L734 913L715 912L711 909L710 907L711 904L709 902L697 903L680 918L670 922L661 933L651 932L646 935L629 952L623 970L624 974L623 1005L624 1014L631 1017L635 1027L627 1028L622 1024L614 1023L603 1029L595 1030L590 1034L592 1038L584 1036L579 1039L574 1036L572 1032L561 1027L549 1029L543 1035L537 1036L535 1034L532 1026L514 1020L515 1013L519 1012L514 1009L515 1007L506 1006L499 1002L494 1003L493 1007L491 1008L484 995L469 995L464 988L452 985L450 986L441 980L434 979L431 979L428 981L428 987L426 990L429 993L427 996L406 996L404 992L397 997L394 992L388 990L371 994L365 991L362 982L356 982L349 976L340 981L331 979L331 982L328 983L322 974L315 970L314 963L299 962L292 957L282 955L270 947L272 942L267 944L265 950L259 950L255 945L262 935L263 927L261 924L258 925L253 922L250 922L249 925L246 926L244 923L244 920L242 919L236 920L235 917L232 914L233 909L234 910L243 908L249 904L259 889L280 810L283 788L283 782L289 770L296 772L300 770L299 765L291 758L286 765L283 774L298 679L301 672L304 670L305 676L315 684L326 698L328 719L334 730L340 737L341 746L342 747L342 738L338 732L345 736L344 732L337 729L333 724L330 695L325 682L303 660L295 654L291 654L293 645L298 644L311 654L301 644L299 637L306 632L304 628L306 626L303 620L306 622L308 618L305 616L305 611L302 609L303 608L301 605L297 604L296 602L299 597L304 594L305 589L303 586L300 586L297 587L297 591L295 590L292 586L286 582L279 583L277 576L266 572L266 570L256 565L254 560L254 565L252 553L246 542L243 540L236 530L231 527L231 519L243 504L240 497L224 491L230 488L231 477L234 475L242 474L250 477L249 478L258 484L264 485L259 484L251 475L243 472L233 472L222 479L216 474L209 476L203 472L208 473L211 471L208 466L206 469L205 464L202 462L209 459L211 460L211 461L215 458L211 457L212 456L208 454L208 450L218 449L206 446L198 447L198 447L202 443L198 444L199 446L195 445L194 448L183 447L180 443L177 441L181 440L182 443L184 443L185 440L190 443L194 437L193 433L193 437L188 434L191 435L190 433L187 432L177 437L177 435L175 436L176 432L173 429L175 440L171 436L170 438L170 435L170 438L165 438L162 435L161 444L164 449L160 448L160 435L156 430L158 426L163 423L163 420L162 421L162 418L158 418L160 422L156 424L157 425L155 428L152 425L145 423L151 424L145 421L152 413L144 418L145 421L138 422L133 413L127 412L119 408L115 410L109 408L107 402L102 397L100 396L101 398L98 402L97 401L99 400L96 401L91 398L90 393L89 396L91 399L87 400L85 398L85 402L87 403L85 405L71 404L73 398L68 385L61 379L58 381L56 378L47 376L49 372L75 370L80 371L81 368L80 362L74 357L67 355L63 361L61 362L62 352L57 351L57 349L61 349L62 344L64 344L63 348L65 349L72 349L75 351L84 350L82 351L83 352L89 350L79 348L84 343L70 345L75 340L83 336L60 343L53 340L52 343L47 342L47 332L50 328L48 326L49 322L55 317L59 316L63 319L62 314L67 315L65 312L77 311L75 310L82 308L85 310L84 312L89 311L93 312L91 311L94 308L101 308L102 309L103 306L109 304L110 313L115 311L113 312L117 317L117 310L119 312L121 305L137 312L138 307L142 306L139 300L144 295L152 300L162 296L165 293L166 295L165 302L171 295L175 294L176 299L171 306L176 300L181 300L178 304L186 307L184 310L192 320L193 326L200 331L198 334L202 337L203 333L207 333L211 328L219 324L217 322L225 323L230 318L233 321L229 325L230 326L235 323L237 331L239 327L240 331L241 328L244 328L242 325L249 324L253 331L253 340L257 338L255 336L254 331L256 333L251 325L254 320L257 319L265 318L263 326L268 329L279 329L284 327L300 328L297 325L294 325L286 316L286 307L283 304L288 295L287 292L289 284L292 284L289 283L286 286L285 284L285 276L288 272L286 272L285 263L290 263L285 261L284 263L281 256L282 255L279 250L280 251L280 247L278 249L274 246L275 244L271 244L272 237L268 227L270 224L272 218L269 213L264 211L265 206L272 207L274 210L288 214L288 215L291 214L295 214L298 211L303 209L313 212L315 220L313 223L310 224L309 227L318 243L317 250L319 249L321 251L323 251L323 247L325 245L335 247L343 250L360 253L363 251L373 254L387 261L404 256L415 247L433 244L439 240L434 243L428 243L414 240L409 236L418 215L448 199L453 197L459 198L493 187L510 171L515 161L525 164L523 162L525 161L522 160L516 154L517 146L519 143L521 144L517 140L519 126L522 124L520 121L519 110L522 97L520 88L525 86L531 80L544 74L559 72L572 68L577 68L587 65ZM294 628L297 633L294 643L291 635L283 626L283 623L280 615L283 616L290 622L292 621L294 628ZM291 604L279 598L274 598L270 592L275 592L277 594L275 593L275 596L281 595L280 596L281 597L291 600L293 604L291 604ZM226 508L230 511L230 517L225 509L222 510L219 502L226 504L226 508ZM160 465L164 466L163 468L161 469L152 466L150 460L149 458L151 457L160 465Z","ports":[["Le Havre",414,241],["Dunkerque",563,73],["Anvers",711,43],["Fos",770,917]],"rail":[["Valenton",581,325,{"H":255,"F":822}],["Dijon",773,487,{"H":555,"F":523,"A":617}],["Lyon",768,662,{"H":752,"F":321,"A":814}],["Strasbourg",973,331,{"H":745,"F":867,"A":495}],["Bordeaux",341,757,{"H":800,"F":655,"A":970}],["Toulouse",492,887,{"H":955,"F":398,"A":1110}],["Clermont-Ferrand",630,647,{"F":551}],["Rennes",275,388,{"F":1075}],["Bayonne",264,901,{"A":1165}],["Dourges",619,137,{"D":100}]],"eau":[["Rouen",477,249,{"H":125}],["Limay",529,300,{"H":250}],["Gennevilliers",567,304,{"H":332}],["Bruyères-sur-Oise",571,280,{"H":325}],["Longueil-Sainte-Marie",600,258,{"H":375}],["Bonneuil",583,322,{"H":372}],["Évry",580,338,{"H":388}],["Nogent-sur-Seine",657,353,{"H":510}],["Arles",749,887,{"F":45}],["Avignon",769,854,{"F":90}],["Valence",766,753,{"F":215}],["Salaise",761,703,{"F":270}],["Lyon",763,662,{"F":330}],["Villefranche",754,631,{"F":368}],["Mâcon",761,598,{"F":410}],["Chalon",762,544,{"F":470}],["Pagny",784,512,{"F":545}],["Béthune",594,126,{"D":68}],["Dourges",619,137,{"D":109,"A":175}],["Lille",619,119,{"D":125,"A":150}],["Valenciennes",658,141,{"D":165,"A":190}],["Strasbourg",973,334,{"A":770}],["Ottmarsheim",957,423,{"A":870}],["Metz",851,278,{"A":770}]],"villes":[["Agen",430,828],["Alençon",405,357],["Amiens",570,198],["Angers",353,461],["Angoulême",399,665],["Annecy",862,637],["Arras",604,154],["Aurillac",576,749],["Auxerre",663,430],["Avignon",765,857],["Bar-le-Duc",778,321],["Bayonne",259,899],["Beauvais",553,249],["Belfort",909,441],["Besançon",848,488],["Béziers",638,926],["Blois",495,453],["Bordeaux",338,753],["Bourg-en-Bresse",791,606],["Bourges",575,510],["Brest",68,339],["Brive",505,723],["Caen",375,272],["Calais",540,80],["Carcassonne",567,940],["Chalon-sur-Saône",761,542],["Châlons-en-Champagne",720,301],["Chambéry",847,674],["Charleville-Mézières",744,210],["Chartres",509,357],["Châteauroux",520,540],["Chaumont",779,394],["Cherbourg",287,216],["Cholet",326,506],["Clermont-Ferrand",626,655],["Colmar",944,391],["Compiègne",608,250],["Digne",879,837],["Dijon",774,482],["Dunkerque",577,71],["Épinal",876,384],["Évreux",485,293],["Évry",579,338],["Gap",864,786],["Grenoble",833,717],["La Roche-sur-Yon",282,547],["La Rochelle",301,604],["Laval",340,394],["Le Havre",411,239],["Le Mans",412,405],["Le Puy-en-Velay",689,737],["Lille",624,116],["Limoges",485,648],["Lorient",145,417],["Lyon",763,656],["Mâcon",760,594],["Marseille",812,928],["Mende",660,795],["Metz",851,279],["Mont-de-Marsan",340,859],["Montargis",600,408],["Montauban",488,849],["Montluçon",589,593],["Montpellier",691,896],["Moulins",645,567],["Mulhouse",944,427],["Nancy",853,327],["Nantes",277,485],["Nevers",632,521],["Nice",963,877],["Nîmes",729,870],["Niort",355,589],["Orléans",539,419],["Paris",572,313],["Pau",347,925],["Périgueux",441,719],["Perpignan",612,997],["Poitiers",417,563],["Quimper",93,385],["Reims",695,268],["Rennes",273,386],["Rodez",586,814],["Roissy",587,296],["Rouen",483,247],["Saint-Brieuc",196,336],["Saint-Étienne",728,692],["Saint-Lô",322,276],["Saint-Nazaire",228,475],["Saint-Quentin",641,203],["Sens",641,386],["Strasbourg",969,333],["Tarbes",383,934],["Toulon",858,946],["Toulouse",494,896],["Tours",446,474],["Troyes",700,374],["Valence",769,748],["Valenciennes",657,146],["Vannes",189,430],["Vesoul",856,446]]};
+/* Modèle de la quatrième décision : un conteneur maritime, du port à l'entrepôt, en camion, en train ou en péniche.
+   Même calcul que le classeur Excel. Coûts : KiM (institut du ministère néerlandais des transports), prix de 2024. Émissions : ADEME. */
+(function (racine) {
+  'use strict';
+  var F = racine.FRANCE;
+  var TONNES = 13.2;                                       /* chargement moyen d'un camion porte-conteneur, retours à vide compris */
+  /* chaque mode : euros par heure, euros par kilomètre, nombre de conteneurs portés, km/h, heures d'escale par trajet, kg de CO2 par tonne et par km */
+  function mode(an, heures, km, arret, charge, vitesse, escale, co2) {
+    return { h: arret, k: (an - arret * heures) / km, n: charge / TONNES, v: vitesse, e: escale, c: co2 * TONNES };
+  }
+  var CAMION = mode(217771, 2585, 105000, 49.34, 13.2, 65, 1, .0755);
+  var TRAIN = mode(2585718, 3788, 125000, 428.96, 486, 52, 7, .0132);
+  var PENICHE = mode(1328146, 6823, 41398, 116.87, 745, 9.5, 19, .0203);
+  var DETOUR = 1.22, TERMINAL = 140, SURCOUT = 55, JOURS = { train: 2, peniche: 3 };
+  var MER = { H: 19135 * .00554, D: 19294 * .00554, A: 19466 * .00554, F: 16250 * .00695 };   /* kg de CO2 par tonne depuis Shanghai, par Suez */
+  Object.keys(MER).forEach(function (k) { MER[k] *= TONNES; });
+  var CLES = ['H', 'D', 'A', 'F'], PORTS = {};
+  if (F) F.ports.forEach(function (p, i) { PORTS[CLES[i]] = { nom: p[0], x: p[1], y: p[2] }; });
+
+  /* aller plein, retour de la boîte vide ; d en km, prix du CO2 en euros la tonne */
+  function trajet(m, d, prix) { return { cout: 2 * (m.h * (d / m.v + m.e) + m.k * d) / m.n + 2 * d * m.c * prix / 1000, co2: 2 * d * m.c }; }
+  function reglages(r) { r = r || {}; return { co2: r.co2 || 0, jour: r.jour || 0, surcout: r.surcout === undefined ? SURCOUT : r.surcout, voile: r.voile || 0 }; }
+
+  /* pour chaque terminal, le port d'où l'arrivée coûte le moins cher, manutentions comprises */
+  function terminaux(liste, m, r, fluvial) {
+    return liste.map(function (t) {
+      var b = null;
+      Object.keys(t[3]).forEach(function (q) {
+        var a = trajet(m, t[3][q], r.co2), c = a.cout + TERMINAL + (fluvial && (q === 'H' || q === 'F') ? 2 * r.surcout : 0);
+        if (!b || c < b.cout) b = { cout: c, co2: a.co2, port: q, terminal: t[0], x: t[1], y: t[2], ligne: t[3][q] };
+      });
+      return b;
+    });
+  }
+  function route(x, y, q) { return DETOUR * Math.hypot(x - q.x, y - q.y); }
+  /* les trois chaînes possibles pour un entrepôt */
+  function chaines(x, y, reg) {
+    var r = reglages(reg), o = {};
+    CLES.forEach(function (q) { var d = route(x, y, PORTS[q]), a = trajet(CAMION, d, r.co2); if (!o.camion || a.cout < o.camion.cout) o.camion = { cout: a.cout, co2: a.co2, port: q, km: d }; });
+    [['train', F.rail, TRAIN], ['peniche', F.eau, PENICHE]].forEach(function (z) {
+      terminaux(z[1], z[2], r, z[0] === 'peniche').forEach(function (t) {
+        var d = route(x, y, t), a = trajet(CAMION, d, r.co2), c = t.cout + a.cout + JOURS[z[0]] * r.jour + r.voile;
+        if (!o[z[0]] || c < o[z[0]].cout) o[z[0]] = { cout: c, co2: t.co2 + a.co2, port: t.port, terminal: t.terminal, x: t.x, y: t.y, km: d, ligne: t.ligne };
+      });
+    });
+    o.gagne = ['camion', 'train', 'peniche'].reduce(function (a, b) { return o[b].cout < o[a].cout ? b : a; });
+    return o;
+  }
+  /* seuil : distance au port à partir de laquelle le train coûte moins cher, terminal à « a » km de l'entrepôt */
+  function seuil(a, reg, detour) {
+    var r = reglages(reg), k = detour || 1.12, f = function (D) { return trajet(TRAIN, D * k, r.co2).cout + TERMINAL + trajet(CAMION, a, r.co2).cout + JOURS.train * r.jour - trajet(CAMION, D, r.co2).cout; };
+    return -f(0) / (f(1) - f(0));                          /* les deux coûts sont des droites : le seuil est leur croisement */
+  }
+
+  /* ---------- la carte : trois territoires sur une grille de 12 km ---------- */
+  var PAS = 12, X0 = -6, Y0 = -6, NX = 101, NY = 98, dist = null, dedans = null;
+  function preparer() {
+    if (dist) return;
+    var pts = CLES.map(function (q) { return PORTS[q]; }).concat(F.rail.concat(F.eau).map(function (t) { return { x: t[1], y: t[2] }; }));
+    var n = pts.length, i, j, k; dist = new Float32Array(NX * NY * n); dedans = new Uint8Array(NX * NY);
+    var bord = F.France.split('Z')[0].slice(1).split('L').map(function (c) { return c.split(' ').map(Number); });
+    for (j = 0; j < NY; j++) for (i = 0; i < NX; i++) {
+      var x = X0 + i * PAS, y = Y0 + j * PAS, o = (j * NX + i) * n;
+      for (k = 0; k < n; k++) dist[o + k] = route(x, y, pts[k]);
+    }
+    for (j = 0; j < NY; j++) {                             /* points de la grille situés en France continentale : balayage ligne par ligne */
+      var yy = Y0 + j * PAS + .37, xs = [];
+      for (k = 0; k < bord.length; k++) { var p = bord[k], q = bord[(k + 1) % bord.length]; if ((p[1] > yy) !== (q[1] > yy)) xs.push(p[0] + (yy - p[1]) / (q[1] - p[1]) * (q[0] - p[0])); }
+      xs.sort(function (a, b) { return a - b; });
+      for (k = 0; k + 1 < xs.length; k += 2) for (i = Math.max(0, Math.ceil((xs[k] - X0) / PAS)); i < NX && X0 + i * PAS <= xs[k + 1]; i++) dedans[j * NX + i] = 1;
+    }
+  }
+  function champs(reg) {
+    preparer(); var r = reglages(reg), nr = F.rail.length, ne = F.eau.length, n = 4 + nr + ne, N = NX * NY;
+    var pente = trajet(CAMION, 1, r.co2).cout - trajet(CAMION, 0, r.co2).cout, base = trajet(CAMION, 0, r.co2).cout;
+    var kt = terminaux(F.rail, TRAIN, r, false).map(function (t) { return t.cout + JOURS.train * r.jour + r.voile; }), ke = terminaux(F.eau, PENICHE, r, true).map(function (t) { return t.cout + JOURS.peniche * r.jour + r.voile; });
+    var f1 = new Float32Array(N), f2 = new Float32Array(N), parts = [0, 0, 0], total = 0;
+    for (var a = 0; a < N; a++) {
+      var o = a * n, c = 1e9, t = 1e9, e = 1e9, k, v;
+      for (k = 0; k < 4; k++) if (dist[o + k] < c) c = dist[o + k];
+      c *= pente;
+      for (k = 0; k < nr; k++) { v = kt[k] + pente * dist[o + 4 + k]; if (v < t) t = v; }
+      for (k = 0; k < ne; k++) { v = ke[k] + pente * dist[o + 4 + nr + k]; if (v < e) e = v; }
+      f1[a] = c - Math.min(t, e); f2[a] = Math.min(c, t) - e;
+      if (dedans[a]) { total++; parts[f1[a] <= 0 ? 0 : f2[a] > 0 ? 2 : 1]++; }
+    }
+    return { train: f1, peniche: f2, parts: { camion: parts[0] / total, train: parts[1] / total, peniche: parts[2] / total } };
+  }
+  /* courbe de niveau zéro (marching squares), anneaux fermés ; le bord de la grille compte comme négatif */
+  function contour(f) {
+    var suite = {}, i, j;
+    function val(a, b) { return a <= 0 || b <= 0 || a >= NX - 1 || b >= NY - 1 ? -60 : f[b * NX + a]; }
+    function lien(p, q) { suite[p] = q; }
+    /* identifiant d'une arête : 2n pour l'horizontale partant du nœud n, 2n+1 pour la verticale */
+    for (j = 0; j < NY - 1; j++) for (i = 0; i < NX - 1; i++) {
+      var a = val(i, j) > 0, b = val(i + 1, j) > 0, c = val(i + 1, j + 1) > 0, d = val(i, j + 1) > 0, s = (a ? 1 : 0) | (b ? 2 : 0) | (c ? 4 : 0) | (d ? 8 : 0);
+      if (!s || s === 15) continue;
+      var n = j * NX + i, H = 2 * n, B = 2 * (n + NX), G = 2 * n + 1, D = 2 * (n + 1) + 1;
+      switch (s) {                                         /* la zone positive reste à droite du trait */
+        case 1: lien(H, G); break; case 2: lien(D, H); break; case 3: lien(D, G); break; case 4: lien(B, D); break;
+        case 6: lien(B, H); break; case 7: lien(B, G); break; case 8: lien(G, B); break; case 9: lien(H, B); break;
+        case 11: lien(D, B); break; case 12: lien(G, D); break; case 13: lien(H, D); break; case 14: lien(G, H); break;
+        case 5: lien(H, G); lien(B, D); break; case 10: lien(D, H); lien(G, B); break;
+      }
+    }
+    function point(e) {
+      var n = e >> 1, a = n % NX, b = (n / NX) | 0, v = e & 1, p = val(a, b), q = v ? val(a, b + 1) : val(a + 1, b), t = p / (p - q);
+      return (X0 + (a + (v ? 0 : t)) * PAS).toFixed(1) + ' ' + (Y0 + (b + (v ? t : 0)) * PAS).toFixed(1);
+    }
+    var s2 = '', vus = {};
+    Object.keys(suite).forEach(function (k) {
+      if (vus[k]) return; var e = +k, l = [];
+      while (suite[e] !== undefined && !vus[e]) { vus[e] = 1; l.push(point(e)); e = suite[e]; }
+      if (l.length > 2) s2 += 'M' + l.join('L') + 'Z';
+    });
+    return s2;
+  }
+  /* le point est-il en France continentale ? */
+  var contourFr = null;
+  function enFrance(x, y) {
+    if (!contourFr) contourFr = F.France.split('Z')[0].slice(1).split('L').map(function (c) { return c.split(' ').map(Number); });
+    for (var k = 0, n = contourFr.length, d = false; k < n; k++) { var p = contourFr[k], q = contourFr[(k + 1) % n]; if ((p[1] > y) !== (q[1] > y) && x < p[0] + (y - p[1]) / (q[1] - p[1]) * (q[0] - p[0])) d = !d; }
+    return d;
+  }
+  function territoires(reg) { var c = champs(reg); return { train: contour(c.train), peniche: contour(c.peniche), parts: c.parts }; }
+
+  racine.Multimodal = { CAMION: CAMION, TRAIN: TRAIN, PENICHE: PENICHE, PORTS: PORTS, MER: MER, JOURS: JOURS, SURCOUT: SURCOUT, trajet: trajet, chaines: chaines, seuil: seuil, territoires: territoires, champs: champs, enFrance: enFrance };
 })(typeof window !== 'undefined' ? window : globalThis);
 </script>
 <script>
@@ -845,7 +1189,107 @@ sup { font-size: .7em; line-height: 0; }
   mesurer(); lire(); etape();
   if (d.fonts && d.fonts.ready) d.fonts.ready.then(function () { mesurer(); peindre(); });
 
-  /* ---------- Scène 2 ---------- */
+  /* ---------- Scène 2 : le mur des ports ---------- */
+  new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { $('#mur').classList.add('vues'); o.disconnect(); } }, { threshold: .4 }).observe($('#mur'));
+
+  /* ---------- Scène 3 : camion, train ou péniche ---------- */
+  var X = window.Multimodal, plan = $('#plan'), carteFr = $('#france'), depot = $('#depot'), choixVille = $('#ville');
+  var MODES = ['camion', 'train', 'peniche'], NOM = { camion: 'le camion', train: 'le train', peniche: 'la péniche' };
+  var R = { co2: 0, jour: 0, surcout: X.SURCOUT, voile: 1000 }, VILLES = window.FRANCE.villes, ici3 = { x: 0, y: 0 }, revele = false;
+  function dire(cle, texte) { $$('[data-m="' + cle + '"]').forEach(function (x) { x.textContent = texte; }); }
+  function ville(nom) { return VILLES.filter(function (v) { return v[0] === nom; })[0]; }
+  function proche(x, y) { return VILLES.reduce(function (a, v) { var d = Math.hypot(v[1] - x, v[2] - y); return d < a.d ? { d: d, nom: v[0] } : a; }, { d: 1e9 }); }
+  /* « à Lyon », « au Havre », « près d'Amiens » */
+  function lieuDit(v) {
+    var n = v.nom, art = /^Le /.test(n) ? n.slice(3) : null;
+    if (v.d < 14) return art ? 'au ' + art : 'à ' + n;
+    return 'près ' + (art ? 'du ' + art : /^[AEÉIOU]/.test(n) ? 'd’' + n : 'de ' + n);
+  }
+  function maj(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
+  /* interpolation d'une valeur, interrompue si une autre part sur la même clé */
+  function tween(o, cle, vers, duree, f, apres) {
+    var de = o[cle], t0 = performance.now(), jeton = o['_' + cle] = {};
+    if (calme.matches || !duree) { o[cle] = vers; apres(); return; }
+    requestAnimationFrame(function pas(t) { if (o['_' + cle] !== jeton) return; var u = borne((t - t0) / duree, 0, 1); o[cle] = de + (vers - de) * f(u); apres(); if (u < 1) requestAnimationFrame(pas); });
+  }
+  
+  function colorier() {
+    var t = X.territoires(R); $('#z-train').setAttribute('d', t.train || 'M0 0'); $('#z-peniche').setAttribute('d', t.peniche || 'M0 0');
+    var a = Math.round(100 * t.parts.train), b = Math.round(100 * t.parts.peniche), v = { camion: 100 - a - b, train: a, peniche: b };
+    MODES.forEach(function (m) { dire('p-' + m, v[m] + INS + '%'); var s = $('#parts .m-' + m); s.style.setProperty('--w', v[m]); });
+    return v;
+  }
+  function ecran(x, y) { var r = carteFr.getBoundingClientRect(), p = plan.getBoundingClientRect(), k = Math.min(r.width / 1180, r.height / 1140); return { x: r.left - p.left + (r.width - 1180 * k) / 2 + x * k, y: r.top - p.top + (r.height - 1140 * k) / 2 + y * k, k: k }; }
+  function placer() {
+    var q = ecran(ici3.x, ici3.y), e = $('#etiquette'), l = e.offsetWidth, d = depot.offsetWidth / 2 + 6, droite = q.x + d + l < plan.clientWidth - 6;
+    depot.style.transform = 'translate(' + q.x.toFixed(1) + 'px,' + q.y.toFixed(1) + 'px)';
+    e.style.transform = 'translate(' + (droite ? q.x + d : q.x - d - l).toFixed(1) + 'px,' + (q.y - e.offsetHeight / 2).toFixed(1) + 'px)';
+  }
+  function lireDepot() {
+    var o = X.chaines(ici3.x, ici3.y, { co2: R.co2, jour: R.jour, surcout: R.surcout }), v = proche(ici3.x, ici3.y), g = revele ? o.gagne : 'camion', c = o[g];
+    var plusCher = o.camion.cout > o.train.cout && o.camion.cout > o.peniche.cout;
+    MODES.forEach(function (m) {
+      var e = Math.round(100 * (o[m].cout / o.camion.cout - 1));
+      dire(m + '-cout', m === 'camion' ? (o.gagne === m ? 'le moins cher' : plusCher ? 'le plus cher' : 'prix de référence') : e === 0 ? 'au même prix' : Math.abs(e) + INS + '% ' + (e < 0 ? 'moins' : 'plus') + ' cher');
+      $('[data-m="' + m + '-kg"]').firstChild.data = Math.round(o[m].co2) + INS + 'kg de CO';
+      $('.mode[data-mode="' + m + '"]').classList.toggle('gagne', revele && o.gagne === m);
+    });
+    /* avant le choix, la carte montre le camion du texte, parti du Havre */
+    var p = X.PORTS[revele ? c.port : 'H'], a = p.x + ' ' + p.y, b = c.terminal ? c.x + ' ' + c.y : a, z = ici3.x.toFixed(1) + ' ' + ici3.y.toFixed(1);
+    $('#ligne').setAttribute('d', c.terminal ? 'M' + a + 'L' + b : 'M0 0'); $('#ligne-camion').setAttribute('d', 'M' + b + 'L' + z); $('#ligne-fond').setAttribute('d', 'M' + a + (c.terminal ? 'L' + b : '') + 'L' + z);
+    $('#etiquette').textContent = v.d < 14 ? v.nom : lieuDit(v); if (choixVille.value !== v.nom) choixVille.value = v.nom;
+    placer(); return { o: o, v: v };
+  }
+  function phrase() {
+    var l = lireDepot(), o = l.o, g = o.gagne, e = Math.round(100 * (1 - o[g].cout / o.camion.cout)), port = X.PORTS[o[g].port].nom;
+    return maj(lieuDit(l.v)) + ', ' + NOM[g] + (g === 'camion' ? ' reste le moins cher.' : ' est ' + e + INS + '% moins cher que le camion, par ' + port + '.');
+  }
+  function reveler() {
+    if (revele) return; revele = true; $('#modes').classList.add('dit');
+    tween(R, 'voile', 0, 2400, sortie, colorier); lireDepot();
+  }
+  function annoncer() { var t = phrase(); if ($('#dit-mode').textContent !== t) $('#dit-mode').textContent = t; }
+  $$('.mode').forEach(function (b) {
+    b.addEventListener('click', function () {
+      $$('.mode').forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); reveler(); annoncer();
+      ecrire('bilan-mode', 'Vous aviez choisi ' + NOM[b.dataset.mode] + '.'); ecrire('f-mode', maj(NOM[b.dataset.mode]));
+    });
+  });
+  function aller(x, y, duree) {
+    var de = { x: ici3.x, y: ici3.y, u: 0 };
+    tween(de, 'u', 1, duree, douce, function () { ici3.x = de.x + (x - de.x) * de.u; ici3.y = de.y + (y - de.y) * de.u; lireDepot(); });
+    ici3.vol = de;
+  }
+  choixVille.addEventListener('change', function () { var v = ville(this.value); reveler(); aller(v[1], v[2], 650); setTimeout(annoncer, 700); });
+  function surCarte(e) { var r = plan.getBoundingClientRect(), z = ecran(0, 0); return { x: (e.clientX - r.left - z.x) / z.k, y: (e.clientY - r.top - z.y) / z.k }; }
+  /* le point ne sort pas de France : il s'arrête au bord, sur la ligne qui va vers le doigt */
+  function vers(q) {
+    if (ici3.vol) ici3.vol._u = null;
+    var a = { x: ici3.x, y: ici3.y }, b = q;
+    if (!X.enFrance(q.x, q.y)) for (var i = 0, m; i < 14; i++) { m = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }; if (X.enFrance(m.x, m.y)) a = m; else b = m; } else a = q;
+    ici3.x = a.x; ici3.y = a.y; lireDepot();
+  }
+  var tenu = null;
+  depot.addEventListener('pointerdown', function (e) { var q = surCarte(e); tenu = { dx: ici3.x - q.x, dy: ici3.y - q.y }; depot.setPointerCapture(e.pointerId); plan.classList.add('prise'); reveler(); e.preventDefault(); });
+  depot.addEventListener('pointermove', function (e) { if (!tenu) return; var q = surCarte(e); vers({ x: q.x + tenu.dx, y: q.y + tenu.dy }); });
+  ['pointerup', 'pointercancel'].forEach(function (n) { depot.addEventListener(n, function () { if (tenu) annoncer(); tenu = null; plan.classList.remove('prise'); }); });
+  carteFr.addEventListener('click', function (e) { var q = surCarte(e); if (!X.enFrance(q.x, q.y)) return; reveler(); aller(q.x, q.y, 420); setTimeout(annoncer, 460); });
+  function regler() {
+    R.co2 = +$('#r-co2').value; R.jour = +$('#r-jour').value;
+    $('#o-co2').textContent = R.co2 + INS + '€ la tonne'; $('#o-jour').textContent = R.jour + INS + '€';
+    if (!revele) return;
+    var v = colorier(); lireDepot();
+    $('#r-co2').setAttribute('aria-valuetext', R.co2 + ' euros la tonne, le camion est le moins cher sur ' + v.camion + ' % de la carte');
+    $('#r-jour').setAttribute('aria-valuetext', R.jour + ' euros, le camion est le moins cher sur ' + v.camion + ' % de la carte');
+  }
+  ['#r-co2', '#r-jour'].forEach(function (s) { $(s).addEventListener('input', function () { if (!revele) reveler(); R.voile = 0; R._voile = null; regler(); }); });
+  $('#b-surcout').addEventListener('click', function () { var on = this.getAttribute('aria-pressed') !== 'true'; this.setAttribute('aria-pressed', on); reveler(); tween(R, 'surcout', on ? 0 : X.SURCOUT, 1100, douce, function () { colorier(); lireDepot(); }); });
+  new IntersectionObserver(function (e) { if (e[0].isIntersecting) reveler(); }, { rootMargin: '0px 0px -25% 0px' }).observe($('.etape-2 h2'));
+  (function () { var v = ville('Lyon'); ici3.x = v[1]; ici3.y = v[2]; choixVille.value = 'Lyon'; colorier(); lireDepot(); regler(); })();
+  window.addEventListener('resize', placer);
+  if (d.fonts && d.fonts.ready) d.fonts.ready.then(placer);
+
+  /* ---------- Scène 4 : la route du pétrolier ---------- */
   var cap = $('#suez'), rPrime = $('#r-prime'), vuCap = false;
   var vs = M.voyage('suez'), vc = M.voyage('cap'), seuil = M.seuilPrime();
   function route() {
@@ -880,7 +1324,7 @@ sup { font-size: .7em; line-height: 0; }
   }, { threshold: .6 }).observe($('.monde'));
   route();
 
-  /* ---------- Scène 3 ---------- */
+  /* ---------- Scène 5 : les livraisons d'Airbus ---------- */
   var barres = $('#barres'), rPari = $('#r-pari');
   function pari() { var v = +rPari.value; $('#pari').textContent = v; $('#total').textContent = M.AIRBUS.nov2026 + v; ecrire('bilan-pari', 'Votre pari' + INS + ': ' + (M.AIRBUS.nov2026 + v) + '.'); $('.vous').style.setProperty('--v', v); rPari.setAttribute('aria-valuetext', v + ' avions en décembre, ' + (M.AIRBUS.nov2026 + v) + ' sur l’année'); }
   function montrer() { barres.classList.add('vues'); }
