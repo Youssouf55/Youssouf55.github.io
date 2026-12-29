@@ -41,7 +41,7 @@ p { margin: 0 0 1.05rem; text-wrap: pretty; }
 .ouverture .outils { font-weight: 600; margin: 0; }
 .accueil { --c: var(--rose); --s: var(--vert); background: var(--rose); color: var(--vert); }
 .accueil .ouverture { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 2rem 3rem; align-items: center; }
-.accueil h1 { font-size: clamp(3.1rem, 7.6vw, 6rem); font-weight: 900; line-height: .95; margin-bottom: 1.4rem; }
+.accueil h1 { font-size: clamp(3rem, 6.5vw, 5.6rem); font-weight: 900; line-height: .95; margin-bottom: 1.4rem; overflow-wrap: normal; }
 .accueil .role { font-size: 1.25rem; font-weight: 600; line-height: 1.4; }
 .accueil .chapo { font-size: 1.375rem; margin-bottom: 1.6rem; }
 .plan { display: block; } .plan img { display: block; width: 100%; height: auto; border: .4rem solid var(--blanc); border-radius: .5rem; }
@@ -111,4 +111,5 @@ th { font-weight: 700; background: var(--c); color: var(--s); border: 0; }
   table.pile, table.pile tbody, table.pile tr, table.pile td { display: block; } table.pile tr { padding: .7rem .8rem; border-bottom: 1px solid var(--trait); } .decision table.pile tr { background: var(--blanc); }
   table.pile td { border: 0; padding: .1rem 0; } table.pile td::before { content: attr(data-t) " : "; font-weight: 600; } table.pile td:first-child { font-weight: 700; } table.pile td:first-child::before { content: none; }
 }
+@media (max-width: 22rem) { body[class] .ouverture h1 { font-size: 1.7rem; } }
 @media print { .tete nav, .saut, .suite, .fichiers { display: none; } body { font-size: 11pt; } .bande, .decision, .etude { background: none; color: inherit; padding-inline: 0; margin-inline: 0; } figure, table, .decision { break-inside: avoid; } }
