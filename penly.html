@@ -17,7 +17,7 @@
 <main id="contenu">
 <h1>Approvisionner le chantier de Penly par une voie ferrée unique</h1>
 <p class="outils">Étude personnelle, décembre 2026. Outils : QGIS, R, Excel.</p>
-<p class="chapo">Le chantier des deux réacteurs EPR2 de Penly, en Normandie, nécessite 2 millions de tonnes de matériaux pour son béton. En 2025, EDF a choisi de les livrer par une voie ferrée existante, entre Rouxmesnil-Bouteilles et la centrale. Cette voie doit être rénovée pour la mi-2028.</p>
+<p class="chapo">Le chantier des deux nouveaux réacteurs nucléaires de Penly (les EPR2), en Normandie, nécessite 2 millions de tonnes de matériaux pour son béton. En 2025, EDF a choisi de les livrer par une voie ferrée existante, entre Rouxmesnil-Bouteilles et la centrale. Cette voie doit être rénovée pour la mi-2028.</p>
 <dl class="synthese">
 <div><dt>Question</dt><dd>Quelles sont les conséquences d’une ouverture tardive de la voie, et comment les absorber ?</dd></div>
 <div><dt>Décision</dt><dd>Un accord avec les communes, avant l’ouverture, sur quatre trains par jour pendant dix semaines au plus.</dd></div>
@@ -41,15 +41,18 @@
 <p>EDF retient deux trains par jour, la presse spécialisée en évoquait cinq à dix. L’étude part de cet écart.</p>
 
 <h2>L’origine de la limite de deux trains</h2>
-<p>La capacité de la voie se lit sur un graphique de circulation, comme celui de la ligne Paris-Lyon rendu célèbre par Étienne-Jules Marey dans les années 1880. L’heure figure en abscisse, la distance en ordonnée, et chaque trait représente un train. Sur une voie unique, deux traits ne peuvent pas se croiser entre les gares.</p>
-<figure class="etroite"><a href="img/r_circulation.webp"><img src="img/r_circulation.webp" width="1664" height="1099" alt="Graphique de circulation : avec deux trains la voie est vide la plupart du temps, quatre trains peuvent passer dans la même plage horaire." loading="lazy"></a><figcaption><b>Figure 2.</b> Une journée de circulation sur la voie de Penly, de 8 h à 20 h, réalisé avec R.</figcaption></figure>
-<p>À 25 km/h, un train met 65 minutes pour parcourir les 27 km. Avec deux trains, la voie est occupée 36 % de la journée. Avec dix minutes d’intervalle entre deux passages, quatre trains circulent entre 8 h et 20 h, à condition que le premier train vide du matin ait été déchargé la veille.</p>
+<p>La capacité de la voie se lit sur un graphique de circulation. Étienne-Jules Marey a rendu célèbre celui de la ligne Paris-Lyon dans les années 1880.</p>
+<p>L’heure se lit en bas, la distance sur le côté, et chaque trait est un train. Sur une voie unique, deux traits ne peuvent pas se croiser entre les gares.</p>
+<figure class="etroite"><a href="img/r_circulation.webp"><img src="img/r_circulation.webp" width="1664" height="1099" alt="Graphique de circulation : avec deux trains la voie est vide la plupart du temps, quatre trains peuvent passer dans la même plage horaire." loading="lazy"></a><figcaption><b>Figure 2.</b> Avec deux trains, la voie reste vide la plupart du temps. Quatre peuvent passer (R).</figcaption></figure>
+<p>À 25 km/h, un train met 65 minutes pour parcourir les 27 km. Avec deux trains, la voie est occupée 36 % de la journée.</p>
+<p>Avec dix minutes d’intervalle entre deux passages, quatre trains circulent entre 8 h et 20 h. Le premier train vide du matin doit avoir été déchargé la veille.</p>
 <p>La voie peut donc porter le double du trafic annoncé. La limite vient peut-être du déchargement ou du nombre de conducteurs, qu’EDF ne précise pas. Elle vient aussi de l’engagement pris auprès des habitants : quatre passages par jour, en journée, sur 21 passages à niveau.</p>
 
 <h2>Un calendrier déjà décalé</h2>
-<p>En février 2025, les travaux étaient envisagés d’octobre 2025 à la fin de 2026. En décembre 2025, EDF les annonçait de novembre 2026 à avril 2028, soit seize mois de plus pour la fin. Aucun document consulté ne confirme leur démarrage.</p>
+<p>En février 2025, les travaux étaient envisagés d’octobre 2025 à la fin de 2026.</p>
+<p>En décembre 2025, EDF les annonçait de novembre 2026 à avril 2028. La fin recule donc de seize mois. Aucun document consulté ne confirme leur démarrage.</p>
 <p>Une ouverture avec huit semaines de retard a été simulée dans Excel. Le chantier consomme 20 000 tonnes par semaine. La simulation lui attribue deux semaines de stock et 60 camions de secours par jour.</p>
-<figure class="cadre"><a href="img/xl_penly.webp"><img src="img/xl_penly.webp" width="1295" height="560" alt="Capture d’Excel : il manque jusqu’à 75 000 tonnes en semaine 8, le retard est rattrapé en semaine 11 avec quatre trains par jour." loading="lazy"></a><figcaption><b>Figure 3.</b> Simulation de huit semaines de retard, puis de quatre trains par jour, classeur Excel.</figcaption></figure>
+<figure class="cadre"><a href="img/xl_penly.webp"><img src="img/xl_penly.webp" width="1295" height="560" alt="Capture d’Excel : il manque jusqu’à 75 000 tonnes en semaine 8, le retard est rattrapé en semaine 11 avec quatre trains par jour." loading="lazy"></a><figcaption><b>Figure 3.</b> Avec huit semaines de retard, il manquerait jusqu’à 75 000 tonnes (simulation Excel).</figcaption></figure>
 <p>Il manque jusqu’à 75 000 tonnes. Avec quatre trains par jour, le retard est absorbé en semaine 11, après 2 400 camions. Avec deux trains, il faut attendre la semaine 18 et compter 4 800 camions, donc deux fois plus de passages dans les villages.</p>
 <p>Le territoire connaît déjà ce type de transport. En mars 2019, les terres du chantier de la RN 27 quittaient Rouxmesnil-Bouteilles par train vers Rouen (photo 3).</p>
 <figure class="photo"><a href="img/penly_terre.jpg"><img src="img/penly_terre.jpg" width="1500" height="766" alt="Un long train de bennes orange longe une route départementale où circulent des voitures." loading="lazy"></a><figcaption><b>Photo 3.</b> Train de terre du chantier de la RN 27 à Rouxmesnil-Bouteilles, ligne de Pontoise à Dieppe, le 12 mars 2019. <span class="credit">Cliché : 100cibles, <a href="https://commons.wikimedia.org/wiki/File:Rouxmesnil-Bouteille,_PN112,_Train_de_terre_pour_Rouen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>, recadrée.</span></figcaption></figure>
@@ -57,7 +60,8 @@
 <section class="decision">
 <h2>Décision et gestion des risques</h2>
 <p class="choix">Je négocie avec les communes, avant l’ouverture de la voie, les conditions d’un rattrapage.</p>
-<p>La proposition est de deux trains par jour en régime normal, et de quatre au plus pendant dix semaines si la voie ouvre en retard. Les trains circuleraient entre 8 h et 20 h, jamais le dimanche, avec quinze jours de préavis. Le nombre de camions évités est communiqué en même temps.</p>
+<p>La proposition est de deux trains par jour en régime normal. Si la voie ouvre en retard, elle passe à quatre trains au plus, pendant dix semaines.</p>
+<p>Les trains circuleraient entre 8 h et 20 h, jamais le dimanche, avec quinze jours de préavis. Le nombre de camions évités est communiqué en même temps.</p>
 <p>Cette négociation peut fragiliser l’annonce de deux trains et aboutir à un refus. Je préfère disposer de cette réponse en 2027 qu’au cours de l’été 2028.</p>
 <div class="large"><table class="pile">
 <thead><tr><th>Risque</th><th>Indicateur d’alerte</th><th>Mesure préalable</th></tr></thead>

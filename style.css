@@ -1,11 +1,11 @@
 :root {
   --encre: #111111; --blanc: #ffffff; --accent: #0b3d6e; --trait: #c8ccd1; --fond: #f4f6f8;
   --texte: Arial, "Helvetica Neue", Helvetica, sans-serif;
-  --large: 54rem; --lecture: 44rem;
+  --large: 50rem; --lecture: 38rem;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { overflow-x: clip; -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
-body { margin: 0; overflow-x: clip; background: var(--blanc); color: var(--encre); font: 400 1.0625rem/1.6 var(--texte); }
+body { margin: 0; overflow-x: clip; background: var(--blanc); color: var(--encre); font: 400 1.125rem/1.65 var(--texte); }
 a { color: var(--accent); text-underline-offset: .15em; text-decoration-thickness: 1px; touch-action: manipulation; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -13,9 +13,9 @@ a:hover { text-decoration-thickness: 2px; }
 .saut:focus { top: 1rem; }
 h1, h2, h3 { line-height: 1.25; text-wrap: balance; overflow-wrap: break-word; }
 h1 { font-size: clamp(1.7rem, 3.6vw, 2.25rem); margin: 0 0 .5rem; }
-h2 { font-size: 1.375rem; margin: 2.6rem 0 .8rem; }
+h2 { font-size: 1.4375rem; margin: 3rem 0 .8rem; }
 h3 { font-size: 1.0625rem; margin: 1.6rem 0 .6rem; }
-p { margin: 0 0 1rem; text-wrap: pretty; }
+p { margin: 0 0 1.15rem; text-wrap: pretty; }
 
 .tete, main, .suite, .pied { width: min(100% - 2.5rem, var(--large)); margin-inline: auto; }
 .tete { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: .6rem 0; border-bottom: 1px solid var(--trait); }
@@ -64,7 +64,7 @@ th { border-bottom: 2px solid var(--encre); }
 .suite { padding: 1.2rem 0; border-top: 1px solid var(--trait); } .suite p { margin: 0; } .suite a { display: inline-block; padding: .4rem 0; font-weight: 700; }
 .pied { padding: 1.1rem 0 2rem; border-top: 1px solid var(--trait); font-size: .8125rem; line-height: 1.5; } .pied p { margin: 0 0 .25rem; }
 @media (max-width: 44rem) {
-  body { font-size: 1rem; }
+  body { font-size: 1.0625rem; }
   .etudes li { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
   .duo, .synthese div, .parcours div { grid-template-columns: minmax(0, 1fr); }
   .parcours dt { font-weight: 700; }
