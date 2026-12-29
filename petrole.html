@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faire venir le pétrole du Golfe quand Ormuz est fermé | Youssouf Bechir</title>
+<meta name="description" content="En 2026, le détroit d’Ormuz a perdu les trois quarts de son trafic de pétrole. J’ai suivi les autres passages dans Power BI et cherché ce qu’un acheteur européen doit réserver.">
+<meta name="theme-color" content="#8e3b76">
+<link rel="canonical" href="https://youssouf55.github.io/petrole.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Faire venir le pétrole du Golfe quand Ormuz est fermé"><meta property="og:description" content="En 2026, le détroit d’Ormuz a perdu les trois quarts de son trafic de pétrole. J’ai suivi les autres passages dans Power BI et cherché ce qu’un acheteur européen doit réserver."><meta property="og:image" content="https://youssouf55.github.io/img/v_petrole.webp"><meta property="og:locale" content="fr_FR">
+<link rel="preload" href="polices/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238e3b76'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EYB%3C/text%3E%3C/svg%3E">
+</head>
+<body class="e4">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="bande">
+<header class="tete"><a class="nom" href="index.html">Youssouf Bechir</a><nav aria-label="Menu"><a href="index.html#etudes">Études</a><a href="index.html#annonces">Prévisions</a><a href="index.html#parcours">Parcours</a><a href="index.html#contact">Contact</a></nav></header>
+<div class="ouverture"><h1>Faire venir le pétrole du Golfe quand Ormuz est fermé</h1>
+<p class="chapo">Fin 2025, 21,6 millions de barils de pétrole passaient chaque jour par le détroit d’Ormuz, un cinquième de l’offre mondiale. Au printemps 2026, la guerre l’a presque fermé et il n’en passait plus que 5,1 millions.</p>
+<p class="outils">Étude personnelle de décembre 2026, faite avec Power BI et QGIS.</p></div>
+</div>
+<main id="contenu">
+<p>J’ai pris la place d’un acheteur qui alimente une raffinerie à Rotterdam avec du pétrole saoudien. Il doit savoir par où le faire passer et quoi réserver.</p>
+<figure><a href="img/carte_passages.webp"><img src="img/carte_passages.webp" width="1448" height="771" alt="Carte du monde : le cercle d’Ormuz passe de 21,1 à 5,1, celui de Bab el-Mandeb grandit de 4,5 à 8,1, Suez de 5,1 à 5,8."></a><figcaption><b>Figure 1.</b> Le pétrole aux huit grands passages, printemps 2025 et printemps 2026.</figcaption></figure>
+
+<h2>Où j’ai cherché</h2>
+<div class="large"><table class="pile sources">
+<thead><tr><th>Source</th><th>Ce que j’y ai trouvé</th><th>Sa limite</th></tr></thead>
+<tbody>
+<tr><td data-t="Source"><a href="https://energyfactbook.com/oil-chokepoints/">Agence américaine de l’énergie, novembre 2026</a></td><td data-t="Ce que j’y ai trouvé">Débit de chaque passage, par trimestre</td><td data-t="Sa limite">Estimé par le suivi des navires, peu fiable à Ormuz depuis février</td></tr>
+<tr><td data-t="Source"><a href="https://www.rigzone.com/news/how_much_oil_transited_through_worlds_chokepoints_in_2q-12-aug-2026-184358-article/">La même agence, août 2026</a></td><td data-t="Ce que j’y ai trouvé">Les mêmes trimestres, trois mois plus tôt</td><td data-t="Sa limite">Chiffres corrigés depuis</td></tr>
+<tr><td data-t="Source"><a href="https://vision2030.ai/encyclopedia/petroline-east-west-pipeline/">Kpler et Wood Mackenzie</a></td><td data-t="Ce que j’y ai trouvé">Chargements au port de Yanbu en juin</td><td data-t="Sa limite">4,1 millions pour l’un, 2,4 pour l’autre</td></tr>
+<tr><td data-t="Source"><a href="https://www.thenationalnews.com/business/energy/2026/07/24/middle-east-chokepoints-in-focus-as-us-iran-war-escalates/">The National, juillet 2026</a></td><td data-t="Ce que j’y ai trouvé">Blocus de Bab el-Mandeb, attaques en mer Rouge</td><td data-t="Sa limite">Presse, situation qui change vite</td></tr>
+</tbody></table></div>
+<p>L’agence a publié deux chiffres pour le printemps, 4,9 millions en août puis 5,1 en novembre. Ce sont des estimations, personne ne compte ces barils un par un. J’ai gardé les deux versions dans le fichier Power BI.</p>
+
+<h2>Où est passé le pétrole</h2>
+<figure class="cadre"><a href="img/pbi_petrole.webp"><img src="img/pbi_petrole.webp" width="1254" height="749" alt="Capture de Power BI : courbes d’Ormuz, de Bab el-Mandeb et de Suez, variation par passage, capacité des maillons et tableau par trimestre." loading="lazy"></a><figcaption><b>Figure 2.</b> Le rapport Power BI, à ouvrir et à filtrer.</figcaption></figure>
+<p>D’un printemps à l’autre, Ormuz perd 16 millions de barils par jour. Bab el-Mandeb, au sud de la mer Rouge, en gagne 3,6, et Suez, au nord, 0,7. L’Arabie saoudite a donc sorti du pétrole par la mer Rouge, surtout vers le sud, c’est-à-dire vers l’Asie. C’est ma lecture, car les chiffres additionnent les deux sens de circulation et ne permettent pas de le prouver.</p>
+<p>Le 20 juillet, les Houthis annoncent un blocus de Bab el-Mandeb contre les navires saoudiens. Au troisième trimestre, ce passage redescend de 8,1 à 6,3 millions et Suez monte de 5,8 à 7,1. L’acheteur européen a sans doute plus de pétrole disponible au nord, mais aussi plus de concurrents pour le charger.</p>
+
+<h2>L’endroit qui limite tout le trajet</h2>
+<figure><a href="img/carte_merrouge.webp"><img src="img/carte_merrouge.webp" width="1448" height="1061" alt="Carte de l’Arabie et de la mer Rouge : oléoduc Est-Ouest vers Yanbu, navires vers Aïn Soukhna, puis oléoduc SUMED vers Sidi Kerir." loading="lazy"></a><figcaption><b>Figure 3.</b> Le chemin qui évite Ormuz, du Golfe à la Méditerranée.</figcaption></figure>
+<p>L’oléoduc saoudien porte 7 millions de barils par jour, un tiers de ce qui passait à Ormuz. À Yanbu, où il arrive, les quais n’en chargent que 3 à 4 millions selon les estimations. Plus au nord, les plus grands pétroliers sont trop enfoncés pour le canal de Suez une fois pleins. Ils se vident à Aïn Soukhna dans un second oléoduc, le SUMED, qui porte 2,5 millions, et un autre navire recharge en Méditerranée.</p>
+<p>Pour l’Europe, je compte donc 2,5 millions par l’oléoduc égyptien, plus ce que des navires plus petits font passer par le canal.</p>
+
+<section class="decision">
+<h2>Ma décision</h2>
+<p class="choix">Je réserve le quai de Yanbu et l’oléoduc égyptien avant d’acheter le pétrole.</p>
+<p>Si je n’ai pas les deux confirmations trente jours avant le chargement, je renonce à la cargaison saoudienne et j’achète du pétrole qui arrive par l’Atlantique, même plus cher.</p>
+<p>J’accepte de payer des réservations qui ne serviront peut-être pas, car Ormuz remontait déjà à 9,1 millions au troisième trimestre. J’arrête de réserver si le détroit dépasse 15 millions de barils par jour sur un trimestre, environ 70 % de son niveau de 2025.</p>
+<p>Un pétrolier saoudien a été touché en mer Rouge en juillet. À la deuxième attaque entre Yanbu et Suez, je passe tout sur l’Atlantique.</p>
+</section>
+
+<h2>Ce qu’il me manque</h2>
+<p>Je ne sais pas combien de barils ont fait ce trajet jusqu’à Rotterdam. L’agence ne sépare pas le canal de l’oléoduc SUMED, et les deux estimations de Yanbu vont presque du simple au double. Je n’ai pas non plus trouvé le prix d’une réservation.</p>
+
+<h2>Fichiers</h2>
+<ul class="fichiers">
+<li><a href="fichiers/petrole.pbix" download><b>petrole.pbix</b> rapport Power BI, données incluses</a></li>
+<li><a href="fichiers/cartes-qgis.zip" download><b>cartes-qgis.zip</b> projet QGIS des cinq études</a></li>
+</ul>
+<details class="refs"><summary>Références et méthode</summary>
+<ul>
+<li>Capacités : <a href="https://en.wikipedia.org/wiki/East%E2%80%93West_Crude_Oil_Pipeline">oléoduc Est-Ouest</a> et <a href="https://en.wikipedia.org/wiki/Sumed_pipeline">SUMED</a>, Wikipédia, recoupés avec la presse. Profondeur du canal : <a href="https://en.wikipedia.org/wiki/Suezmax">20,1 m</a>.</li>
+<li>Blocus et attaque de juillet : The National et <a href="https://www.arabnews.pk/middle-east/2026-year-in-review-how-closure-of-the-strait-of-hormuz-disrupted-the-global-economy-3010786">Arab News</a>. Chiffres de l’agence repris par Energy Factbook et Rigzone, chargements de Yanbu par Vision 2030.</li>
+<li>Routes de mer dessinées à la main. Situation connue à la fin de décembre 2026.</li>
+</ul></details>
+</main>
+<nav class="suite e5" aria-label="Étude suivante"><p>Étude suivante</p><a href="sel.html">Retrouver du sel pour une usine qui a perdu sa mine</a></nav>
+<footer class="pied"><div><p>Études personnelles, bâties sur des documents publics, sans aucune donnée de mon employeur.</p><p>Fonds de carte : Natural Earth, IGN et contributeurs d’OpenStreetMap (licence ODbL). Aucun traceur sur ce site.</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Livrer deux millions de tonnes au chantier de Penly par une voie unique | Youssouf Bechir</title>
+<meta name="description" content="EDF annonce deux trains par jour et la voie peut en porter quatre. Graphique de circulation R, carte QGIS et simulation Excel d’une ouverture en retard.">
+<meta name="theme-color" content="#00805c">
+<link rel="canonical" href="https://youssouf55.github.io/penly.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Livrer deux millions de tonnes au chantier de Penly par une voie unique"><meta property="og:description" content="EDF annonce deux trains par jour et la voie peut en porter quatre. Graphique de circulation R, carte QGIS et simulation Excel d’une ouverture en retard."><meta property="og:image" content="https://youssouf55.github.io/img/v_penly.webp"><meta property="og:locale" content="fr_FR">
+<link rel="preload" href="polices/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2300805c'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EYB%3C/text%3E%3C/svg%3E">
+</head>
+<body class="e3">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="bande">
+<header class="tete"><a class="nom" href="index.html">Youssouf Bechir</a><nav aria-label="Menu"><a href="index.html#etudes">Études</a><a href="index.html#annonces">Prévisions</a><a href="index.html#parcours">Parcours</a><a href="index.html#contact">Contact</a></nav></header>
+<div class="ouverture"><h1>Livrer deux millions de tonnes au chantier de Penly par une voie unique</h1>
+<p class="chapo">Le chantier des deux réacteurs EPR2 de Penly, en Normandie, a besoin de 2 millions de tonnes de matériaux pour son béton. En 2025, EDF a choisi de les livrer par une voie ferrée existante, entre Rouxmesnil-Bouteilles et la centrale. Elle doit être refaite pour la mi-2028.</p>
+<p class="outils">Étude personnelle de décembre 2026, faite avec QGIS, R et Excel.</p></div>
+</div>
+<main id="contenu">
+<figure><a href="img/carte_penly.webp"><img src="img/carte_penly.webp" width="1448" height="952" alt="Carte : la voie part de Rouxmesnil-Bouteilles, près de Dieppe, fait un grand détour par l’intérieur et rejoint la centrale de Penly au bord de la mer."></a><figcaption><b>Figure 1.</b> La voie ferrée du chantier et ses 21 passages à niveau.</figcaption></figure>
+<p>EDF annonce deux trains par jour, et un train remplace environ 80 camions. À 25 tonnes par camion, cela fait 4 000 tonnes par jour, donc 500 jours de trains, soit deux ans de travail sans en perdre un seul. J’ai voulu savoir ce qui se passe si la voie ouvre en retard.</p>
+
+<h2>Où j’ai cherché</h2>
+<div class="large"><table class="pile sources">
+<thead><tr><th>Source</th><th>Ce que j’y ai trouvé</th><th>Sa limite</th></tr></thead>
+<tbody>
+<tr><td data-t="Source"><a href="https://www.martineglise.fr/wp-content/uploads/2025/12/EDF_Concertation-renovation-ligne-Rouxmesnil-Penly_4pages-Lettre2.pdf">EDF, décembre 2025</a></td><td data-t="Ce que j’y ai trouvé">Trains, horaires, vitesse, dates des travaux</td><td data-t="Sa limite">Rien sur le déchargement ni sur un plan de secours</td></tr>
+<tr><td data-t="Source"><a href="https://www.info.gouv.fr/upload/media/content/0001/15/f7d6bdcc88f46f8639e9d6b8b8a1b020fa1408f2.pdf">État, septembre 2025</a></td><td data-t="Ce que j’y ai trouvé">Les 2 millions de tonnes et le choix du rail</td><td data-t="Sa limite">Un tonnage prévu, sans planning</td></tr>
+<tr><td data-t="Source"><a href="https://www.railpassion.fr/2025/02/06/edf-attachee-a-ses-lignes-fret-capillaires-normandes/">Rail Passion, février 2025</a></td><td data-t="Ce que j’y ai trouvé">Premier calendrier, 5 à 10 trains par jour évoqués</td><td data-t="Sa limite">Une hypothèse, avant la décision</td></tr>
+<tr><td data-t="Source">OpenStreetMap</td><td data-t="Ce que j’y ai trouvé">Tracé, longueur, passages à niveau</td><td data-t="Sa limite">Je mesure 26,4 km, EDF en annonce 27</td></tr>
+</tbody></table></div>
+<p>EDF parle de deux trains par jour et la presse spécialisée de cinq à dix. Je suis parti de cet écart.</p>
+
+<h2>D’où vient la limite de deux trains</h2>
+<p>J’ai dessiné un graphique de circulation, comme celui de la ligne Paris-Lyon qu’Étienne-Jules Marey a rendu célèbre dans les années 1880. L’heure est en bas, la distance sur le côté, et chaque trait est un train. Sur une voie unique, deux traits ne peuvent pas se croiser entre les gares.</p>
+<figure class="etroite"><a href="img/r_circulation.webp"><img src="img/r_circulation.webp" width="1664" height="1099" alt="Graphique de circulation : avec deux trains la voie est vide la plupart du temps, quatre trains peuvent passer dans la même plage horaire." loading="lazy"></a><figcaption><b>Figure 2.</b> Une journée sur la voie de Penly, de 8 h à 20 h.</figcaption></figure>
+<p>À 25 km/h, il faut 65 minutes pour parcourir les 27 km. Avec deux trains, la voie sert 36 % de la journée. En laissant dix minutes entre deux passages, quatre trains tiennent entre 8 h et 20 h, si le premier train vide du matin a été déchargé la veille.</p>
+<p>La voie peut donc porter le double. La limite vient peut-être du déchargement ou du nombre de conducteurs, EDF n’en dit rien. Elle vient aussi de ce qui a été annoncé aux habitants : quatre passages par jour, en journée, sur 21 passages à niveau.</p>
+
+<h2>Le calendrier a déjà glissé</h2>
+<p>En février 2025, les travaux étaient envisagés d’octobre 2025 à la fin de 2026. En décembre 2025, EDF les annonçait de novembre 2026 à avril 2028, soit seize mois de plus pour la fin. Je n’ai trouvé aucun document qui confirme qu’ils ont commencé.</p>
+<p>J’ai simulé dans Excel une ouverture avec huit semaines de retard. Le chantier consomme 20 000 tonnes par semaine, et je lui donne deux semaines de stock et 60 camions de secours par jour.</p>
+<figure class="cadre"><a href="img/xl_penly.webp"><img src="img/xl_penly.webp" width="1166" height="501" alt="Capture d’Excel : il manque jusqu’à 75 000 tonnes en semaine 8, le retard est rattrapé en semaine 11 avec quatre trains par jour." loading="lazy"></a><figcaption><b>Figure 3.</b> Huit semaines de retard, puis quatre trains par jour.</figcaption></figure>
+<p>Il manque jusqu’à 75 000 tonnes. Avec quatre trains par jour, le chantier est à jour en semaine 11, après 2 400 camions. S’il reste à deux trains, il faut attendre la semaine 18 et compter 4 800 camions, donc deux fois plus de passages dans les villages.</p>
+
+<section class="decision">
+<h2>Ma décision</h2>
+<p class="choix">Je négocie le rattrapage avec les communes avant l’ouverture de la voie.</p>
+<p>Je propose deux trains par jour en temps normal, et quatre au plus pendant dix semaines si la voie ouvre en retard. Ils rouleraient entre 8 h et 20 h, jamais le dimanche, avec quinze jours de préavis. Je montre en même temps le nombre de camions évités.</p>
+<p>J’accepte un risque : cette discussion peut faire douter du chiffre de deux trains et finir par un non. Je préfère l’apprendre en 2027 que pendant l’été 2028.</p>
+<p>Je constitue aussi deux semaines de stock et je réserve 60 camions par jour pour l’été 2028, que j’annule si les travaux finissent à l’heure.</p>
+<p>Je surveille la date des premiers travaux sur la voie. EDF compte dix à quatorze mois de chantier. S’ils n’ont pas démarré à l’été 2027, la mi-2028 est perdue et je lance le plan de secours.</p>
+</section>
+
+<h2>Ce qu’il me manque</h2>
+<p>Je ne connais pas la durée de déchargement d’un train. J’ai supposé deux heures, et si elle en prend quatre avec un seul quai, mon plan à quatre trains ne tient plus. Je ne sais pas non plus où ranger 40 000 tonnes de stock. Ce sont mes deux premières questions pour EDF.</p>
+
+<h2>Fichiers</h2>
+<ul class="fichiers">
+<li><a href="fichiers/penly.xlsx" download><b>penly.xlsx</b> capacité de la voie, simulation à modifier</a></li>
+<li><a href="fichiers/03_circulation_penly.R" download><b>03_circulation_penly.R</b> graphique de circulation</a></li>
+<li><a href="fichiers/cartes-qgis.zip" download><b>cartes-qgis.zip</b> projet QGIS des cinq études</a></li>
+</ul>
+<details class="refs"><summary>Références et méthode</summary>
+<ul>
+<li>Marey É.-J., 1885, La Méthode graphique dans les sciences expérimentales, 2e édition. L’horaire Paris-Lyon y est attribué à l’ingénieur Ibry.</li>
+<li>Mes hypothèses : 25 tonnes par camion, cinq jours de trains par semaine, tous les matériaux par le rail, dix minutes entre deux trains.</li>
+</ul></details>
+</main>
+<nav class="suite e4" aria-label="Étude suivante"><p>Étude suivante</p><a href="petrole.html">Faire venir le pétrole du Golfe quand Ormuz est fermé</a></nav>
+<footer class="pied"><div><p>Études personnelles, bâties sur des documents publics, sans aucune donnée de mon employeur.</p><p>Fonds de carte : Natural Earth, IGN et contributeurs d’OpenStreetMap (licence ODbL). Aucun traceur sur ce site.</p></div></footer>
+</body>
+</html>

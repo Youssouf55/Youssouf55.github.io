@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retrouver du sel pour une usine qui a perdu sa mine | Youssouf Bechir</title>
+<meta name="description" content="Une usine chimique recevait son sel par un tuyau de 82 km, et le tuyau s’est arrêté. Carte des coûts de transport d’après Alfred Weber et classeur Excel.">
+<meta name="theme-color" content="#f5c518">
+<link rel="canonical" href="https://youssouf55.github.io/sel.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Retrouver du sel pour une usine qui a perdu sa mine"><meta property="og:description" content="Une usine chimique recevait son sel par un tuyau de 82 km, et le tuyau s’est arrêté. Carte des coûts de transport d’après Alfred Weber et classeur Excel."><meta property="og:image" content="https://youssouf55.github.io/img/v_sel.webp"><meta property="og:locale" content="fr_FR">
+<link rel="preload" href="polices/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f5c518'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' font-weight='700' fill='%2310211a' text-anchor='middle'%3EYB%3C/text%3E%3C/svg%3E">
+</head>
+<body class="e5">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="bande">
+<header class="tete"><a class="nom" href="index.html">Youssouf Bechir</a><nav aria-label="Menu"><a href="index.html#etudes">Études</a><a href="index.html#annonces">Prévisions</a><a href="index.html#parcours">Parcours</a><a href="index.html#contact">Contact</a></nav></header>
+<div class="ouverture"><h1>Retrouver du sel pour une usine qui a perdu sa mine</h1>
+<p class="chapo">À Jarrie, près de Grenoble, une usine chimique fabriquait du chlore et de la soude avec 140 000 tonnes de sel par an. Le sel venait d’une mine de la Drôme, dissous dans l’eau, par un tuyau de 82 km. En octobre 2024, les livraisons se sont arrêtées et il restait un peu plus d’un mois de stock.</p>
+<p class="outils">Étude personnelle de décembre 2026, faite avec QGIS et Excel.</p></div>
+</div>
+<main id="contenu">
+<p>L’usine a retrouvé 40 000 tonnes par an en Allemagne. L’entreprise a ensuite annoncé l’arrêt du chlore et de la soude, et la suppression de 154 postes sur 344. J’ai voulu savoir si le transport pouvait changer quelque chose.</p>
+
+<h2>Où j’ai cherché</h2>
+<div class="large"><table class="pile sources">
+<thead><tr><th>Source</th><th>Ce que j’y ai trouvé</th><th>Sa limite</th></tr></thead>
+<tbody>
+<tr><td data-t="Source"><a href="https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/celicen/l17celicen2425022_compte-rendu.pdf">Assemblée nationale, la direction</a></td><td data-t="Ce que j’y ai trouvé">Tonnages, prix, stock, raisons du choix</td><td data-t="Sa limite">Elle défend sa décision</td></tr>
+<tr><td data-t="Source"><a href="https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/celicen/l17celicen2425021_compte-rendu.pdf">Assemblée nationale, les syndicats</a></td><td data-t="Ce que j’y ai trouvé">D’autres prix, durée du contrat allemand</td><td data-t="Sa limite">Ils défendent les emplois</td></tr>
+<tr><td data-t="Source"><a href="https://lelementarium.fr/product/chlorure-de-sodium/">L’Élémentarium</a></td><td data-t="Ce que j’y ai trouvé">Producteurs de sel en France et tonnages</td><td data-t="Sa limite">Rien sur la pureté demandée</td></tr>
+<tr><td data-t="Source"><a href="https://www.kimnet.nl/documenten/2026/05/28/bedrijfseconomische-kostenkengetallen-voor-het-goederenvervoer-update-2026">Institut KiM</a></td><td data-t="Ce que j’y ai trouvé">Coûts du camion et du train</td><td data-t="Sa limite">Coûts néerlandais de 2024</td></tr>
+</tbody></table></div>
+<p>Les deux auditions, tenues le même jour, donnent presque le même prix : 150 à 160 € la tonne livrée, contre 50 € avant. Le sel allemand part lui aussi de sa mine à 50 €, donc tout l’écart vient du transport.</p>
+
+<h2>Refaire le prix du transport</h2>
+<p>De Stassfurt à Jarrie, je compte environ 1 100 km. Un camion de 25 tonnes coûte 74 € la tonne à l’aller, et 143 € s’il rentre à vide. L’usine paie entre 100 et 110 € de transport, ce qui ressemble au prix d’un camion dont elle finance une partie du retour.</p>
+<p>Un train complet reviendrait à 46 € la tonne, trois fois moins qu’un camion qui rentre à vide, et il en faudrait un tous les dix jours. Aucun des textes que j’ai lus ne parle du rail, ni de l’état de la voie jusqu’à l’usine.</p>
+
+<h2>Chercher plus près</h2>
+<p>En 1909, l’économiste Alfred Weber expliquait la place des usines par le poids à transporter, avec des lignes de coût égal autour de chaque lieu. J’ai repris son idée à l’envers : l’usine ne bouge pas, et je cherche quel sel peut venir jusqu’à elle.</p>
+<figure><a href="img/carte_sel.webp"><img src="img/carte_sel.webp" width="1448" height="1349" alt="Carte : cercles de 25, 50, 75 et 100 euros la tonne autour de Jarrie. Les salins de Camargue sont entre 25 et 50 euros, Varangéville entre 50 et 75, Stassfurt au-delà de 100."></a><figcaption><b>Figure 1.</b> Le coût du camion autour de Jarrie et les producteurs de sel.</figcaption></figure>
+<p>La Camargue est à moins de 300 km. Un camion en rapporte du sel pour 41 € la tonne, retour à vide compris. L’Élémentarium indique aussi que le salin de Giraud produisait 800 000 tonnes par an, contre 340 000 depuis 2011, après l’arrêt des livraisons à une autre usine chimique. Ce sel a donc déjà servi à la chimie.</p>
+<figure class="cadre"><a href="img/xl_sel.webp"><img src="img/xl_sel.webp" width="1108" height="666" alt="Capture d’Excel : prix livré en camion de 91 euros depuis Salin-de-Giraud, 118 depuis Varangéville et 193 depuis Stassfurt." loading="lazy"></a><figcaption><b>Figure 2.</b> Le coût de chaque source de sel, dans Excel.</figcaption></figure>
+<p>Je n’en conclus pas que l’usine s’est trompée. Sa direction explique qu’une partie des ateliers demande un sel très pur, et que le purifier sur place aurait pris trois ans. Le sel de mer n’a peut-être pas cette pureté, mais je n’ai trouvé aucun texte où la question est posée.</p>
+
+<section class="decision">
+<h2>Ma décision</h2>
+<p class="choix">J’achète 10 % du sel ailleurs tous les ans, même quand la mine livre normalement.</p>
+<p>Le jour où le fournisseur s’arrête, le sel de remplacement est déjà testé et le transporteur connaît la route.</p>
+<p>Depuis la Camargue, si la pureté convient, cela coûte environ 580 000 € de plus par an, soit 4 € par tonne utilisée. Depuis l’Allemagne, c’est 1,5 million. La direction me dira que cette dépense ne sert à rien les bonnes années, et elle aura raison. Je la défendrais quand même.</p>
+<p>Je surveille la santé du fournisseur : ses comptes, ses autres clients, ses retards d’entretien. Au premier doute sérieux, je passe de 10 à 30 %.</p>
+<p>Si aucun sel de France n’est assez pur, je garde l’Allemagne et je demande un prix par le train.</p>
+</section>
+
+<h2>Ce qu’il me manque</h2>
+<p>La pureté exigée n’est chiffrée dans aucun texte. Je ne connais pas non plus le mode de transport retenu : un syndicaliste parle de camions, la direction ne le précise pas. J’ai supposé que le sel se vend partout 50 € au départ, et il faudrait appeler chaque producteur pour le vérifier.</p>
+
+<h2>Fichiers</h2>
+<ul class="fichiers">
+<li><a href="fichiers/sel.xlsx" download><b>sel.xlsx</b> coûts, sources de sel, deuxième fournisseur</a></li>
+<li><a href="fichiers/cartes-qgis.zip" download><b>cartes-qgis.zip</b> projet QGIS des cinq études</a></li>
+</ul>
+<details class="refs"><summary>Références et méthode</summary>
+<ul>
+<li>Weber A., 1909, Über den Standort der Industrien, Tübingen, Mohr, pour les lignes de coût égal.</li>
+<li>Auditions du 30 avril 2025. Suppression de postes : <a href="https://www.arkema.com/files/live/sites/shared_arkema/files/downloads/news-attachments/global/fr/press-release/2025/20250121_Communiqu%C3%A9%20Arkema_Plan%20de%20reorganisation%20Jarrie.pdf">communiqué de l’entreprise</a>, 21 janvier 2025. Longueur du tuyau : <a href="https://fnic-cgt.com/wp-content/uploads/2025/06/DP-VENCOREX.pdf">dossier de la CGT</a>, 82 km ; L’Élémentarium écrit 84.</li>
+<li>Usine de sel de Stassfurt : <a href="https://qemetica.com/en/about-us/qemetica-companies/qemetica-salz-deutschland-gmbh">Qemetica</a>. Distances : plus court chemin dans QGIS, réseau Natural Earth. Cercles : route comptée 1,3 fois la ligne droite.</li>
+</ul></details>
+</main>
+<nav class="suite e1" aria-label="Étude suivante"><p>Étude suivante</p><a href="transformateur.html">Livrer un transformateur de 195 tonnes dans une vallée des Alpes</a></nav>
+<footer class="pied"><div><p>Études personnelles, bâties sur des documents publics, sans aucune donnée de mon employeur.</p><p>Fonds de carte : Natural Earth, IGN et contributeurs d’OpenStreetMap (licence ODbL). Aucun traceur sur ce site.</p></div></footer>
+</body>
+</html>

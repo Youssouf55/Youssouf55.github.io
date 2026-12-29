@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Approvisionner une usine du Rhin quand le fleuve est trop bas | Youssouf Bechir</title>
+<meta name="description" content="En 2026, le Rhin est descendu au plus bas niveau connu à Kaub. Le train était moins cher que la péniche, mais une des deux lignes était fermée. Graphique R, carte QGIS et classeur Excel.">
+<meta name="theme-color" content="#0072b2">
+<link rel="canonical" href="https://youssouf55.github.io/rhin.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Approvisionner une usine du Rhin quand le fleuve est trop bas"><meta property="og:description" content="En 2026, le Rhin est descendu au plus bas niveau connu à Kaub. Le train était moins cher que la péniche, mais une des deux lignes était fermée. Graphique R, carte QGIS et classeur Excel."><meta property="og:image" content="https://youssouf55.github.io/img/v_rhin.webp"><meta property="og:locale" content="fr_FR">
+<link rel="preload" href="polices/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230072b2'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EYB%3C/text%3E%3C/svg%3E">
+</head>
+<body class="e2">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div class="bande">
+<header class="tete"><a class="nom" href="index.html">Youssouf Bechir</a><nav aria-label="Menu"><a href="index.html#etudes">Études</a><a href="index.html#annonces">Prévisions</a><a href="index.html#parcours">Parcours</a><a href="index.html#contact">Contact</a></nav></header>
+<div class="ouverture"><h1>Approvisionner une usine du Rhin quand le fleuve est trop bas</h1>
+<p class="chapo">Ludwigshafen, sur le Rhin, est le plus grand complexe chimique intégré du monde. D’après BASF, 40 % de ses marchandises arrivent ou partent par bateau. En 2026, le fleuve est descendu au plus bas niveau connu à Kaub, l’endroit le moins profond du trajet depuis Rotterdam.</p>
+<p class="outils">Étude personnelle de décembre 2026, faite avec R, QGIS et Excel.</p></div>
+</div>
+<main id="contenu">
+<p>J’ai pris la place de la personne qui fait venir 100 conteneurs par semaine. Je voulais savoir à quel moment elle doit changer de mode de transport, et si elle trouve une place ailleurs.</p>
+<figure class="etroite"><a href="img/r_kaub.webp"><img src="img/r_kaub.webp" width="1663" height="979" alt="Courbe du niveau du Rhin : sous 100 centimètres presque sans interruption de juillet à novembre, avec un minimum de moins 6 centimètres le 1er octobre."></a><figcaption><b>Figure 1.</b> Niveau du Rhin à Kaub, de juin à décembre 2026.</figcaption></figure>
+<p>Le zéro de l’échelle est placé au-dessus du fond, donc un niveau négatif ne veut pas dire que le fleuve est à sec. Mais à 55 cm, un grand bateau ne charge déjà plus que 16 % de sa capacité.</p>
+
+<h2>Où j’ai cherché</h2>
+<div class="large"><table class="pile sources">
+<thead><tr><th>Source</th><th>Ce que j’y ai trouvé</th><th>Sa limite</th></tr></thead>
+<tbody>
+<tr><td data-t="Source"><a href="https://www.contargo.net/en/business/auxiliary-conditions/low-water/">Contargo</a></td><td data-t="Ce que j’y ai trouvé">Niveau de chaque jour, supplément facturé</td><td data-t="Sa limite">Un seul transporteur, aucun tarif à 80 cm et moins</td></tr>
+<tr><td data-t="Source"><a href="https://www.kimnet.nl/documenten/2026/05/28/bedrijfseconomische-kostenkengetallen-voor-het-goederenvervoer-update-2026">Institut KiM</a>, Pays-Bas</td><td data-t="Ce que j’y ai trouvé">Coût d’une heure et d’un kilomètre par mode</td><td data-t="Sa limite">Des coûts moyens de 2024, pas des prix de vente</td></tr>
+<tr><td data-t="Source"><a href="https://korridorsanierung-nrw.deutschebahn.com/korridore/rechter-rhein/generalsanierung-der-strecke-troisdorf-wiesbaden-juli-bis-dezember-2026-1.html">Deutsche Bahn</a></td><td data-t="Ce que j’y ai trouvé">Dates de fermeture de la voie ferrée</td><td data-t="Sa limite">Rien sur les trains annulés</td></tr>
+<tr><td data-t="Source"><a href="https://hellenicshippingnews.com/the-rhine-drops-below-10-cm-at-kaub-disrupting-european-oil-logistics">S&amp;P Global</a>, août 2026</td><td data-t="Ce que j’y ai trouvé">Prix d’une barge au plus fort de la crise</td><td data-t="Sa limite">Barges de pétrole vers Bâle, pas des conteneurs</td></tr>
+<tr><td data-t="Source"><a href="https://econpapers.repec.org/RePEc:zbw:ifwkwp:2155">Institut de Kiel, 2020</a></td><td data-t="Ce que j’y ai trouvé">Effet des basses eaux sur le fret et l’industrie</td><td data-t="Sa limite">Mesuré sur des crises plus courtes</td></tr>
+</tbody></table></div>
+
+<h2>Le train devient moins cher à 100 cm</h2>
+<p>Avec les coûts de l’institut KiM, un conteneur aller plein et retour vide revient à 726 € en péniche, 822 € en train et 1 848 € en camion. Quand l’eau baisse, le transporteur fluvial ajoute un supplément de 90 € entre 101 et 110 cm, et de 145 € entre 91 et 100 cm. À partir de 100 cm, le train passe devant.</p>
+<figure class="etroite cadre"><a href="img/xl_supplements.webp"><img src="img/xl_supplements.webp" width="1007" height="673" alt="Capture d’Excel : tableau et graphique du prix par conteneur. La péniche est plus chère que le train, 822 euros, quand le niveau à Kaub est à 100 centimètres ou moins." loading="lazy"></a><figcaption><b>Figure 2.</b> Le prix de la péniche et du train selon le niveau du Rhin, dans Excel.</figcaption></figure>
+<p>En 2026, le Rhin est resté à 100 cm ou moins pendant 149 des 211 jours que j’ai relevés. J’en ai d’abord conclu qu’il fallait passer au train.</p>
+
+<h2>Dans les chiffres du fret, ce report n’apparaît pas</h2>
+<p>Trois chercheurs de Kiel ont comparé des années de niveaux d’eau et de statistiques de transport. Quand Kaub passe 30 jours sous 78 cm, le transport fluvial recule d’environ un quart et l’industrie allemande produit environ 1 % de moins. Ils ne trouvent pas de hausse nette du rail ni de la route. J’ai donc regardé l’état des voies ferrées.</p>
+<figure><a href="img/carte_rhin.webp"><img src="img/carte_rhin.webp" width="1448" height="1061" alt="Carte du Rhin entre Bonn et Mayence : une voie ferrée de fret sur chaque rive, la rive droite fermée de juillet à décembre 2026." loading="lazy"></a><figcaption><b>Figure 3.</b> Le Rhin moyen et ses deux voies ferrées.</figcaption></figure>
+<p>Entre Bonn et Wiesbaden, le fret a une ligne sur chaque rive. Celle de la rive droite était fermée pour travaux du 10 juillet au 11 décembre 2026, soit 139 des 149 jours où le train était moins cher. Les trains passaient par l’autre rive, avec des retards et des annulations possibles.</p>
+<p>Le prix des barges va dans le même sens. De Rotterdam ou d’Anvers vers Bâle, la tonne coûtait 35 € le 3 juin et 277 € le 14 août. Si des clients ont payé huit fois plus, c’est sans doute qu’ils n’avaient pas de place ailleurs. J’avais comparé deux prix sans vérifier qu’il restait de la place dans les trains.</p>
+
+<h2>Ce que coûte une place réservée</h2>
+<p>Une place dans un train se réserve avant la crise. J’ai calculé ce que cela coûte pour 100 conteneurs par semaine.</p>
+<figure class="cadre"><a href="img/xl_rhin.webp"><img src="img/xl_rhin.webp" width="1516" height="493" alt="Capture d’Excel : réserver 30 % des conteneurs en train coûte 150 336 euros par an et évite 575 512 euros une année comme 2026." loading="lazy"></a><figcaption><b>Figure 4.</b> Le prix d’une réservation, comparé à une année comme 2026.</figcaption></figure>
+<p>Mettre 30 % des conteneurs sur le train toute l’année coûte 150 000 € de plus, soit 4 % du prix de la péniche. En 2026, envoyer ces mêmes conteneurs en camion pendant les semaines sans péniche aurait coûté 575 000 € de plus que le train. Une année comme celle-là rembourse presque quatre années calmes. L’institut de Kiel cite <a href="https://www.bairdmaritime.com/shipping/inland-shipping/raw-data-shows-rhine-drops-to-lowest-water-level-since-the-1800s">2018 et 2022</a> comme années à plus de 30 jours sous 78 cm, ce qui fait trois crises en neuf ans avec 2026. Le calcul est à peu près équilibré, sans compter le prix d’une usine à l’arrêt.</p>
+
+<section class="decision">
+<h2>Ma décision</h2>
+<p class="choix">Je garde la péniche pour 70 % des conteneurs et j’en mets 30 % sur le train toute l’année.</p>
+<p>J’accepte de payer 4 % de plus pour rien si le fleuve se porte bien pendant cinq ans.</p>
+<p>Le contrat doit nommer la rive, parce qu’en 2026 une réservation sur la rive droite n’aurait servi à rien. Les travaux passeront sur la rive gauche en 2028, <a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1233914">jusqu’à Coblence</a>. Cette année-là, je demande la rive droite.</p>
+<p>Quand Kaub descend à 100 cm, je fais partir en avance tout ce qui peut être stocké. À 80 cm, il n’y a plus de tarif. Je charge d’abord ce qui arrêterait l’usine et le reste attend.</p>
+<p>Si l’usine a la place de garder deux mois de stock, je refais le calcul, car le stock coûte peut-être moins cher que le train.</p>
+</section>
+
+<h2>Ce qu’il me manque</h2>
+<p>Je ne connais pas le nombre de trains annulés sur la rive gauche en 2026, ni ce que les clients de Contargo ont payé sous 80 cm. Ces deux chiffres pourraient changer la part de 30 %. Je n’applique pas non plus la mesure de Kiel à toute l’année 2026, parce que 129 jours sous 78 cm dépassent ce que l’étude a observé.</p>
+
+<h2>Fichiers</h2>
+<ul class="fichiers">
+<li><a href="fichiers/rhin.xlsx" download><b>rhin.xlsx</b> coûts, suppléments, relevés, décision</a></li>
+<li><a href="fichiers/01_kaub.R" download><b>01_kaub.R</b> script du graphique</a></li>
+<li><a href="fichiers/kaub_2026.csv" download><b>kaub_2026.csv</b> les 211 relevés</a></li>
+<li><a href="fichiers/cartes-qgis.zip" download><b>cartes-qgis.zip</b> projet QGIS des cinq études</a></li>
+</ul>
+<details class="refs"><summary>Références et méthode</summary>
+<ul>
+<li>Ademmer M., Jannsen N. et Mösle S., 2020, « Extreme weather events and economic activity: The case of low water levels on the Rhine river », Kiel Working Paper n° 2155. Publié en 2023 dans la German Economic Review, vol. 24, n° 2, p. 121-144.</li>
+<li>Jonkeren O., Rietveld P. et van Ommeren J., 2007, Journal of Transport Economics and Policy, vol. 41, n° 3, p. 387-411, sur le prix à la tonne qui monte quand l’eau baisse.</li>
+<li>Ludwigshafen : <a href="https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/the-site/site-logistics">BASF</a>. Record et niveau négatif : <a href="https://logistik-heute.de/en/news/inland-navigation-negative-water-levels-record-low-water-rhine-286385.html">Logistik Heute</a>, relevés encore provisoires. Chargement à 55 cm : <a href="https://en.wikipedia.org/wiki/Kaub_gauging_station">Wikipédia</a>.</li>
+<li>Mes hypothèses : 570 km par le fleuve, 600 par le rail, 520 par la route, deux manutentions à 70 €. L’écart entre le train et la péniche est faible, le seuil de 100 cm peut bouger de 20 ou 30 cm.</li>
+</ul></details>
+</main>
+<nav class="suite e3" aria-label="Étude suivante"><p>Étude suivante</p><a href="penly.html">Livrer deux millions de tonnes au chantier de Penly par une voie unique</a></nav>
+<footer class="pied"><div><p>Études personnelles, bâties sur des documents publics, sans aucune donnée de mon employeur.</p><p>Fonds de carte : Natural Earth, IGN et contributeurs d’OpenStreetMap (licence ODbL). Aucun traceur sur ce site.</p></div></footer>
+</body>
+</html>
