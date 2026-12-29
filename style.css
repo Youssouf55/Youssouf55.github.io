@@ -29,7 +29,7 @@ h1, h2, h3 { font-family: var(--titre); line-height: 1.16; text-wrap: balance; o
 p { margin: 0 0 1.05rem; text-wrap: pretty; }
 
 /* bande de couleur en tête de page */
-.bande { background: var(--c); color: var(--s); padding: 0 max(1.25rem, 50vw - var(--large) / 2); }
+.bande { background: var(--c); color: var(--s); padding: 0 max(1.25rem, 50% - var(--large) / 2); }
 .bande a { color: var(--s); }
 .tete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 1.5rem; padding: .7rem 0; }
 .tete .nom { font: 700 1.1875rem/1.2 var(--titre); text-decoration: none; }
@@ -56,7 +56,7 @@ p { margin: 0 0 1.05rem; text-wrap: pretty; }
 /* les cinq études de l'accueil */
 .titre-etudes { width: min(100% - 2.5rem, var(--large)); margin: 3rem auto 1.6rem; font-size: clamp(1.7rem, 3.6vw, 2.4rem); font-weight: 800; }
 .etudes { list-style: none; margin: 0; padding: 0; }
-.etude { background: var(--c); color: var(--s); padding: clamp(2rem, 4.5vw, 3.6rem) max(1.25rem, 50vw - var(--large) / 2); }
+.etude { background: var(--c); color: var(--s); padding: clamp(2rem, 4.5vw, 3.6rem) max(1.25rem, 50% - var(--large) / 2); }
 .etude-dedans { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 1.6rem 3rem; align-items: center; }
 .etude:nth-child(even) .etude-dedans { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); } .etude:nth-child(even) .vignette { order: -1; }
 .etude h3 { font-size: clamp(1.5rem, 2.9vw, 2.15rem); font-weight: 800; letter-spacing: -.01em; margin: 0 0 .8rem; }
@@ -89,16 +89,16 @@ th { font-weight: 700; background: var(--c); color: var(--s); border: 0; }
 .fichiers a:hover { text-decoration: underline; } .fichiers b { display: block; overflow-wrap: anywhere; }
 .refs { font-size: .9375rem; line-height: 1.45; margin: 0 0 3rem; max-width: 52rem; }
 .refs summary { cursor: pointer; font-weight: 700; padding: .7rem 0; color: var(--f); } .refs ul { margin: 0; padding-left: 1.1rem; } .refs li { margin-bottom: .35rem; }
-.suite { display: block; background: var(--c); color: var(--s); padding: 2.2rem max(1.25rem, 50vw - 30rem); }
+.suite { display: block; background: var(--c); color: var(--s); padding: 2.2rem max(1.25rem, 50% - 30rem); }
 .suite a { display: inline-block; min-height: 2.75rem; text-wrap: balance; } .suite p { margin: 0 0 .3rem; font-weight: 600; } .suite a { color: var(--s); font: 800 clamp(1.4rem, 3.2vw, 2.1rem)/1.2 var(--titre); }
 
 /* bas de l'accueil */
-.bloc { padding: 3rem max(1.25rem, 50vw - var(--large) / 2); } .bloc h2 { margin-top: 0; }
+.bloc { padding: 3rem max(1.25rem, 50% - var(--large) / 2); } .bloc h2 { margin-top: 0; }
 .parcours-bloc { background: var(--rose-clair); }
 .bloc.contact { background: var(--rose); --btn: var(--vert); --btn-s: var(--blanc); } .contact a.lien { color: var(--vert); }
 .colonnes { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 0 3.5rem; } .colonnes h3 { margin: .6rem 0 .8rem; }
 .parcours { margin: 0 0 1.8rem; } .parcours dt { font-weight: 600; color: var(--vert); } .parcours dd { margin: 0 0 .95rem; }
-.pied { background: var(--vert); color: var(--blanc); padding: 1.8rem max(1.25rem, 50vw - var(--large) / 2) 2.4rem; font-size: 1rem; line-height: 1.45; }
+.pied { background: var(--vert); color: var(--blanc); padding: 1.8rem max(1.25rem, 50% - var(--large) / 2) 2.4rem; font-size: 1rem; line-height: 1.45; }
 .pied p { margin: 0 0 .3rem; }
 @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
 @media (prefers-reduced-motion: reduce) { .bouton { transition: none; } .bouton:hover { transform: none; } }
