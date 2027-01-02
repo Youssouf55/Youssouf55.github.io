@@ -46,6 +46,7 @@ dt { font-weight: 700; } dd { margin: 0; }
 figure { margin: 1.6rem 0 1.8rem; }
 figure a { display: block; } figure img { display: block; width: 100%; height: auto; }
 figure.cadre img { border: 1px solid var(--trait); }
+figure.capture { max-width: 38rem; } figure.capture img { border: 1px solid var(--trait); }
 figure.etroite { max-width: 46rem; }
 figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.45; } figcaption a { display: inline; }
 .credit { display: block; font-size: .8125rem; }

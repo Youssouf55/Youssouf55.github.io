@@ -22,6 +22,7 @@
 <dl class="synthese">
 <div><dt>Question</dt><dd>Quel itinéraire retenir pour le second transformateur du même poste électrique, prévu vers 2035 ?</dd></div>
 <div><dt>Décision</dt><dd>La mer jusqu’à <span style="white-space:nowrap">Fos-sur-Mer</span>, après vérification complète de la vallée de la Romanche.</dd></div>
+<div><dt>Coût et CO2</dt><dd>260 000 € et 476 tonnes de CO2 pour un navire réservé, 28 tonnes avec une place partagée. <a href="#cout-co2">Voir le calcul</a></dd></div>
 <div><dt>Risque principal</dt><dd>Une vallée desservie par une seule route, sous un versant instable.</dd></div>
 </dl>
 <p>L’usine et la vallée sont distantes de moins de 700 km à vol d’oiseau, et l’acheminement a duré quatorze semaines. L’étude recherche d’abord la raison de ce détour, puis l’itinéraire à retenir pour l’opération suivante, annoncée par l’Autorité environnementale.</p>
@@ -74,17 +75,11 @@
 <p>Le trajet passe de 42 à 77 km, puis à 157 et à 241 km lorsque les cols ferment, ce qui arrive en hiver. Un véhicule léger peut effectuer ces détours. <strong>Aucun ne paraît praticable pour un convoi de 395 tonnes</strong>, qui devrait attendre la réouverture de la route.</p>
 <p>À la mi-novembre 2026, un autre convoi chargé d’un transformateur est tombé en panne à Séchilienne. Il y est resté un mois, à une vingtaine de kilomètres de sa destination.</p>
 
-<h2>Un navire réservé émet 37 fois plus que la route</h2>
+<h2 id="cout-co2">Coût et CO2</h2>
+<p><strong>Un navire réservé émet 37 fois plus de CO2 que la route directe. Avec une place partagée, c’est deux fois plus.</strong></p>
+<figure class="capture"><a href="img/xl_cout_transformateur.webp"><img src="img/xl_cout_transformateur.webp" width="907" height="484" alt="Capture d’Excel. Navire réservé puis route : 260 000 euros, 476 tonnes de CO2. Place partagée : prix à demander, 28 tonnes, chiffre surligné. Fleuve et canal : prix à demander, 17 tonnes. Route directe : prix non publié, 13 tonnes." loading="lazy"></a><figcaption><b>Figure 6.</b> Partager le navire ramène le CO2 de 476 à 28 tonnes (Excel).</figcaption></figure>
 <p>Les navires de colis lourds déclarent leurs émissions à l’Europe. La moitié dépasse 185 kg de CO2 par mille marin. Entre Rotterdam et <span style="white-space:nowrap">Fos-sur-Mer</span>, il y a 2 096 milles.</p>
-<div class="large"><table class="pile">
-<thead><tr><th>Itinéraire</th><th>Coût estimé</th><th>CO2</th></tr></thead>
-<tbody>
-<tr><td data-t="Itinéraire">Navire réservé, puis route</td><td data-t="Coût estimé">260 000 € pour le navire</td><td data-t="CO2">476 tonnes</td></tr>
-<tr><td data-t="Itinéraire">Place partagée sur un cargo, puis route</td><td data-t="Coût estimé">Prix à demander</td><td data-t="CO2">28 tonnes</td></tr>
-<tr><td data-t="Itinéraire">Fleuve et canal, puis route</td><td data-t="Coût estimé">Prix à demander</td><td data-t="CO2">17 tonnes</td></tr>
-<tr><td data-t="Itinéraire">Route directe</td><td data-t="Coût estimé">Aucun prix public</td><td data-t="CO2">13 tonnes</td></tr>
-</tbody></table></div>
-<p>Le détour par la mer ne se justifie que par les ponts. Si d’autres cargaisons partagent le navire, la part du transformateur devient <strong>17 fois plus petite</strong>.</p>
+<p>Le détour par la mer ne se justifie que par les ponts.</p>
 <p>La route directe redeviendrait préférable si l’étude des ponts, leur renforcement et 550 km de convoi en plus coûtaient moins de 260 000 €.</p>
 <p>En France, le transporteur d’un convoi exceptionnel rembourse au plus <a href="https://capatransport.fr/examen/regles/contrats-types/">60 000 € par envoi</a>, sauf si la valeur est déclarée avant le départ.</p>
 
@@ -111,10 +106,9 @@
 
 <h2>Fichiers</h2>
 <ul class="fichiers">
-<li><a href="fichiers/transformateur.xlsx" download>transformateur.xlsx</a> : hauteur sous les ponts, détours, risques</li>
-<li><a href="fichiers/cartes-qgis.zip" download>cartes-qgis.zip</a> : projet QGIS des cinq études</li>
+<li><a href="fichiers/transformateur.xlsx" download>transformateur.xlsx</a> : coût et CO2, hauteur sous les ponts, détours, risques</li>
+<li><a href="fichiers/cartes-qgis.zip" download>cartes-qgis.zip</a> : projet QGIS</li>
 <li><a href="fichiers/02_coupe_sechilienne.R" download>02_coupe_sechilienne.R</a> et <a href="fichiers/coupe_sechilienne.csv" download>coupe_sechilienne.csv</a> : script de la coupe et altitudes de l’IGN</li>
-<li><a href="fichiers/cout-et-co2.xlsx" download>cout-et-co2.xlsx</a> : coût et CO2 des neuf études, feuille « Transformateur »</li>
 </ul>
 <h2>Références et méthode</h2>
 <ul class="refs">

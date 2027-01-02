@@ -21,6 +21,7 @@
 <dl class="synthese">
 <div><dt>Question</dt><dd>À quel niveau du fleuve faut-il transférer 100 conteneurs par semaine vers le train, et la place existe-t-elle ?</dd></div>
 <div><dt>Décision</dt><dd>30 % des conteneurs sur le train toute l’année, pour un surcoût de 4 %.</dd></div>
+<div><dt>Coût et CO2</dt><dd>Par conteneur, 822 € et 85 kg de CO2 en train, contre 726 € et 220 kg en péniche. <a href="#cout-co2">Voir le calcul</a></dd></div>
 <div><dt>Risque principal</dt><dd>Une ligne ferroviaire fermée au moment où le fleuve est le plus bas.</dd></div>
 </dl>
 <p>L’étude adopte le point de vue du responsable transport d’une usine de Ludwigshafen qui reçoit 100 conteneurs par semaine depuis Rotterdam.</p>
@@ -64,15 +65,10 @@
 <p>En 2026, transporter ces mêmes conteneurs en camion pendant les semaines sans péniche aurait coûté 575 000 € de plus que le train. Une année comme celle-là couvre presque quatre années de réservation.</p>
 <p>L’institut de Kiel cite <a href="https://www.bairdmaritime.com/shipping/inland-shipping/raw-data-shows-rhine-drops-to-lowest-water-level-since-the-1800s">2018 et 2022</a> parmi les années à plus de 30 jours sous 78 cm. Avec 2026, cela fait trois crises en neuf ans. Le calcul est à peu près équilibré, sans compter le coût d’un arrêt de l’usine.</p>
 
-<h2>Le CO2 ne paie que 11 % de la réservation</h2>
-<div class="large"><table class="pile">
-<thead><tr><th>Un conteneur de Rotterdam à Ludwigshafen</th><th>Coût</th><th>CO2</th></tr></thead>
-<tbody>
-<tr><td data-t="Un conteneur de Rotterdam à Ludwigshafen">Péniche</td><td data-t="Coût">726 €</td><td data-t="CO2">220 kg</td></tr>
-<tr><td data-t="Un conteneur de Rotterdam à Ludwigshafen">Train</td><td data-t="Coût">822 €</td><td data-t="CO2">85 kg</td></tr>
-<tr><td data-t="Un conteneur de Rotterdam à Ludwigshafen">Camion</td><td data-t="Coût">1 848 €</td><td data-t="CO2">693 kg</td></tr>
-</tbody></table></div>
-<p>Placer 30 % des conteneurs sur le train évite 212 tonnes de CO2 par an. <strong>Chaque tonne évitée revient à 710 €</strong>. Sur le <a href="https://carbonprice.co.uk/eu-carbon-price">marché européen des quotas</a>, elle en vaut 81.</p>
+<h2 id="cout-co2">Coût et CO2</h2>
+<p><strong>Chaque tonne de CO2 évitée par le train revient à 710 €. Sur le marché européen des quotas, elle en vaut 81.</strong></p>
+<figure class="capture"><a href="img/xl_cout_rhin.webp"><img src="img/xl_cout_rhin.webp" width="907" height="675" alt="Capture d’Excel, par conteneur. Péniche : 726 euros, 220 kilogrammes de CO2. Train : 822 euros, 85 kilogrammes. Camion : 1 848 euros, 693 kilogrammes. Une tonne de CO2 évitée grâce au train : 710 euros, surligné. Sur le marché européen : 81 euros." loading="lazy"></a><figcaption><b>Figure 5.</b> Le train émet moins de CO2, mais ce gain ne paie pas son surcoût (Excel).</figcaption></figure>
+<p>Placer 30 % des conteneurs sur le train évite 212 tonnes de CO2 par an. Au prix du <a href="https://carbonprice.co.uk/eu-carbon-price">quota européen</a>, 81 € la tonne, ce gain ne paie que 11 % du surcoût.</p>
 <p>La réservation se justifie donc par la continuité de l’usine. Une année comme 2026, elle évite aussi 342 tonnes de CO2, car ces conteneurs auraient pris le camion pendant les semaines sans péniche.</p>
 
 <section class="decision">
@@ -96,10 +92,9 @@
 
 <h2>Fichiers</h2>
 <ul class="fichiers">
-<li><a href="fichiers/rhin.xlsx" download>rhin.xlsx</a> : coûts, suppléments, relevés, décision</li>
+<li><a href="fichiers/rhin.xlsx" download>rhin.xlsx</a> : coût et CO2, suppléments, relevés, décision</li>
 <li><a href="fichiers/01_kaub.R" download>01_kaub.R</a> et <a href="fichiers/kaub_2026.csv" download>kaub_2026.csv</a> : script du graphique et 211 relevés</li>
-<li><a href="fichiers/cartes-qgis.zip" download>cartes-qgis.zip</a> : projet QGIS des cinq études</li>
-<li><a href="fichiers/cout-et-co2.xlsx" download>cout-et-co2.xlsx</a> : coût et CO2 des neuf études, feuille « Rhin »</li>
+<li><a href="fichiers/cartes-qgis.zip" download>cartes-qgis.zip</a> : projet QGIS</li>
 </ul>
 <h2>Références et méthode</h2>
 <ul class="refs">

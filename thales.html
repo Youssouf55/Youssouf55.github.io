@@ -22,6 +22,7 @@
 <dl class="synthese">
 <div><dt>Question</dt><dd>Faut-il réserver l’avion ou le navire ?</dd></div>
 <div><dt>Décision</dt><dd>Le navire pour SICRAL 3A, l’Antonov pour SICRAL 3B.</dd></div>
+<div><dt>Coût et CO2</dt><dd>Navire réservé : 0,9 million de dollars, retour à vide compris. Antonov : 1,5 à 2,2 millions. Seul un navire partagé réduit le CO2. <a href="#cout-co2">Voir le calcul</a></dd></div>
 <div><dt>Risque principal</dt><dd>Un ouragan près de la route : plus d’une traversée sur cinq pour un départ à la fin d’août.</dd></div>
 </dl>
 <p>L’étude adopte le point de vue du responsable transport de Thales Alenia Space. Le lieu d’assemblage de ces satellites n’est pas publié. L’étude suppose Cannes, d’où partent les autres satellites de la même famille, Spacebus Neo (photo 1).</p>
@@ -77,18 +78,11 @@
 </tbody></table></div>
 <p>Une seule approche sur vingt traversées : c’est la limite retenue. SICRAL 3B ne la respecte <strong>que si le tir glisse après la mi-janvier</strong>.</p>
 
-<h2>Un navire réservé émet autant que l’avion</h2>
+<h2 id="cout-co2">Coût et CO2</h2>
+<p><strong>Réserver un navire entier coûte moins cher que l’avion, mais n’émet pas moins de CO2.</strong></p>
+<figure class="capture"><a href="img/xl_cout_thales.webp"><img src="img/xl_cout_thales.webp" width="907" height="543" alt="Capture d’Excel. Navire partagé : prix à demander, 10 tonnes de CO2, surligné. Navire réservé, aller simple : 464 000 dollars, 973 tonnes. Avec retour à vide : 929 000 dollars, 1 947 tonnes. Antonov 124 : 1 534 000 à 2 191 000 dollars, 972 tonnes." loading="lazy"></a><figcaption><b>Figure 4.</b> Seul un navire partagé réduit le CO2 : 10 tonnes au lieu de 970 (Excel).</figcaption></figure>
 <p>En 2023, Euclid avait <a href="https://jeunemarine.fr/2023/05/la-maritime-nantaise-a-achemine-le-telescope-europeen-euclid/">un navire pour lui seul</a>, le MN Colibri. En 2025, ce navire a déclaré 175 kg de CO2 par mille marin. La Floride est à 4 566 milles.</p>
-<div class="large"><table class="pile">
-<thead><tr><th>Pour un satellite</th><th>Coût estimé</th><th>CO2</th></tr></thead>
-<tbody>
-<tr><td data-t="Pour un satellite">Navire réservé, aller simple</td><td data-t="Coût estimé">460 000 dollars</td><td data-t="CO2">970 tonnes</td></tr>
-<tr><td data-t="Pour un satellite">Navire réservé, retour à vide</td><td data-t="Coût estimé">930 000 dollars</td><td data-t="CO2">1 950 tonnes</td></tr>
-<tr><td data-t="Pour un satellite">Antonov 124, trajets à vide compris</td><td data-t="Coût estimé">1,5 à 2,2 millions de dollars</td><td data-t="CO2">970 tonnes</td></tr>
-<tr><td data-t="Pour un satellite">Place partagée sur un cargo</td><td data-t="Coût estimé">Prix à demander</td><td data-t="CO2">10 tonnes</td></tr>
-</tbody></table></div>
-<p>Le navire réservé coûte moins cher, mais il n’est pas plus propre. Seul le partage avec d’autres cargaisons réduit les émissions.</p>
-<p>Pour SICRAL 3B, l’avion coûte 0,6 à 1,3 million de dollars de plus que le navire, retour compris. Avec 15 % de risque d’ouragan, ce prix se justifie <strong>si un retard coûte plus de 4 à 8 millions de dollars</strong>.</p>
+<p>Pour SICRAL 3B, l’avion coûte 0,6 à 1,3 million de dollars de plus que le navire, retour compris. Avec 15 % de risque d’ouragan, ce prix se justifie si un retard coûte plus de 4 à 8 millions de dollars.</p>
 <p>Le remboursement dépend du poids, pas de la valeur. Pour 37 tonnes, il atteint 98 000 dollars <a href="https://www.howdengroup.com/fr-fr/limitations-de-responsabilite-et-transports-maritime-et-terrestre">par la mer</a> et 1,3 million <a href="https://www.icao.int/sites/default/files/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_en.pdf">par avion</a>. Les deux premières phases du programme, segment sol compris, valent déjà <a href="https://space.skyrocket.de/doc_sdat/sicral-3a.htm">159 millions d’euros</a>.</p>
 
 <section class="decision">
@@ -114,10 +108,9 @@
 
 <h2>Fichiers</h2>
 <ul class="fichiers">
-<li><a href="fichiers/thales.xlsx" download>thales.xlsx</a> : gabarit, délais, coût du vol, risque par date, ouragans proches de la route</li>
+<li><a href="fichiers/thales.xlsx" download>thales.xlsx</a> : coût et CO2, gabarit, délais, coût du vol, risque par date, ouragans proches de la route</li>
 <li><a href="fichiers/07_satellites.R" download>07_satellites.R</a> et <a href="fichiers/ouragans_1966_2025.csv" download>ouragans_1966_2025.csv</a> : script et 5 996 positions d’ouragans</li>
 <li><a href="fichiers/cartes-aeronautique-defense.zip" download>cartes-aeronautique-defense.zip</a> : projet QGIS</li>
-<li><a href="fichiers/cout-et-co2.xlsx" download>cout-et-co2.xlsx</a> : coût et CO2 des neuf études, feuille « Satellites »</li>
 </ul>
 <h2>Références et méthode</h2>
 <ul class="refs">

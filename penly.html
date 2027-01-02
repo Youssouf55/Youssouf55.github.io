@@ -21,6 +21,7 @@
 <dl class="synthese">
 <div><dt>Question</dt><dd>Quelles sont les conséquences d’une ouverture tardive de la voie, et comment les absorber ?</dd></div>
 <div><dt>Décision</dt><dd>Un accord avec les communes, avant l’ouverture, sur quatre trains par jour pendant dix semaines au plus.</dd></div>
+<div><dt>Coût et CO2</dt><dd>Le train coûte 7,6 millions d’euros de moins que le camion et émet trois fois moins de CO2, mais la voie en coûte 20. <a href="#cout-co2">Voir le calcul</a></dd></div>
 <div><dt>Risque principal</dt><dd>75 000 tonnes manquantes après huit semaines de retard, et des camions dans les villages.</dd></div>
 </dl>
 <figure><a href="img/carte_penly.webp"><img src="img/carte_penly.webp" width="1448" height="948" alt="Carte : la voie part de Rouxmesnil-Bouteilles, près de Dieppe, fait un grand détour par l’intérieur et rejoint la centrale de Penly au bord de la mer."></a><figcaption><b>Figure 1.</b> La voie ferrée du chantier et ses 21 passages à niveau.</figcaption></figure>
@@ -59,15 +60,11 @@
 <p>Le territoire connaît déjà ce type de transport. En mars 2019, les terres du chantier de la RN 27 quittaient Rouxmesnil-Bouteilles par train vers Rouen (photo 3).</p>
 <figure class="photo"><a href="img/penly_terre.jpg"><img src="img/penly_terre.jpg" width="1500" height="766" alt="Un long train de bennes orange longe une route départementale où circulent des voitures." loading="lazy"></a><figcaption><b>Photo 3.</b> Train de terre du chantier de la RN 27 à Rouxmesnil-Bouteilles, ligne de Pontoise à Dieppe, le 12 mars 2019. <span class="credit">Cliché : 100cibles, <a href="https://commons.wikimedia.org/wiki/File:Rouxmesnil-Bouteille,_PN112,_Train_de_terre_pour_Rouen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>, recadrée.</span></figcaption></figure>
 
-<h2>Le train coûte moins cher, mais ne rembourse pas la voie</h2>
-<div class="large"><table class="pile">
-<thead><tr><th>De Rouxmesnil-Bouteilles à Penly</th><th>Une tonne</th><th>Tout le chantier</th><th>CO2 du chantier</th></tr></thead>
-<tbody>
-<tr><td data-t="De Rouxmesnil-Bouteilles à Penly">Camion</td><td data-t="Une tonne">5,96 €</td><td data-t="Tout le chantier">11,9 millions d’euros</td><td data-t="CO2 du chantier">4 320 tonnes</td></tr>
-<tr><td data-t="De Rouxmesnil-Bouteilles à Penly">Train diesel</td><td data-t="Une tonne">2,15 €</td><td data-t="Tout le chantier">4,3 millions d’euros</td><td data-t="CO2 du chantier">1 380 tonnes</td></tr>
-</tbody></table></div>
-<p>Début 2025, EDF estimait la remise en état de la voie à <a href="https://www.railpassion.fr/2025/02/06/edf-attachee-a-ses-lignes-fret-capillaires-normandes/">20 millions d’euros</a>. Le train n’en fait gagner que 7,6. Pour rembourser la voie, il faudrait transporter 5,2 millions de tonnes, et le chantier en demande deux.</p>
-<p>L’intérêt est ailleurs : <strong>80 000 camions quittent les routes, pour 155 € chacun</strong>. C’est le chiffre à présenter aux communes.</p>
+<h2 id="cout-co2">Coût et CO2</h2>
+<p><strong>Le train fait gagner 7,6 millions d’euros, mais la voie en coûte 20 : il ne la rembourse pas.</strong></p>
+<figure class="capture"><a href="img/xl_cout_penly.webp"><img src="img/xl_cout_penly.webp" width="934" height="675" alt="Capture d’Excel, pour deux millions de tonnes. Camion : 11,9 millions d’euros, 4 320 tonnes de CO2. Train diesel : 4,3 millions d’euros, 1 380 tonnes. Remise en état de la voie : 20 millions d’euros. Camions évités : 80 000. Coût par camion évité : 155 euros, surligné." loading="lazy"></a><figcaption><b>Figure 4.</b> Chaque camion évité revient à 155 € (Excel).</figcaption></figure>
+<p>Début 2025, EDF estimait la remise en état de la voie à <a href="https://www.railpassion.fr/2025/02/06/edf-attachee-a-ses-lignes-fret-capillaires-normandes/">20 millions d’euros</a>. Pour rembourser la voie, il faudrait transporter 5,2 millions de tonnes, et le chantier en demande deux.</p>
+<p>L’intérêt est ailleurs : 80 000 camions quittent les routes, pour 155 € chacun. C’est le chiffre à présenter aux communes.</p>
 <p>Un retard coûte aussi. Avec quatre trains par jour au moment du rattrapage, les 2 400 camions coûtent 230 000 € de plus que le train. Avec deux trains, il en faut 4 800 et le surcoût double. L’accord avec les communes évite ainsi 230 000 €.</p>
 <p>Pour le CO2, EDF annonce <a href="https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/1484234337693265c2f22d29.23238818-1764910530.pdf">six fois moins</a> que par la route, sans publier son calcul. L’étude trouve trois fois moins, avec la même distance pour le camion et pour le train.</p>
 
@@ -92,10 +89,9 @@
 
 <h2>Fichiers</h2>
 <ul class="fichiers">
-<li><a href="fichiers/penly.xlsx" download>penly.xlsx</a> : capacité de la voie, simulation modifiable</li>
+<li><a href="fichiers/penly.xlsx" download>penly.xlsx</a> : coût et CO2, capacité de la voie, simulation modifiable</li>
 <li><a href="fichiers/03_circulation_penly.R" download>03_circulation_penly.R</a> : graphique de circulation</li>
-<li><a href="fichiers/cartes-qgis.zip" download>cartes-qgis.zip</a> : projet QGIS des cinq études</li>
-<li><a href="fichiers/cout-et-co2.xlsx" download>cout-et-co2.xlsx</a> : coût et CO2 des neuf études, feuille « Penly »</li>
+<li><a href="fichiers/cartes-qgis.zip" download>cartes-qgis.zip</a> : projet QGIS</li>
 </ul>
 <h2>Références et méthode</h2>
 <ul class="refs">
