@@ -16,7 +16,7 @@
 <header class="tete"><a class="nom" href="index.html">Youssouf Bechir</a><nav aria-label="Menu"><a href="index.html#etudes">Études</a><a href="index.html#annonces">Prévisions</a><a href="index.html#parcours">Parcours</a><a href="index.html#contact">Contact</a></nav></header>
 <main id="contenu">
 <h1>Approvisionner le chantier de Penly par une voie ferrée unique</h1>
-<p class="outils">Étude personnelle, décembre 2026. Outils : QGIS, R, Excel.</p>
+<p class="outils">Étude personnelle, décembre 2026, complétée en janvier 2027. Outils : QGIS, R, Excel.</p>
 <p class="chapo">Le chantier des deux nouveaux réacteurs nucléaires de Penly (les EPR2), en Normandie, nécessite 2 millions de tonnes de matériaux pour son béton. En 2025, EDF a choisi de les livrer par une voie ferrée existante, entre Rouxmesnil-Bouteilles et la centrale. Cette voie doit être rénovée pour la mi-2028.</p>
 <dl class="synthese">
 <div><dt>Question</dt><dd>Quelles sont les conséquences d’une ouverture tardive de la voie, et comment les absorber ?</dd></div>
@@ -37,6 +37,8 @@
 <tr><td data-t="Source"><a href="https://www.info.gouv.fr/upload/media/content/0001/15/f7d6bdcc88f46f8639e9d6b8b8a1b020fa1408f2.pdf">État, septembre 2025</a></td><td data-t="Information retenue">Volume de 2 millions de tonnes, choix du rail</td><td data-t="Limite">Tonnage prévisionnel, sans calendrier</td></tr>
 <tr><td data-t="Source"><a href="https://www.railpassion.fr/2025/02/06/edf-attachee-a-ses-lignes-fret-capillaires-normandes/">Rail Passion, février 2025</a></td><td data-t="Information retenue">Premier calendrier, 5 à 10 trains par jour évoqués</td><td data-t="Limite">Hypothèse antérieure à la décision</td></tr>
 <tr><td data-t="Source">OpenStreetMap</td><td data-t="Information retenue">Tracé, longueur, passages à niveau</td><td data-t="Limite">26,4 km mesurés, 27 annoncés par EDF</td></tr>
+<tr><td data-t="Source"><a href="https://www.kimnet.nl/documenten/2026/05/28/bedrijfseconomische-kostenkengetallen-voor-het-goederenvervoer-update-2026">Institut KiM, Pays-Bas</a></td><td data-t="Information retenue">Coût du camion et du train de vrac, par heure et par kilomètre</td><td data-t="Limite">Coûts néerlandais de 2024</td></tr>
+<tr><td data-t="Source"><a href="https://knowledgeplatform.ecta.com/wp-content/uploads/2024/10/GLEC_FRAMEWORK_v3_23_10_24_B.pdf">GLEC, octobre 2024</a></td><td data-t="Information retenue">Émissions par tonne et par kilomètre, production du carburant comprise</td><td data-t="Limite">Moyennes, sans valeur propre à cette ligne</td></tr>
 </tbody></table></div>
 <p>EDF retient deux trains par jour, la presse spécialisée en évoquait cinq à dix. L’étude part de cet écart.</p>
 
@@ -57,11 +59,23 @@
 <p>Le territoire connaît déjà ce type de transport. En mars 2019, les terres du chantier de la RN 27 quittaient Rouxmesnil-Bouteilles par train vers Rouen (photo 3).</p>
 <figure class="photo"><a href="img/penly_terre.jpg"><img src="img/penly_terre.jpg" width="1500" height="766" alt="Un long train de bennes orange longe une route départementale où circulent des voitures." loading="lazy"></a><figcaption><b>Photo 3.</b> Train de terre du chantier de la RN 27 à Rouxmesnil-Bouteilles, ligne de Pontoise à Dieppe, le 12 mars 2019. <span class="credit">Cliché : 100cibles, <a href="https://commons.wikimedia.org/wiki/File:Rouxmesnil-Bouteille,_PN112,_Train_de_terre_pour_Rouen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>, recadrée.</span></figcaption></figure>
 
+<h2>Le train coûte moins cher, mais ne rembourse pas la voie</h2>
+<div class="large"><table class="pile">
+<thead><tr><th>De Rouxmesnil-Bouteilles à Penly</th><th>Une tonne</th><th>Tout le chantier</th><th>CO2 du chantier</th></tr></thead>
+<tbody>
+<tr><td data-t="De Rouxmesnil-Bouteilles à Penly">Camion</td><td data-t="Une tonne">5,96 €</td><td data-t="Tout le chantier">11,9 millions d’euros</td><td data-t="CO2 du chantier">4 320 tonnes</td></tr>
+<tr><td data-t="De Rouxmesnil-Bouteilles à Penly">Train diesel</td><td data-t="Une tonne">2,15 €</td><td data-t="Tout le chantier">4,3 millions d’euros</td><td data-t="CO2 du chantier">1 380 tonnes</td></tr>
+</tbody></table></div>
+<p>Début 2025, EDF estimait la remise en état de la voie à <a href="https://www.railpassion.fr/2025/02/06/edf-attachee-a-ses-lignes-fret-capillaires-normandes/">20 millions d’euros</a>. Le train n’en fait gagner que 7,6. Pour rembourser la voie, il faudrait transporter 5,2 millions de tonnes, et le chantier en demande deux.</p>
+<p>L’intérêt est ailleurs : <strong>80 000 camions quittent les routes, pour 155 € chacun</strong>. C’est le chiffre à présenter aux communes.</p>
+<p>Un retard coûte aussi. Avec quatre trains par jour au moment du rattrapage, les 2 400 camions coûtent 230 000 € de plus que le train. Avec deux trains, il en faut 4 800 et le surcoût double. L’accord avec les communes évite ainsi 230 000 €.</p>
+<p>Pour le CO2, EDF annonce <a href="https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/1484234337693265c2f22d29.23238818-1764910530.pdf">six fois moins</a> que par la route, sans publier son calcul. L’étude trouve trois fois moins, avec la même distance pour le camion et pour le train.</p>
+
 <section class="decision">
 <h2>Décision et gestion des risques</h2>
 <p class="choix">Je négocie avec les communes, avant l’ouverture de la voie, les conditions d’un rattrapage.</p>
 <p>La proposition est de deux trains par jour en régime normal. Si la voie ouvre en retard, elle passe à quatre trains au plus, pendant dix semaines.</p>
-<p>Les trains circuleraient entre 8 h et 20 h, jamais le dimanche, avec quinze jours de préavis. Le nombre de camions évités est communiqué en même temps.</p>
+<p>Les trains circuleraient entre 8 h et 20 h, jamais le dimanche, avec quinze jours de préavis. Le nombre de camions évités est communiqué en même temps : 80 000 sur tout le chantier.</p>
 <p>Cette négociation peut fragiliser l’annonce de deux trains et aboutir à un refus. Je préfère disposer de cette réponse en 2027 qu’au cours de l’été 2028.</p>
 <div class="large"><table class="pile">
 <thead><tr><th>Risque</th><th>Indicateur d’alerte</th><th>Mesure préalable</th></tr></thead>
@@ -74,16 +88,20 @@
 <h2>Limites de l’étude</h2>
 <p>La durée de déchargement d’un train n’est pas publiée. L’étude retient deux heures. À quatre heures avec un seul quai, le plan à quatre trains n’est plus réalisable. L’emplacement d’un stock de 40 000 tonnes reste également à trouver. Ce sont les deux premières questions à poser à EDF.</p>
 
+<p>La ligne n’est pas électrifiée, les trains sont donc supposés diesel. Les coûts retiennent 27 km par la route comme par le rail, et six heures au total pour charger, décharger et manœuvrer un train. EDF prévoit aussi de manipuler les matériaux en gare de Dieppe : ces quelques kilomètres de plus ne sont pas comptés.</p>
+
 <h2>Fichiers</h2>
 <ul class="fichiers">
 <li><a href="fichiers/penly.xlsx" download>penly.xlsx</a> : capacité de la voie, simulation modifiable</li>
 <li><a href="fichiers/03_circulation_penly.R" download>03_circulation_penly.R</a> : graphique de circulation</li>
 <li><a href="fichiers/cartes-qgis.zip" download>cartes-qgis.zip</a> : projet QGIS des cinq études</li>
+<li><a href="fichiers/cout-et-co2.xlsx" download>cout-et-co2.xlsx</a> : coût et CO2 des neuf études, feuille « Penly »</li>
 </ul>
 <h2>Références et méthode</h2>
 <ul class="refs">
 <li>Marey É.-J., 1885, La Méthode graphique dans les sciences expérimentales, 2e édition. L’horaire Paris-Lyon y est attribué à l’ingénieur Ibry.</li>
 <li>Hypothèses : 25 tonnes par camion, cinq jours de trains par semaine, tous les matériaux par le rail, dix minutes entre deux trains.</li>
+<li>CO2 compté avec la production du carburant : 80 g par tonne et par kilomètre en camion, 26 g en train diesel (GLEC).</li>
 </ul>
 </main>
 <nav class="suite" aria-label="Étude suivante"><p>Étude suivante</p><a href="petrole.html">Approvisionner une raffinerie européenne après la fermeture d’Ormuz</a></nav>

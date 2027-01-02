@@ -16,7 +16,7 @@
 <header class="tete"><a class="nom" href="index.html">Youssouf Bechir</a><nav aria-label="Menu"><a href="index.html#etudes">Études</a><a href="index.html#annonces">Prévisions</a><a href="index.html#parcours">Parcours</a><a href="index.html#contact">Contact</a></nav></header>
 <main id="contenu">
 <h1>Acheminer un transformateur de 195 tonnes dans une vallée alpine</h1>
-<p class="outils">Étude personnelle, décembre 2026. Outils : QGIS, R, Excel.</p>
+<p class="outils">Étude personnelle, décembre 2026, complétée en janvier 2027. Outils : QGIS, R, Excel.</p>
 <p class="chapo">Le 11 mars 2026, un transformateur de 195 tonnes et de 4,50 m de haut est arrivé à Allemond, en Isère. Il est destiné à RTE, qui gère les lignes à haute tension.</p>
 <p>Parti de l’usine allemande le 3 décembre, le transformateur a contourné la France et l’Espagne par la mer. Il a ensuite rejoint les Alpes par la route depuis <span style="white-space:nowrap">Fos-sur-Mer</span>.</p>
 <dl class="synthese">
@@ -39,6 +39,9 @@
 <tr><td data-t="Source">OpenStreetMap et IGN</td><td data-t="Information retenue">Emplacement du poste, routes, relief</td><td data-t="Limite">Données contributives, recoupées avec l’arrêté</td></tr>
 <tr><td data-t="Source"><a href="https://cst.episciences.org/12038/pdf">Xavier Bernier, 2005</a></td><td data-t="Information retenue">Analyse de la vallée par un géographe des transports</td><td data-t="Limite">Convois lourds non traités</td></tr>
 <tr><td data-t="Source"><a href="https://www.ici.fr/auvergne-rhone-alpes/isere-38/sechilienne/un-transformateur-hydroelectrique-de-200-tonnes-bloque-en-pleine-vallee-de-la-romanche-a-sechilienne-6925014">Ici Isère, fin 2026</a></td><td data-t="Information retenue">Un autre convoi immobilisé un mois dans la vallée</td><td data-t="Limite">Cause technique non détaillée</td></tr>
+<tr><td data-t="Source"><a href="https://zenodo.org/records/25154496">Agence européenne pour la sécurité maritime, 2025</a></td><td data-t="Information retenue">CO2 déclaré par 103 navires de colis lourds BBC</td><td data-t="Limite">Voyages touchant un port européen seulement</td></tr>
+<tr><td data-t="Source"><a href="https://knowledgeplatform.ecta.com/wp-content/uploads/2024/10/GLEC_FRAMEWORK_v3_23_10_24_B.pdf">GLEC, octobre 2024</a></td><td data-t="Information retenue">Émissions par tonne et par kilomètre, production du carburant comprise</td><td data-t="Limite">Moyennes, sans valeur pour un convoi de 395 tonnes</td></tr>
+<tr><td data-t="Source"><a href="https://hansa.news/low-charter-activity-in-mpp-shipping/">Hansa, 2026</a></td><td data-t="Information retenue">Location d’un navire de colis lourds : 12 683 dollars par jour</td><td data-t="Limite">Moyenne mondiale, pas un devis</td></tr>
 </tbody></table></div>
 
 <h2>Quatre itinéraires comparés</h2>
@@ -71,6 +74,20 @@
 <p>Le trajet passe de 42 à 77 km, puis à 157 et à 241 km lorsque les cols ferment, ce qui arrive en hiver. Un véhicule léger peut effectuer ces détours. <strong>Aucun ne paraît praticable pour un convoi de 395 tonnes</strong>, qui devrait attendre la réouverture de la route.</p>
 <p>À la mi-novembre 2026, un autre convoi chargé d’un transformateur est tombé en panne à Séchilienne. Il y est resté un mois, à une vingtaine de kilomètres de sa destination.</p>
 
+<h2>Un navire réservé émet 37 fois plus que la route</h2>
+<p>Les navires de colis lourds déclarent leurs émissions à l’Europe. La moitié dépasse 185 kg de CO2 par mille marin. Entre Rotterdam et <span style="white-space:nowrap">Fos-sur-Mer</span>, il y a 2 096 milles.</p>
+<div class="large"><table class="pile">
+<thead><tr><th>Itinéraire</th><th>Coût estimé</th><th>CO2</th></tr></thead>
+<tbody>
+<tr><td data-t="Itinéraire">Navire réservé, puis route</td><td data-t="Coût estimé">260 000 € pour le navire</td><td data-t="CO2">476 tonnes</td></tr>
+<tr><td data-t="Itinéraire">Place partagée sur un cargo, puis route</td><td data-t="Coût estimé">Prix à demander</td><td data-t="CO2">28 tonnes</td></tr>
+<tr><td data-t="Itinéraire">Fleuve et canal, puis route</td><td data-t="Coût estimé">Prix à demander</td><td data-t="CO2">17 tonnes</td></tr>
+<tr><td data-t="Itinéraire">Route directe</td><td data-t="Coût estimé">Aucun prix public</td><td data-t="CO2">13 tonnes</td></tr>
+</tbody></table></div>
+<p>Le détour par la mer ne se justifie que par les ponts. Si d’autres cargaisons partagent le navire, la part du transformateur devient <strong>17 fois plus petite</strong>.</p>
+<p>La route directe redeviendrait préférable si l’étude des ponts, leur renforcement et 550 km de convoi en plus coûtaient moins de 260 000 €.</p>
+<p>En France, le transporteur d’un convoi exceptionnel rembourse au plus <a href="https://capatransport.fr/examen/regles/contrats-types/">60 000 € par envoi</a>, sauf si la valeur est déclarée avant le départ.</p>
+
 <section class="decision">
 <h2>Décision et gestion des risques</h2>
 <p class="choix">Pour le prochain transformateur, je retiens la mer jusqu’à <span style="white-space:nowrap">Fos-sur-Mer</span>.</p>
@@ -83,17 +100,21 @@
 <tr><td data-t="Risque">Panne dans la vallée</td><td data-t="Indicateur d’alerte">Aucun</td><td data-t="Mesure préalable">Second camion et pièces de remorque disponibles à Grenoble</td></tr>
 <tr><td data-t="Risque">Retard du navire</td><td data-t="Indicateur d’alerte">Météo du golfe de Gascogne</td><td data-t="Mesure préalable">Autorisation de circuler comportant deux dates</td></tr>
 </tbody></table></div>
+<p>Je demande une place partagée avant de réserver un navire entier. La valeur du transformateur est déclarée au transporteur.</p>
 <p>Si la pièce est assez étroite pour entrer dans une cale, je demande également un prix par le canal.</p>
 </section>
 
 <h2>Limites de l’étude</h2>
 <p>Les documents publics n’indiquent pas comment le convoi a évité les tunnels du Pont-de-Claix, ni quel pont il a emprunté à Gavet. Ce sont les deux premières questions à poser à RTE. Le prix du transport n’est pas publié.</p>
+<p>Le coût du navire est une estimation, sans les frais de port, la grue ni le trajet à vide du navire. Les 13 tonnes de CO2 de la route sont un ordre de grandeur : un calcul physique en donne 9. Le trajet fluvial jusqu’à Rotterdam n’est pas compté.</p>
+<p>Selon le ministère américain de l’Énergie, la logistique et le transport représentent <a href="https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%207-10-24.pdf">3 à 20 %</a> du coût d’un grand transformateur électrique.</p>
 
 <h2>Fichiers</h2>
 <ul class="fichiers">
 <li><a href="fichiers/transformateur.xlsx" download>transformateur.xlsx</a> : hauteur sous les ponts, détours, risques</li>
 <li><a href="fichiers/cartes-qgis.zip" download>cartes-qgis.zip</a> : projet QGIS des cinq études</li>
 <li><a href="fichiers/02_coupe_sechilienne.R" download>02_coupe_sechilienne.R</a> et <a href="fichiers/coupe_sechilienne.csv" download>coupe_sechilienne.csv</a> : script de la coupe et altitudes de l’IGN</li>
+<li><a href="fichiers/cout-et-co2.xlsx" download>cout-et-co2.xlsx</a> : coût et CO2 des neuf études, feuille « Transformateur »</li>
 </ul>
 <h2>Références et méthode</h2>
 <ul class="refs">
@@ -101,6 +122,8 @@
 <li>Bruneau M. et al., 2003, « A Framework to Quantitatively Assess and Enhance the Seismic Resilience of Communities », Earthquake Spectra, vol. 19, n° 4, pour la notion de redondance.</li>
 <li>Canal du Rhône au Rhin : <a href="https://projetbabel.org/fluvial/rica_rhone-rhin-canal.htm">Projet Babel</a>. Lieu de fabrication : <a href="https://www.gevernova.com/news/press-releases/ge-vernova-awarded-bulk-order-by-amprion-for-power-interconnection-transformers-reinforce-grid-germany">GE Vernova</a> produit ses transformateurs à Mönchengladbach, RTE écrit seulement « en Allemagne ».</li>
 <li>Tracés calculés par plus court chemin dans QGIS, sauf la route maritime, dessinée à la main.</li>
+<li>Navire : 13 nœuds, quatre jours de port (hypothèses), fioul à 864,5 dollars la tonne (4 décembre 2026), <a href="https://carbonprice.co.uk/eu-carbon-price">quota de CO2</a> à 80,86 €, dû sur <a href="https://climate.ec.europa.eu/areas-action/transport-decarbonisation/reducing-emissions-shipping-sector_en">toutes les émissions</a> entre deux ports de l’Union.</li>
+<li>CO2 des navires : données THETIS-MRV reprises par Raszka, Grycz, Vilamová et Janovska, 2026, Zenodo, licence CC BY 4.0.</li>
 </ul>
 </main>
 <nav class="suite" aria-label="Étude suivante"><p>Étude suivante</p><a href="ailes.html">Livrer les ailes d’un A350 si les six BelugaXL s’arrêtent</a></nav>

@@ -16,7 +16,7 @@
 <header class="tete"><a class="nom" href="index.html">Youssouf Bechir</a><nav aria-label="Menu"><a href="index.html#etudes">Études</a><a href="index.html#annonces">Prévisions</a><a href="index.html#parcours">Parcours</a><a href="index.html#contact">Contact</a></nav></header>
 <main id="contenu">
 <h1>Approvisionner une usine du Rhin en période de basses eaux</h1>
-<p class="outils">Étude personnelle, décembre 2026. Outils : R, QGIS, Excel.</p>
+<p class="outils">Étude personnelle, décembre 2026, complétée en janvier 2027. Outils : R, QGIS, Excel.</p>
 <p class="chapo">Ludwigshafen, sur le Rhin, est le plus grand complexe chimique intégré du monde. Selon BASF, 40 % de ses marchandises arrivent ou partent par bateau. En 2026, le fleuve est descendu à son plus bas niveau connu à Kaub, le point le moins profond du trajet depuis Rotterdam.</p>
 <dl class="synthese">
 <div><dt>Question</dt><dd>À quel niveau du fleuve faut-il transférer 100 conteneurs par semaine vers le train, et la place existe-t-elle ?</dd></div>
@@ -39,6 +39,7 @@
 <tr><td data-t="Source"><a href="https://korridorsanierung-nrw.deutschebahn.com/korridore/rechter-rhein/generalsanierung-der-strecke-troisdorf-wiesbaden-juli-bis-dezember-2026-1.html">Deutsche Bahn</a></td><td data-t="Information retenue">Dates de fermeture de la ligne</td><td data-t="Limite">Nombre de trains supprimés non publié</td></tr>
 <tr><td data-t="Source"><a href="https://hellenicshippingnews.com/the-rhine-drops-below-10-cm-at-kaub-disrupting-european-oil-logistics">S&amp;P Global</a>, août 2026</td><td data-t="Information retenue">Prix d’un bateau-citerne (une barge) au plus fort de la crise</td><td data-t="Limite">Pétrole vers Bâle, hors conteneurs</td></tr>
 <tr><td data-t="Source"><a href="https://econpapers.repec.org/RePEc:zbw:ifwkwp:2155">Institut de Kiel, 2020</a></td><td data-t="Information retenue">Effet des basses eaux sur le fret et l’industrie</td><td data-t="Limite">Mesuré sur des épisodes plus courts</td></tr>
+<tr><td data-t="Source"><a href="https://knowledgeplatform.ecta.com/wp-content/uploads/2024/10/GLEC_FRAMEWORK_v3_23_10_24_B.pdf">GLEC, octobre 2024</a></td><td data-t="Information retenue">Émissions par tonne et par kilomètre, production du carburant comprise</td><td data-t="Limite">Moyennes européennes, hors basses eaux</td></tr>
 </tbody></table></div>
 
 <h2>Le train est moins cher à partir de 100 cm</h2>
@@ -63,6 +64,17 @@
 <p>En 2026, transporter ces mêmes conteneurs en camion pendant les semaines sans péniche aurait coûté 575 000 € de plus que le train. Une année comme celle-là couvre presque quatre années de réservation.</p>
 <p>L’institut de Kiel cite <a href="https://www.bairdmaritime.com/shipping/inland-shipping/raw-data-shows-rhine-drops-to-lowest-water-level-since-the-1800s">2018 et 2022</a> parmi les années à plus de 30 jours sous 78 cm. Avec 2026, cela fait trois crises en neuf ans. Le calcul est à peu près équilibré, sans compter le coût d’un arrêt de l’usine.</p>
 
+<h2>Le CO2 ne paie que 11 % de la réservation</h2>
+<div class="large"><table class="pile">
+<thead><tr><th>Un conteneur de Rotterdam à Ludwigshafen</th><th>Coût</th><th>CO2</th></tr></thead>
+<tbody>
+<tr><td data-t="Un conteneur de Rotterdam à Ludwigshafen">Péniche</td><td data-t="Coût">726 €</td><td data-t="CO2">220 kg</td></tr>
+<tr><td data-t="Un conteneur de Rotterdam à Ludwigshafen">Train</td><td data-t="Coût">822 €</td><td data-t="CO2">85 kg</td></tr>
+<tr><td data-t="Un conteneur de Rotterdam à Ludwigshafen">Camion</td><td data-t="Coût">1 848 €</td><td data-t="CO2">693 kg</td></tr>
+</tbody></table></div>
+<p>Placer 30 % des conteneurs sur le train évite 212 tonnes de CO2 par an. <strong>Chaque tonne évitée revient à 710 €</strong>. Sur le <a href="https://carbonprice.co.uk/eu-carbon-price">marché européen des quotas</a>, elle en vaut 81.</p>
+<p>La réservation se justifie donc par la continuité de l’usine. Une année comme 2026, elle évite aussi 342 tonnes de CO2, car ces conteneurs auraient pris le camion pendant les semaines sans péniche.</p>
+
 <section class="decision">
 <h2>Décision et gestion des risques</h2>
 <p class="choix">Je conserve la péniche pour 70 % des conteneurs et j’en place 30 % sur le train toute l’année.</p>
@@ -79,6 +91,7 @@
 
 <h2>Limites de l’étude</h2>
 <p>Deux chiffres ne sont pas connus : le nombre de trains supprimés en 2026 sur la rive gauche, et le prix payé sous 80 cm par les clients du transporteur Contargo. Ils pourraient modifier la part de 30 %.</p>
+<p>Le CO2 de la péniche est une moyenne. En basses eaux, le bateau part à moitié vide et émet plus par conteneur : l’avantage du train est alors plus grand.</p>
 <p>La mesure de Kiel n’a pas été appliquée à l’année 2026, car 129 jours sous 78 cm dépassent ce que l’étude a observé.</p>
 
 <h2>Fichiers</h2>
@@ -86,6 +99,7 @@
 <li><a href="fichiers/rhin.xlsx" download>rhin.xlsx</a> : coûts, suppléments, relevés, décision</li>
 <li><a href="fichiers/01_kaub.R" download>01_kaub.R</a> et <a href="fichiers/kaub_2026.csv" download>kaub_2026.csv</a> : script du graphique et 211 relevés</li>
 <li><a href="fichiers/cartes-qgis.zip" download>cartes-qgis.zip</a> : projet QGIS des cinq études</li>
+<li><a href="fichiers/cout-et-co2.xlsx" download>cout-et-co2.xlsx</a> : coût et CO2 des neuf études, feuille « Rhin »</li>
 </ul>
 <h2>Références et méthode</h2>
 <ul class="refs">
@@ -93,6 +107,7 @@
 <li>Jonkeren O., Rietveld P. et van Ommeren J., 2007, Journal of Transport Economics and Policy, vol. 41, n° 3, p. 387-411, sur la hausse du prix à la tonne lorsque l’eau baisse.</li>
 <li>Ludwigshafen : <a href="https://www.basf.com/global/en/who-we-are/organization/locations/europe/german-sites/ludwigshafen/the-site/site-logistics">BASF</a>. Record et niveau négatif : <a href="https://logistik-heute.de/en/news/inland-navigation-negative-water-levels-record-low-water-rhine-286385.html">Logistik Heute</a>, relevés encore provisoires. Chargement à 55 cm : <a href="https://en.wikipedia.org/wiki/Kaub_gauging_station">Wikipédia</a>.</li>
 <li>Hypothèses : 570 km par le fleuve, 600 par le rail, 520 par la route, deux manutentions à 70 €. L’écart entre le train et la péniche est faible, le seuil de 100 cm peut varier de 20 à 30 cm.</li>
+<li>CO2 compté avec la production du carburant ou de l’électricité, pour 13,2 tonnes par conteneur.</li>
 </ul>
 </main>
 <nav class="suite" aria-label="Étude suivante"><p>Étude suivante</p><a href="penly.html">Approvisionner le chantier de Penly par une voie ferrée unique</a></nav>

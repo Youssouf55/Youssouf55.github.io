@@ -21,7 +21,7 @@
 <p>Airbus utilise six BelugaXL pour transporter ses plus grandes pièces entre ses usines, dont les ailes de l’A350. À partir de la <span style="white-space:nowrap">mi-2027</span>, ils seront <a href="https://www.airbus.com/en/newsroom/press-releases/2026-06-airbus-belugast-joins-aviation-heritage-at-aeroscopia-museum">les seuls à le faire</a> : la génération précédente, le BelugaST, part à la retraite.</p>
 <dl class="synthese">
 <div><dt>Question</dt><dd>Faut-il laisser partir les derniers BelugaST à la <span style="white-space:nowrap">mi-2027</span> ?</dd></div>
-<div><dt>Décision</dt><dd>Non. Garder deux BelugaST en état de vol jusqu’à la fin de 2028, avec trois paires d’ailes d’avance à Toulouse.</dd></div>
+<div><dt>Décision</dt><dd>Oui, mais en gardant deux BelugaST en sommeil jusqu’à la fin de 2028, avec trois paires d’ailes d’avance à Toulouse.</dd></div>
 <div><dt>Risque principal</dt><dd>Un défaut commun aux six BelugaXL, qui obligerait à tous les arrêter.</dd></div>
 </dl>
 <p>L’étude adopte le point de vue du responsable transport de l’usine de Toulouse. Les ailes sont fabriquées à Broughton, au pays de Galles, <a href="https://www.airbus.com/en/newsroom/press-releases/2025-06-airbus-completes-first-a350f-wingset-in-broughton">équipées à Brême</a>, puis montées à Toulouse. Un BelugaXL en porte deux à la fois (photo 1), un BelugaST une seule (figure 1).</p>
@@ -38,6 +38,9 @@
 <tr><td data-t="Source"><a href="https://aerohaber.com/we-tracked-an-airbus-beluga-xl-for-a-week-15-flights-moving-airbus-parts-around-europe/">Aerohaber, 21 novembre 2026</a></td><td data-t="Information retenue">Durée des vols d’un BelugaXL</td><td data-t="Limite">Une seule semaine, origine des données non précisée</td></tr>
 <tr><td data-t="Source"><a href="https://www.flightglobal.com/aerospace/how-airbus-has-optimised-its-beluga-operation/137185.article">FlightGlobal</a></td><td data-t="Information retenue">7 600 heures de vol par an pour cinq BelugaST</td><td data-t="Limite">Propos d’Airbus, article non daté</td></tr>
 <tr><td data-t="Source"><a href="https://www.vesselfinder.com/vessels/details/9310915">VesselFinder</a></td><td data-t="Information retenue">Dimensions et pavillon actuel de la barge Breuil</td><td data-t="Limite">Date de vente donnée par Wikipédia seule</td></tr>
+<tr><td data-t="Source"><a href="https://www.societe.com/societe/airbus-beluga-transport-917508798.html">Airbus Beluga Transport, comptes de 2024</a></td><td data-t="Information retenue">16 millions d’euros de ventes, 28 millions de perte d’exploitation</td><td data-t="Limite">Société fermée en 2025, vols commerciaux lointains</td></tr>
+<tr><td data-t="Source"><a href="https://simpleflying.com/how-much-airbus-a350-cost-2026/">Simple Flying, mars et avril 2026</a></td><td data-t="Information retenue">A350-900 : 150 à 200 millions de dollars, location à 1,14 million par mois</td><td data-t="Limite">Presse, estimation et non prix payé</td></tr>
+<tr><td data-t="Source"><a href="https://www.eea.europa.eu/en/analysis/publications/emep-eea-guidebook-2023">Eurocontrol et Agence européenne pour l’environnement, 2023</a></td><td data-t="Information retenue">Kérosène brûlé par avion et par distance</td><td data-t="Limite">BelugaXL absent, remplacé par l’A330-200</td></tr>
 </tbody></table></div>
 
 <h2>Trois chemins de secours</h2>
@@ -69,28 +72,48 @@
 <p>Un seul avion y arriverait, mais sans marge. Le second couvre les pannes et l’entretien du premier. La presse spécialisée en compte <a href="https://simpleflying.com/end-of-era-last-airbus-beluga-st-final-flight/">deux encore en service</a> jusqu’à la <span style="white-space:nowrap">mi-2027</span>, et un relevé de vols en montre <a href="https://aerogaze.com/guides/airbus-beluga-guide">au moins un</a> en décembre 2026.</p>
 
 <h2>Trois paires d’avance</h2>
-<p>Remettre deux BelugaST sur cette ligne prendrait cinq jours (hypothèse). Pendant ce temps, l’usine monte deux paires d’ailes. Trois paires d’avance couvrent <strong>sept jours et demi</strong>. Un arrêt de soixante jours a été simulé dans R et dans Excel (figure 3).</p>
-<figure class="etroite"><a href="img/r_stock.webp"><img src="img/r_stock.webp" width="1661" height="1073" alt="Graphique sur 60 jours : avec les BelugaST et l’avance le stock reste positif, sans avance deux avions attendent, sans BelugaST vingt avions attendent au bout de 60 jours." loading="lazy"></a><figcaption><b>Figure 3.</b> Avec deux BelugaST et trois paires d’avance, la chaîne ne s’arrête pas (R).</figcaption></figure>
-<p>Sans avance, deux avions attendraient leurs ailes la première semaine. Sans BelugaST, vingt avions attendraient au bout de deux mois.</p>
+<p>Trois paires d’avance couvrent <strong>sept jours et demi</strong>. Un arrêt de soixante jours a été simulé dans R et dans Excel (figure 3), avec deux délais de retour. Des BelugaST qui volent encore reviennent en cinq jours (hypothèse).</p>
+<p>Des avions en sommeil, c’est-à-dire stockés, demandent environ <a href="https://avm-mag.com/restoring-stored-aircraft-to-service">1 000 heures de travail</a>, puis une remise à niveau des équipages. L’étude compte trente jours.</p>
+<figure class="etroite"><a href="img/r_stock.webp"><img src="img/r_stock.webp" width="1661" height="1073" alt="Graphique sur 60 jours, avec trois paires d’avance : le stock reste positif si les BelugaST volent, il descend à moins neuf au trentième jour s’ils sont stockés, et à moins vingt au bout de 60 jours sans eux." loading="lazy"></a><figcaption><b>Figure 3.</b> En vol, les BelugaST évitent l’arrêt. En sommeil, ils le limitent à neuf avions (R).</figcaption></figure>
+<p>Avec des BelugaST en vol, la chaîne ne s’arrête pas. En sommeil, neuf avions attendent leurs ailes au bout d’un mois, puis l’écart se referme. Sans eux, vingt avions attendent au bout de deux mois.</p>
+
+<h2>Garder deux avions en vol coûte trop cher</h2>
+<p>De 2023 à 2025, une filiale d’Airbus louait quatre BelugaST à d’autres entreprises. En 2024, elle a dépensé <a href="https://www.societe.com/societe/airbus-beluga-transport-917508798.html">44 millions d’euros</a>, soit 11 millions par avion. Deux BelugaST en vol coûteraient donc environ 23 millions de dollars par an.</p>
+<p>De l’autre côté, un A350 en retard coûte 76 000 dollars par jour : 38 000 de capital immobilisé, sur un <a href="https://simpleflying.com/how-much-airbus-a350-cost-2026/">prix réel</a> de 175 millions, et 38 000 pour <a href="https://simpleflying.com/airbus-a350-900-cost-2026/">louer un avion</a> à la place.</p>
+<div class="large"><table class="pile">
+<thead><tr><th>Choix</th><th>Coût par an, en dollars</th><th>Perte pour 60 jours d’arrêt</th><th>Perte pour 93 jours</th></tr></thead>
+<tbody>
+<tr><td data-t="Choix">Deux BelugaST en vol</td><td data-t="Coût par an, en dollars">23 millions</td><td data-t="Perte pour 60 jours d’arrêt">Aucune</td><td data-t="Perte pour 93 jours">Aucune</td></tr>
+<tr><td data-t="Choix">Deux BelugaST en sommeil</td><td data-t="Coût par an, en dollars">2 millions (hypothèse)</td><td data-t="Perte pour 60 jours d’arrêt">45 millions</td><td data-t="Perte pour 93 jours">45 millions</td></tr>
+<tr><td data-t="Choix">Aucun BelugaST</td><td data-t="Coût par an, en dollars">Rien</td><td data-t="Perte pour 60 jours d’arrêt">246 millions</td><td data-t="Perte pour 93 jours">655 millions</td></tr>
+</tbody></table></div>
+<p>Garder les avions en vol plutôt qu’en sommeil coûte 21 millions de plus par an, pour éviter 45 millions de pertes. Il faudrait donc un arrêt <strong>presque tous les deux ans</strong>.</p>
+<p>Or ces arrêts sont rares. Depuis 1979, l’étude en retrouve cinq parmi les avions de ligne occidentaux : <a href="https://liveandletsfly.com/2019/03/28/aircraft-groundings-jet-age-history/">DC-10, Concorde, Boeing 787</a>, <a href="https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-declares-boeing-737-max-safe-return-service-europe">737 MAX</a> et <a href="https://www.freightwaves.com/news/faa-clears-grounded-md-11s-for-return-to-service">MD-11</a>. Pour une <a href="https://www.boeing.com/content/dam/boeing/v2/safety/statsum.pdf">trentaine de modèles</a>, cela fait environ une chance sur 300 par an et par modèle. Quatre de ces cinq arrêts ont duré plus de trois mois.</p>
+<p>Pour un arrêt de 93 jours, comme celui du Boeing 787, deux avions en sommeil se justifient à partir d’une chance sur 300. La marge est donc presque nulle : deux millions de dollars par an est un maximum.</p>
+<p>Une première version de cette étude gardait les deux avions en vol. Ces chiffres l’ont corrigée.</p>
+<p>Le secours pollue aussi davantage. Pour livrer un A350, le BelugaST fait deux boucles et émet 197 tonnes de CO2, contre 106 pour le BelugaXL.</p>
 
 <section class="decision">
 <h2>Décision et gestion des risques</h2>
-<p class="choix">Je garde deux BelugaST en état de vol jusqu’à la fin de 2028, avec trois paires d’ailes d’avance à Toulouse.</p>
+<p class="choix">Je laisse partir les BelugaST, mais j’en garde deux en sommeil jusqu’à la fin de 2028, avec trois paires d’ailes d’avance à Toulouse.</p>
 <p>L’année 2028 est celle où Airbus veut passer à 12 A350 par mois, contre environ quatre en 2026. La décision est revue ensuite chaque année.</p>
-<p>Chaque avion livre une vraie aile une fois par mois. Les équipages gardent la main et l’outillage est contrôlé.</p>
+<p>Le budget ne dépasse pas deux millions de dollars par an pour les deux avions. Au-delà, je garde seulement les ailes d’avance.</p>
+<p>Une fois par an, un des deux avions sort du stockage et livre une vraie aile. Cet essai mesure le délai de retour et contrôle l’outillage.</p>
 <div class="large"><table class="pile">
 <thead><tr><th>Risque</th><th>Indicateur d’alerte</th><th>Mesure préalable</th></tr></thead>
 <tbody>
-<tr><td data-t="Risque">Défaut commun aux six BelugaXL</td><td data-t="Indicateur d’alerte">Consigne de l’Agence européenne de la sécurité aérienne</td><td data-t="Mesure préalable">Appel des BelugaST dès la publication, avant l’arrêt des vols</td></tr>
-<tr><td data-t="Risque">BelugaST en panne</td><td data-t="Indicateur d’alerte">Report d’un vol mensuel</td><td data-t="Mesure préalable">Stock de pièces constitué avant la mi-2027</td></tr>
-<tr><td data-t="Risque">Trop peu de pilotes formés</td><td data-t="Indicateur d’alerte">Départs à la retraite, qualifications expirées</td><td data-t="Mesure préalable">Deux équipages par avion maintenus à jour</td></tr>
-<tr><td data-t="Risque">Coût trop élevé</td><td data-t="Indicateur d’alerte">Budget annuel d’entretien</td><td data-t="Mesure préalable">Un seul avion gardé, avec plus d’ailes d’avance</td></tr>
+<tr><td data-t="Risque">Défaut commun aux six BelugaXL</td><td data-t="Indicateur d’alerte">Consigne de l’Agence européenne de la sécurité aérienne</td><td data-t="Mesure préalable">Sortie des BelugaST du stockage dès la publication, avant l’arrêt des vols</td></tr>
+<tr><td data-t="Risque">Retour plus long que prévu</td><td data-t="Indicateur d’alerte">Essai annuel de plus de trente jours</td><td data-t="Mesure préalable">Stock de pièces constitué avant la mi-2027</td></tr>
+<tr><td data-t="Risque">Trop peu de pilotes formés</td><td data-t="Indicateur d’alerte">Départs à la retraite, qualifications expirées</td><td data-t="Mesure préalable">Deux équipages par avion suivis au simulateur</td></tr>
+<tr><td data-t="Risque">Coût trop élevé</td><td data-t="Indicateur d’alerte">Devis annuel au-dessus de deux millions de dollars</td><td data-t="Mesure préalable">Ailes d’avance seules</td></tr>
 </tbody></table></div>
 </section>
 
 <h2>Limites de l’étude</h2>
 <p>Aucun document consulté ne parle d’un défaut commun aux BelugaXL. L’étude examine un cas possible, pas une prévision.</p>
-<p>Airbus ne publie ni le coût d’un BelugaST gardé en état de vol, ni son stock d’ailes, ni son plan de secours. Les durées de vol viennent d’un BelugaXL : un BelugaST peut être plus lent.</p>
+<p>Airbus ne publie ni son stock d’ailes, ni son plan de secours, ni le prix d’une aile : le coût des trois paires d’avance n’est donc pas compté. Les 11 millions par avion viennent d’une filiale qui débutait, c’est sans doute un maximum.</p>
+<p>Le budget de deux millions, les trente jours de retour et un rattrapage à une cadence relevée de 20 % sont des hypothèses. Pour un arrêt long, Airbus trouverait sans doute un autre transport : les pertes sans BelugaST sont des maximums.</p>
+<p>Les durées de vol viennent d’un BelugaXL : un BelugaST peut être plus lent. Le BelugaXL consomme sans doute plus que l’A330-200, dont il est dérivé.</p>
 <p>Les tronçons de fuselage voyagent aussi en BelugaXL. Au rythme moyen, deux BelugaST offrent 58 heures par semaine, dont 34 pour les ailes. Le calcul reste à faire pour le reste.</p>
 
 <h2>Fichiers</h2>
@@ -98,12 +121,14 @@
 <li><a href="fichiers/ailes.xlsx" download>ailes.xlsx</a> : heures de vol, stock, simulation de l’arrêt, livraisons d’A350</li>
 <li><a href="fichiers/04_stock_ailes.R" download>04_stock_ailes.R</a> et <a href="fichiers/livraisons_a350_par_an.csv" download>livraisons_a350_par_an.csv</a> : script et données des graphiques</li>
 <li><a href="fichiers/cartes-aeronautique-defense.zip" download>cartes-aeronautique-defense.zip</a> : projet QGIS</li>
+<li><a href="fichiers/cout-et-co2.xlsx" download>cout-et-co2.xlsx</a> : coût et CO2 des neuf études, feuille « Ailes A350 »</li>
 </ul>
 <h2>Références et méthode</h2>
 <ul class="refs">
 <li>Star S. L., 1999, « <a href="https://doi.org/10.1177/00027649921955326">The Ethnography of Infrastructure</a> », American Behavioral Scientist, vol. 43, n° 3 : une infrastructure devient visible quand elle tombe en panne.</li>
 <li>Incidents de 2024 et de 2025 : <a href="https://aviationa2z.com/index.php/2025/07/11/airbus-belugaxl-emergency-landing-at-toulouse/">Aviation A2Z</a>. Maximum de 1 000 heures par mois pour cinq BelugaST : <a href="https://www.airframer.com/news_story.html?release=70080">Airbus, avril 2019</a>.</li>
 <li>Durées de vol retenues : Toulouse à Broughton 2 h 01, Broughton à Brême 2 h 02, Brême à Toulouse 2 h 07.</li>
+<li>CO2 compté avec la production du carburant : 3,84 kg par kg de kérosène (GLEC). Coût du capital : 8 % par an (hypothèse).</li>
 </ul>
 </main>
 <nav class="suite" aria-label="Étude suivante"><p>Étude suivante</p><a href="safran.html">Livrer les moteurs LEAP de Casablanca à Toulouse</a></nav>
