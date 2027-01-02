@@ -1,7 +1,7 @@
 :root {
   --encre: #111111; --blanc: #ffffff; --accent: #0b3d6e; --trait: #c8ccd1; --fond: #f4f6f8;
   --texte: Arial, "Helvetica Neue", Helvetica, sans-serif;
-  --large: 50rem; --lecture: 38rem;
+  --large: 50rem; --lecture: 36rem;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { overflow-x: clip; -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
@@ -71,6 +71,6 @@ th { border-bottom: 2px solid var(--encre); }
   figure.cadre a { overflow-x: auto; } figure.cadre img { width: 42rem; max-width: none; }
   table.pile thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   table.pile, table.pile tbody, table.pile tr, table.pile td { display: block; } table.pile tr { padding: .6rem 0; border-bottom: 1px solid var(--trait); }
-  table.pile td { border: 0; padding: .1rem 0; } table.pile td::before { content: attr(data-t) " : "; font-weight: 700; } table.pile td:first-child { font-weight: 700; } table.pile td:first-child::before { content: none; }
+  table.pile td { border: 0; padding: .1rem 0; } table.pile td::before { content: attr(data-t) " : "; font-weight: 400; } table.pile td:first-child { font-weight: 700; } table.pile td:first-child::before { content: none; }
 }
 @media print { .tete nav, .saut, .suite { display: none; } body { font-size: 10.5pt; } figure, table, .decision { break-inside: avoid; } }
